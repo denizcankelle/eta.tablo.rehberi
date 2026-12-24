@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KASAHAR table: Cash movements | ETA</title>
+<meta name="description" content="ETA table KASAHAR: Cash movements. Descriptions and types of its 52 fields: KASHARTAR, KASHARREFNO, KASHARTIPI, KASHARKAYONC, KASHAROZELFIS, KASHARKAYNAK.">
+<link rel="canonical" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/KASAHAR.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/eta.tablo.rehberi/tablo/KASAHAR.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/KASAHAR.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ETA Table Guide", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "KASAHAR", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/KASAHAR.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ETA Table Guide</a> / <a href="../tablolar.html#m5">Cash</a></nav>
+<h1><code>KASAHAR</code> table</h1>
+<p>Cash movements *. Part of the Cash module in the ETA database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>KASHARTAR</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>KASHARREFNO</code></td><td>Reference number of the slip; links the header and its lines</td><td>int</td></tr>
+<tr><td><code>KASHARTIPI</code></td><td>Slip type number</td><td>int</td></tr>
+<tr><td><code>KASHARKAYONC</code></td><td>Record priority</td><td>int</td></tr>
+<tr><td><code>KASHAROZELFIS</code></td><td>Is a special slip?</td><td>int</td></tr>
+<tr><td><code>KASHARKAYNAK</code></td><td>Module that created the slip</td><td>int</td></tr>
+<tr><td><code>KASHARGCFLAG</code></td><td>Receipt or payment direction (1 in, 2 out) *</td><td>int</td></tr>
+<tr><td><code>KASHARKARREFNO</code></td><td>Reference number of the counter slip</td><td>int</td></tr>
+<tr><td><code>KASHARMUHREFNO</code></td><td>Reference number of the journal entry</td><td>int</td></tr>
+<tr><td><code>KASHARKASKOD</code></td><td>Cash account code</td><td>nvarchar</td></tr>
+<tr><td><code>KASHARSIRANO</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>KASHARISTIPNO</code></td><td>Transaction type number</td><td>int</td></tr>
+<tr><td><code>KASHARISTIPKOD</code></td><td>Transaction type code</td><td>nvarchar</td></tr>
+<tr><td><code>KASHARCARKOD</code></td><td>Account code</td><td>nvarchar</td></tr>
+<tr><td><code>KASHARCARUNVAN</code></td><td>Account name</td><td>nvarchar</td></tr>
+<tr><td><code>KASHARMUHKOD</code></td><td>Ledger account code</td><td>nvarchar</td></tr>
+<tr><td><code>KASHAREVRAKNO</code></td><td>Document number</td><td>nvarchar</td></tr>
+<tr><td><code>KASHARACIKLAMA</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>KASHARTUTAR</code></td><td>Amount</td><td>decimal</td></tr>
+<tr><td><code>KASHARDOVKOD</code></td><td>Currency code</td><td>nvarchar</td></tr>
+<tr><td><code>KASHARDOVTUR</code></td><td>Rate type</td><td>nvarchar</td></tr>
+<tr><td><code>KASHARDOVTUTAR</code></td><td>Amount in foreign currency</td><td>decimal</td></tr>
+<tr><td><code>KASHARDOVKOD2</code></td><td>Currency code 2</td><td>nvarchar</td></tr>
+<tr><td><code>KASHARDOVTUR2</code></td><td>Rate type 2</td><td>nvarchar</td></tr>
+<tr><td><code>KASHARDOVTUTAR2</code></td><td>Amount in foreign currency 2</td><td>decimal</td></tr>
+<tr><td><code>KASHAROZKOD</code></td><td>Special code</td><td>nvarchar</td></tr>
+<tr><td><code>KASHARACIKLAMA1</code></td><td>Description 1</td><td>nvarchar</td></tr>
+<tr><td><code>KASHARACIKLAMA2</code></td><td>Description 2</td><td>nvarchar</td></tr>
+<tr><td><code>KASHARACIKLAMA3</code></td><td>Description 3</td><td>nvarchar</td></tr>
+<tr><td><code>KASHARMASMER</code></td><td>Cost centre</td><td>nvarchar</td></tr>
+<tr><td><code>KASHARNETTUTAR</code></td><td>Amount after discounts</td><td>decimal</td></tr>
+<tr><td><code>KASHAREKCHAR1</code></td><td>Extra text field 1</td><td>nvarchar</td></tr>
+<tr><td><code>KASHAREKCHAR2</code></td><td>Extra text field 2</td><td>nvarchar</td></tr>
+<tr><td><code>KASHAREKINT1</code></td><td>Extra integer field 1</td><td>int</td></tr>
+<tr><td><code>KASHAREKINT2</code></td><td>Extra integer field 2</td><td>int</td></tr>
+<tr><td><code>KASHAREKDATE1</code></td><td>Extra date field 1</td><td>datetime</td></tr>
+<tr><td><code>KASHAREKDATE2</code></td><td>Extra date field 2</td><td>datetime</td></tr>
+<tr><td><code>KASHAREKTUT1</code></td><td>Extra amount field 1</td><td>decimal</td></tr>
+<tr><td><code>KASHAREKTUT2</code></td><td>Extra amount field 2</td><td>decimal</td></tr>
+<tr><td><code>KASHAREKMIK1</code></td><td>Extra quantity field 1</td><td>decimal</td></tr>
+<tr><td><code>KASHAREKMIK2</code></td><td>Extra quantity field 2</td><td>decimal</td></tr>
+<tr><td><code>KASHAREKDOVTUT1</code></td><td>Extra foreign currency amount field 1</td><td>decimal</td></tr>
+<tr><td><code>KASHAREKDOVTUT2</code></td><td>Extra foreign currency amount field 2</td><td>decimal</td></tr>
+<tr><td><code>KASHAREKORAN1</code></td><td>Extra rate field 1</td><td>decimal</td></tr>
+<tr><td><code>KASHAREKORAN2</code></td><td>Extra rate field 2</td><td>decimal</td></tr>
+<tr><td><code>KASHARDOVKUR</code></td><td>Exchange rate</td><td>decimal</td></tr>
+<tr><td><code>KASHARDOVKUR2</code></td><td>Exchange rate 2</td><td>decimal</td></tr>
+<tr><td><code>KASHARVADETAR</code></td><td>Due date</td><td>datetime</td></tr>
+<tr><td><code>KASHARODEREFNO</code></td><td>Reference number of the matched payment</td><td>int</td></tr>
+<tr><td><code>KASHARODESIRANO</code></td><td>Line number of the matched payment</td><td>int</td></tr>
+<tr><td><code>KASHARDISTIP</code></td><td>External system type</td><td>int</td></tr>
+<tr><td><code>KASHARDISKOD</code></td><td>Code in the external system</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>KASHARREFNO</code></td><td><a href="KASAFIS.html"><code>KASAFIS</code></a></td><td>matches KASFISREFNO</td></tr>
+<tr><td><code>KASHARKASKOD</code></td><td><a href="KASAKART.html"><code>KASAKART</code></a></td><td>matches KASKOD</td></tr>
+<tr><td><code>KASHARCARKOD</code></td><td><a href="CARKART.html"><code>CARKART</code></a></td><td>matches CARKOD</td></tr>
+<tr><td><code>KASHARDOVKOD</code></td><td><a href="DOVTAN.html"><code>DOVTAN</code></a></td><td>matches DOVTANKOD</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/eta.tablo.rehberi/blob/main/en/modules/06-kasa.md#kasahar">Open on GitHub</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Collected from public sources. * means the table was seen in only one source. The descriptions start from the field names and the types are general. Not official ETA documentation. ETA is a trademark of ETA Bilgisayar.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/KASAHAR.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

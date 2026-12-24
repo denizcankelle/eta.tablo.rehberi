@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IRSFISTOPLAM tablosu: İrsaliyenin KDV oranına göre toplamları | ETA</title>
+<meta name="description" content="ETA IRSFISTOPLAM tablosu: İrsaliyenin KDV oranına göre toplamları. 27 alanın Türkçe açıklaması ve tipi: IFTTAR, IFTREFNO, IFTTIPI, IFTGCFLAG, IFTKAYONC, IFTIPTALFLAG.">
+<link rel="canonical" href="https://denizcankelle.github.io/eta.tablo.rehberi/tablo/IRSFISTOPLAM.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/eta.tablo.rehberi/tablo/IRSFISTOPLAM.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/IRSFISTOPLAM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ETA Tablo Rehberi", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "IRSFISTOPLAM", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/tablo/IRSFISTOPLAM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ETA Tablo Rehberi</a> / <a href="../tablolar.html#m3">İrsaliye</a></nav>
+<h1><code>IRSFISTOPLAM</code> tablosu</h1>
+<p>İrsaliyenin KDV oranına göre toplamları *. ETA veritabanında, İrsaliye modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>IFTTAR</code></td><td>Tarih</td><td>datetime</td></tr>
+<tr><td><code>IFTREFNO</code></td><td>Fişin referans numarası; başlık ve satırları bağlar</td><td>int</td></tr>
+<tr><td><code>IFTTIPI</code></td><td>Fiş tipi numarası</td><td>int</td></tr>
+<tr><td><code>IFTGCFLAG</code></td><td>Hareketin yönü (1 giriş, 2 çıkış)</td><td>int</td></tr>
+<tr><td><code>IFTKAYONC</code></td><td>Kayıt önceliği</td><td>int</td></tr>
+<tr><td><code>IFTIPTALFLAG</code></td><td>İptal edildi mi? Raporda 0 süzün</td><td>int</td></tr>
+<tr><td><code>IFTKAYNAK</code></td><td>Fişi oluşturan modül</td><td>int</td></tr>
+<tr><td><code>IFTIADEFLAG</code></td><td>İade mi?</td><td>int</td></tr>
+<tr><td><code>IFTKDVDAHILFLAG</code></td><td>KDV dahil mi?</td><td>int</td></tr>
+<tr><td><code>IFTCARKOD</code></td><td>Cari kodu</td><td>nvarchar</td></tr>
+<tr><td><code>IFTEVRAKNO1</code></td><td>Evrak numarası 1</td><td>nvarchar</td></tr>
+<tr><td><code>IFTEVRAKNO2</code></td><td>Evrak numarası 2</td><td>nvarchar</td></tr>
+<tr><td><code>IFTEVRAKNO3</code></td><td>Evrak numarası 3</td><td>nvarchar</td></tr>
+<tr><td><code>IFTKONU</code></td><td>Konu</td><td>int</td></tr>
+<tr><td><code>IFTTUTAR</code></td><td>Tutar</td><td>decimal</td></tr>
+<tr><td><code>IFTONCELIK</code></td><td>Öncelik</td><td>int</td></tr>
+<tr><td><code>IFTMATRAH</code></td><td>Matrah</td><td>decimal</td></tr>
+<tr><td><code>IFTORAN</code></td><td>Oran</td><td>decimal</td></tr>
+<tr><td><code>IFTKDVORAN</code></td><td>KDV oranı</td><td>decimal</td></tr>
+<tr><td><code>IFTDOVKOD</code></td><td>Döviz kodu</td><td>nvarchar</td></tr>
+<tr><td><code>IFTDOVTUR</code></td><td>Kur türü</td><td>nvarchar</td></tr>
+<tr><td><code>IFTDOVTUTAR</code></td><td>Döviz tutarı</td><td>decimal</td></tr>
+<tr><td><code>IFTVADETAR</code></td><td>Vade tarihi</td><td>datetime</td></tr>
+<tr><td><code>IFTACIKLAMA1</code></td><td>Açıklama 1</td><td>nvarchar</td></tr>
+<tr><td><code>IFTSAYI1</code></td><td>Adet 1</td><td>decimal</td></tr>
+<tr><td><code>IFTKARTKOD</code></td><td>Kart kodu</td><td>nvarchar</td></tr>
+<tr><td><code>IFTEFATFLAG</code></td><td>e-Fatura mı?</td><td>int</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>IFTREFNO</code></td><td><a href="IRSFIS.html"><code>IRSFIS</code></a></td><td>IRSFISREFNO ile eşleşir</td></tr>
+<tr><td><code>IFTCARKOD</code></td><td><a href="CARKART.html"><code>CARKART</code></a></td><td>CARKOD ile eşleşir</td></tr>
+<tr><td><code>IFTDOVKOD</code></td><td><a href="DOVTAN.html"><code>DOVTAN</code></a></td><td>DOVTANKOD ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/eta.tablo.rehberi/blob/main/moduller/04-irsaliye.md#irsfistoplam">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablodur. Açıklamalar alan adlarından yola çıkılarak yazıldı, tipler geneldir. ETA'nın resmî dokümanı değildir. ETA, ETA Bilgisayar'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/IRSFISTOPLAM.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

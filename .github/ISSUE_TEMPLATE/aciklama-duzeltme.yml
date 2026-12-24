@@ -1,0 +1,39 @@
+name: Açıklama düzeltme
+description: Yanlış veya eksik bir tablo ya da alan açıklamasını bildirin.
+title: "Düzeltme: "
+body:
+  - type: markdown
+    attributes:
+      value: Gerçek şirket verisi, ekran görüntüsündeki kişisel bilgi, şifre veya bağlantı bilgisi paylaşmayın. ETA dokümanından metin kopyalamayın; kendi cümlenizle yazın.
+  - type: input
+    id: tablo
+    attributes:
+      label: Tablo
+      placeholder: CARHAR
+    validations:
+      required: true
+  - type: input
+    id: alan
+    attributes:
+      label: Alan
+      description: Düzeltme tablonun kendisiyle ilgiliyse boş bırakın.
+      placeholder: CARHARVADETAR
+  - type: textarea
+    id: aciklama
+    attributes:
+      label: Doğru açıklama
+      description: Alan kod tutuyorsa kodları ve anlamlarını da yazın.
+    validations:
+      required: true
+  - type: input
+    id: surum
+    attributes:
+      label: ETA sürümü
+      placeholder: V.8-SQL veya V.11
+    validations:
+      required: true
+  - type: textarea
+    id: kaynak
+    attributes:
+      label: Nereden biliyorsunuz?
+      description: Örneğin veritabanında baktım, ETA üzerinde denedim, kaynak kodunda gördüm.

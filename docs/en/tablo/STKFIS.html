@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>STKFIS table: Stock slip headers | ETA</title>
+<meta name="description" content="ETA table STKFIS: Stock slip headers. Descriptions and types of its 34 fields: STKFISTAR, STKFISREFNO, STKFISTIPI, STKFISGCFLAG, STKFISKAYONC, STKFISOZELFIS.">
+<link rel="canonical" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/STKFIS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/eta.tablo.rehberi/tablo/STKFIS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/STKFIS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ETA Table Guide", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "STKFIS", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/STKFIS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ETA Table Guide</a> / <a href="../tablolar.html#m1">Items and Stock</a></nav>
+<h1><code>STKFIS</code> table</h1>
+<p>Stock slip headers. Part of the Items and Stock module in the ETA database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>STKFISTAR</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>STKFISREFNO</code></td><td>Reference number of the slip; links the header and its lines</td><td>int</td></tr>
+<tr><td><code>STKFISTIPI</code></td><td>Slip type number</td><td>int</td></tr>
+<tr><td><code>STKFISGCFLAG</code></td><td>Direction of the movement (1 in, 2 out)</td><td>int</td></tr>
+<tr><td><code>STKFISKAYONC</code></td><td>Record priority</td><td>int</td></tr>
+<tr><td><code>STKFISOZELFIS</code></td><td>Is a special slip?</td><td>int</td></tr>
+<tr><td><code>STKFISIADE</code></td><td>Is a return?</td><td>int</td></tr>
+<tr><td><code>STKFISKAYNAK</code></td><td>Module that created the slip</td><td>int</td></tr>
+<tr><td><code>STKFISCARKOD</code></td><td>Account code</td><td>nvarchar</td></tr>
+<tr><td><code>STKFISREFNO2</code></td><td>Reference number of the slip; links the header and its lines 2</td><td>int</td></tr>
+<tr><td><code>STKFISANADEPO</code></td><td>Main warehouse</td><td>nvarchar</td></tr>
+<tr><td><code>STKFISKARDEPO</code></td><td>Counter warehouse</td><td>nvarchar</td></tr>
+<tr><td><code>STKFISOZKOD1</code></td><td>Special code 1</td><td>nvarchar</td></tr>
+<tr><td><code>STKFISOZKOD2</code></td><td>Special code 2</td><td>nvarchar</td></tr>
+<tr><td><code>STKFISOZKOD3</code></td><td>Special code 3</td><td>nvarchar</td></tr>
+<tr><td><code>STKFISACIKLAMA1</code></td><td>Description 1</td><td>nvarchar</td></tr>
+<tr><td><code>STKFISACIKLAMA2</code></td><td>Description 2</td><td>nvarchar</td></tr>
+<tr><td><code>STKFISACIKLAMA3</code></td><td>Description 3</td><td>nvarchar</td></tr>
+<tr><td><code>STKFISEVRAKNO1</code></td><td>Document number 1</td><td>nvarchar</td></tr>
+<tr><td><code>STKFISEVRAKNO2</code></td><td>Document number 2</td><td>nvarchar</td></tr>
+<tr><td><code>STKFISEVRAKNO3</code></td><td>Document number 3</td><td>nvarchar</td></tr>
+<tr><td><code>STKFISDOVTAR</code></td><td>Rate date</td><td>datetime</td></tr>
+<tr><td><code>STKFISPARTIKOD</code></td><td>Batch code</td><td>nvarchar</td></tr>
+<tr><td><code>STKFISMASMER</code></td><td>Cost centre</td><td>nvarchar</td></tr>
+<tr><td><code>STKFISSEVNO</code></td><td>Access level</td><td>int</td></tr>
+<tr><td><code>STKFISISYKOD</code></td><td>Workplace code</td><td>nvarchar</td></tr>
+<tr><td><code>STKFISOTVFLAG</code></td><td>Has excise duty?</td><td>int</td></tr>
+<tr><td><code>STKFISTOPOTV</code></td><td>Total excise duty</td><td>decimal</td></tr>
+<tr><td><code>STKFISDOVKOD</code></td><td>Currency code</td><td>nvarchar</td></tr>
+<tr><td><code>STKFISDOVTUR</code></td><td>Rate type</td><td>nvarchar</td></tr>
+<tr><td><code>STKFISDOVKUR</code></td><td>Exchange rate</td><td>decimal</td></tr>
+<tr><td><code>STKFISDISTIP</code></td><td>External system type</td><td>int</td></tr>
+<tr><td><code>STKFISDISKOD</code></td><td>Code in the external system</td><td>nvarchar</td></tr>
+<tr><td><code>STKFISMUHREFNO</code></td><td>Reference number of the journal entry</td><td>int</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>STKFISTIPI</code></td><td><a href="STKFISTIP.html"><code>STKFISTIP</code></a></td><td>matches STKFTNO</td></tr>
+<tr><td><code>STKFISCARKOD</code></td><td><a href="CARKART.html"><code>CARKART</code></a></td><td>matches CARKOD</td></tr>
+<tr><td><code>STKFISANADEPO</code></td><td><a href="DEPO.html"><code>DEPO</code></a></td><td>matches DEPKOD</td></tr>
+<tr><td><code>STKFISDOVKOD</code></td><td><a href="DOVTAN.html"><code>DOVTAN</code></a></td><td>matches DOVTANKOD</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="STKHAR.html"><code>STKHAR</code></a></p>
+<p><a href="https://github.com/denizcankelle/eta.tablo.rehberi/blob/main/en/modules/02-stok.md#stkfis">Open on GitHub</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Collected from public sources. * means the table was seen in only one source. The descriptions start from the field names and the types are general. Not official ETA documentation. ETA is a trademark of ETA Bilgisayar.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/STKFIS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HIZMET table: Service cards | ETA</title>
+<meta name="description" content="ETA table HIZMET: Service cards. Descriptions and types of its 29 fields: HIZKOD, HIZADI, HIZGRUPKOD, HIZBIRIM, HIZKATSAYI, HIZBRMFIYAT.">
+<link rel="canonical" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/HIZMET.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/eta.tablo.rehberi/tablo/HIZMET.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/HIZMET.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ETA Table Guide", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "HIZMET", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/HIZMET.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ETA Table Guide</a> / <a href="../tablolar.html#m2">Invoices</a></nav>
+<h1><code>HIZMET</code> table</h1>
+<p>Service cards. Part of the Invoices module in the ETA database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>HIZKOD</code></td><td>Code</td><td>nvarchar</td></tr>
+<tr><td><code>HIZADI</code></td><td>Name</td><td>nvarchar</td></tr>
+<tr><td><code>HIZGRUPKOD</code></td><td>Group code</td><td>nvarchar</td></tr>
+<tr><td><code>HIZBIRIM</code></td><td>Unit</td><td>nvarchar</td></tr>
+<tr><td><code>HIZKATSAYI</code></td><td>Factor</td><td>decimal</td></tr>
+<tr><td><code>HIZBRMFIYAT</code></td><td>Unit price</td><td>decimal</td></tr>
+<tr><td><code>HIZFIYTUTAR</code></td><td>Price</td><td>decimal</td></tr>
+<tr><td><code>HIZFIYDOVKOD</code></td><td>Currency code of the price</td><td>nvarchar</td></tr>
+<tr><td><code>HIZOZKOD1</code></td><td>Special code 1</td><td>nvarchar</td></tr>
+<tr><td><code>HIZOZKOD2</code></td><td>Special code 2</td><td>nvarchar</td></tr>
+<tr><td><code>HIZOZKOD3</code></td><td>Special code 3</td><td>nvarchar</td></tr>
+<tr><td><code>HIZOZKOD4</code></td><td>Special code 4</td><td>nvarchar</td></tr>
+<tr><td><code>HIZOZKOD5</code></td><td>Special code 5</td><td>nvarchar</td></tr>
+<tr><td><code>HIZACIK1</code></td><td>Description 1</td><td>nvarchar</td></tr>
+<tr><td><code>HIZACIK2</code></td><td>Description 2</td><td>nvarchar</td></tr>
+<tr><td><code>HIZACIK3</code></td><td>Description 3</td><td>nvarchar</td></tr>
+<tr><td><code>HIZACIK4</code></td><td>Description 4</td><td>nvarchar</td></tr>
+<tr><td><code>HIZACIK5</code></td><td>Description 5</td><td>nvarchar</td></tr>
+<tr><td><code>HIZBARKOD</code></td><td>Barcode</td><td>nvarchar</td></tr>
+<tr><td><code>HIZMUHKOD</code></td><td>Ledger account code</td><td>nvarchar</td></tr>
+<tr><td><code>HIZMALMUHKOD</code></td><td>Cost ledger account code</td><td>nvarchar</td></tr>
+<tr><td><code>HIZOTVORAN</code></td><td>Excise duty rate</td><td>decimal</td></tr>
+<tr><td><code>HIZOTVTUTAR</code></td><td>Excise duty amount</td><td>decimal</td></tr>
+<tr><td><code>HIZEKCHAR1</code></td><td>Extra text field 1</td><td>nvarchar</td></tr>
+<tr><td><code>HIZEKCHAR2</code></td><td>Extra text field 2</td><td>nvarchar</td></tr>
+<tr><td><code>HIZEKINT1</code></td><td>Extra integer field 1</td><td>int</td></tr>
+<tr><td><code>HIZEKINT2</code></td><td>Extra integer field 2</td><td>int</td></tr>
+<tr><td><code>HIZEKDATE1</code></td><td>Extra date field 1</td><td>datetime</td></tr>
+<tr><td><code>HIZEKDATE2</code></td><td>Extra date field 2</td><td>datetime</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/eta.tablo.rehberi/blob/main/en/modules/03-fatura.md#hizmet">Open on GitHub</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Collected from public sources. * means the table was seen in only one source. The descriptions start from the field names and the types are general. Not official ETA documentation. ETA is a trademark of ETA Bilgisayar.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/HIZMET.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

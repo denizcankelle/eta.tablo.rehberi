@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FATFISTOPLAM tablosu: Faturanın KDV oranına göre toplamları | ETA</title>
+<meta name="description" content="ETA FATFISTOPLAM tablosu: Faturanın KDV oranına göre toplamları. 27 alanın Türkçe açıklaması ve tipi: FFTTAR, FFTREFNO, FFTTIPI, FFTGCFLAG, FFTKAYONC, FFTIPTALFLAG.">
+<link rel="canonical" href="https://denizcankelle.github.io/eta.tablo.rehberi/tablo/FATFISTOPLAM.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/eta.tablo.rehberi/tablo/FATFISTOPLAM.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/FATFISTOPLAM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ETA Tablo Rehberi", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FATFISTOPLAM", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/tablo/FATFISTOPLAM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ETA Tablo Rehberi</a> / <a href="../tablolar.html#m2">Fatura</a></nav>
+<h1><code>FATFISTOPLAM</code> tablosu</h1>
+<p>Faturanın KDV oranına göre toplamları *. ETA veritabanında, Fatura modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>FFTTAR</code></td><td>Tarih</td><td>datetime</td></tr>
+<tr><td><code>FFTREFNO</code></td><td>Fişin referans numarası; başlık ve satırları bağlar</td><td>int</td></tr>
+<tr><td><code>FFTTIPI</code></td><td>Fiş tipi numarası</td><td>int</td></tr>
+<tr><td><code>FFTGCFLAG</code></td><td>Hareketin yönü (1 giriş, 2 çıkış)</td><td>int</td></tr>
+<tr><td><code>FFTKAYONC</code></td><td>Kayıt önceliği</td><td>int</td></tr>
+<tr><td><code>FFTIPTALFLAG</code></td><td>İptal edildi mi? Raporda 0 süzün</td><td>int</td></tr>
+<tr><td><code>FFTKAYNAK</code></td><td>Fişi oluşturan modül</td><td>int</td></tr>
+<tr><td><code>FFTIADEFLAG</code></td><td>İade mi?</td><td>int</td></tr>
+<tr><td><code>FFTKDVDAHILFLAG</code></td><td>KDV dahil mi?</td><td>int</td></tr>
+<tr><td><code>FFTCARKOD</code></td><td>Cari kodu</td><td>nvarchar</td></tr>
+<tr><td><code>FFTEVRAKNO1</code></td><td>Evrak numarası 1</td><td>nvarchar</td></tr>
+<tr><td><code>FFTEVRAKNO2</code></td><td>Evrak numarası 2</td><td>nvarchar</td></tr>
+<tr><td><code>FFTEVRAKNO3</code></td><td>Evrak numarası 3</td><td>nvarchar</td></tr>
+<tr><td><code>FFTKONU</code></td><td>Konu</td><td>int</td></tr>
+<tr><td><code>FFTTUTAR</code></td><td>Tutar</td><td>decimal</td></tr>
+<tr><td><code>FFTONCELIK</code></td><td>Öncelik</td><td>int</td></tr>
+<tr><td><code>FFTMATRAH</code></td><td>Matrah</td><td>decimal</td></tr>
+<tr><td><code>FFTORAN</code></td><td>Oran</td><td>decimal</td></tr>
+<tr><td><code>FFTKDVORAN</code></td><td>KDV oranı</td><td>decimal</td></tr>
+<tr><td><code>FFTDOVKOD</code></td><td>Döviz kodu</td><td>nvarchar</td></tr>
+<tr><td><code>FFTDOVTUR</code></td><td>Kur türü</td><td>nvarchar</td></tr>
+<tr><td><code>FFTDOVTUTAR</code></td><td>Döviz tutarı</td><td>decimal</td></tr>
+<tr><td><code>FFTVADETAR</code></td><td>Vade tarihi</td><td>datetime</td></tr>
+<tr><td><code>FFTACIKLAMA1</code></td><td>Açıklama 1</td><td>nvarchar</td></tr>
+<tr><td><code>FFTSAYI1</code></td><td>Adet 1</td><td>decimal</td></tr>
+<tr><td><code>FFTKARTKOD</code></td><td>Kart kodu</td><td>nvarchar</td></tr>
+<tr><td><code>FFTEFATFLAG</code></td><td>e-Fatura mı?</td><td>int</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>FFTREFNO</code></td><td><a href="FATFIS.html"><code>FATFIS</code></a></td><td>FATFISREFNO ile eşleşir</td></tr>
+<tr><td><code>FFTCARKOD</code></td><td><a href="CARKART.html"><code>CARKART</code></a></td><td>CARKOD ile eşleşir</td></tr>
+<tr><td><code>FFTDOVKOD</code></td><td><a href="DOVTAN.html"><code>DOVTAN</code></a></td><td>DOVTANKOD ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/eta.tablo.rehberi/blob/main/moduller/03-fatura.md#fatfistoplam">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablodur. Açıklamalar alan adlarından yola çıkılarak yazıldı, tipler geneldir. ETA'nın resmî dokümanı değildir. ETA, ETA Bilgisayar'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/FATFISTOPLAM.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

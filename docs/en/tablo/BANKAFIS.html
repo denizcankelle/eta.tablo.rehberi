@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BANKAFIS table: Bank slip headers | ETA</title>
+<meta name="description" content="ETA table BANKAFIS: Bank slip headers. Descriptions and types of its 40 fields: BANFISTAR, BANFISREFNO, BANFISTIPI, BANFISKAYONC, BANFISOZELFIS, BANFISKAYNAK.">
+<link rel="canonical" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/BANKAFIS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/eta.tablo.rehberi/tablo/BANKAFIS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/BANKAFIS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ETA Table Guide", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "BANKAFIS", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/BANKAFIS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ETA Table Guide</a> / <a href="../tablolar.html#m6">Bank</a></nav>
+<h1><code>BANKAFIS</code> table</h1>
+<p>Bank slip headers. Part of the Bank module in the ETA database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>BANFISTAR</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>BANFISREFNO</code></td><td>Reference number of the slip; links the header and its lines</td><td>int</td></tr>
+<tr><td><code>BANFISTIPI</code></td><td>Slip type number</td><td>int</td></tr>
+<tr><td><code>BANFISKAYONC</code></td><td>Record priority</td><td>int</td></tr>
+<tr><td><code>BANFISOZELFIS</code></td><td>Is a special slip?</td><td>int</td></tr>
+<tr><td><code>BANFISKAYNAK</code></td><td>Module that created the slip</td><td>int</td></tr>
+<tr><td><code>BANFISGCFLAG</code></td><td>Direction of the movement (1 in, 2 out)</td><td>int</td></tr>
+<tr><td><code>BANFISKARREFNO</code></td><td>Reference number of the counter slip</td><td>int</td></tr>
+<tr><td><code>BANFISMUHREFNO</code></td><td>Reference number of the journal entry</td><td>int</td></tr>
+<tr><td><code>BANFISHESKOD</code></td><td>Account code</td><td>nvarchar</td></tr>
+<tr><td><code>BANFISHESADI</code></td><td>Account name</td><td>nvarchar</td></tr>
+<tr><td><code>BANFISOZKOD1</code></td><td>Special code 1</td><td>nvarchar</td></tr>
+<tr><td><code>BANFISOZKOD2</code></td><td>Special code 2</td><td>nvarchar</td></tr>
+<tr><td><code>BANFISOZKOD3</code></td><td>Special code 3</td><td>nvarchar</td></tr>
+<tr><td><code>BANFISACIKLAMA1</code></td><td>Description 1</td><td>nvarchar</td></tr>
+<tr><td><code>BANFISACIKLAMA2</code></td><td>Description 2</td><td>nvarchar</td></tr>
+<tr><td><code>BANFISACIKLAMA3</code></td><td>Description 3</td><td>nvarchar</td></tr>
+<tr><td><code>BANFISEVRAKNO1</code></td><td>Document number 1</td><td>nvarchar</td></tr>
+<tr><td><code>BANFISEVRAKNO2</code></td><td>Document number 2</td><td>nvarchar</td></tr>
+<tr><td><code>BANFISEVRAKNO3</code></td><td>Document number 3</td><td>nvarchar</td></tr>
+<tr><td><code>BANFISDOVTAR</code></td><td>Rate date</td><td>datetime</td></tr>
+<tr><td><code>BANFISBORCTOP</code></td><td>Total debit</td><td>decimal</td></tr>
+<tr><td><code>BANFISALACAKTOP</code></td><td>Total credit</td><td>decimal</td></tr>
+<tr><td><code>BANFISDOVBORCTOP</code></td><td>Total debit (foreign currency)</td><td>decimal</td></tr>
+<tr><td><code>BANFISDOVALACAKTOP</code></td><td>Total credit (foreign currency)</td><td>decimal</td></tr>
+<tr><td><code>BANFISHAZKOD</code></td><td>User who prepared it</td><td>nvarchar</td></tr>
+<tr><td><code>BANFISHAZTAR</code></td><td>Preparation date</td><td>datetime</td></tr>
+<tr><td><code>BANFISHAZNOT</code></td><td>Note of the preparer</td><td>nvarchar</td></tr>
+<tr><td><code>BANFISKONTKOD</code></td><td>User who checked it</td><td>nvarchar</td></tr>
+<tr><td><code>BANFISKONTTAR</code></td><td>Check date</td><td>datetime</td></tr>
+<tr><td><code>BANFISKONTNOT</code></td><td>Check note</td><td>nvarchar</td></tr>
+<tr><td><code>BANFISONAYKOD</code></td><td>User who approved it</td><td>nvarchar</td></tr>
+<tr><td><code>BANFISONAYTAR</code></td><td>Approval date</td><td>datetime</td></tr>
+<tr><td><code>BANFISONAYNOT</code></td><td>Approval note</td><td>nvarchar</td></tr>
+<tr><td><code>BANFISMASMER</code></td><td>Cost centre</td><td>nvarchar</td></tr>
+<tr><td><code>BANFISSEVNO</code></td><td>Access level</td><td>int</td></tr>
+<tr><td><code>BANFISISYKOD</code></td><td>Workplace code</td><td>nvarchar</td></tr>
+<tr><td><code>BANFISDOVKOD</code></td><td>Currency code</td><td>nvarchar</td></tr>
+<tr><td><code>BANFISDOVTUR</code></td><td>Rate type</td><td>nvarchar</td></tr>
+<tr><td><code>BANFISDOVKUR</code></td><td>Exchange rate</td><td>decimal</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BANFISTIPI</code></td><td><a href="BANFISTIP.html"><code>BANFISTIP</code></a></td><td>matches BANFTNO</td></tr>
+<tr><td><code>BANFISDOVKOD</code></td><td><a href="DOVTAN.html"><code>DOVTAN</code></a></td><td>matches DOVTANKOD</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="BANKAHAR.html"><code>BANKAHAR</code></a></p>
+<p><a href="https://github.com/denizcankelle/eta.tablo.rehberi/blob/main/en/modules/07-banka.md#bankafis">Open on GitHub</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Collected from public sources. * means the table was seen in only one source. The descriptions start from the field names and the types are general. Not official ETA documentation. ETA is a trademark of ETA Bilgisayar.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/BANKAFIS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

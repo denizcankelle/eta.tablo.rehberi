@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SIPFIS tablosu: Sipariş başlıkları | ETA</title>
+<meta name="description" content="ETA SIPFIS tablosu: Sipariş başlıkları. 84 alanın Türkçe açıklaması ve tipi: SIPFISTAR, SIPFISREFNO, SIPFISTIPI, SIPFISGCFLAG, SIPFISAKFLAG, SIPFISKAYONC.">
+<link rel="canonical" href="https://denizcankelle.github.io/eta.tablo.rehberi/tablo/SIPFIS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/eta.tablo.rehberi/tablo/SIPFIS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/SIPFIS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ETA Tablo Rehberi", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SIPFIS", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/tablo/SIPFIS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ETA Tablo Rehberi</a> / <a href="../tablolar.html#m4">Sipariş</a></nav>
+<h1><code>SIPFIS</code> tablosu</h1>
+<p>Sipariş başlıkları. ETA veritabanında, Sipariş modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>SIPFISTAR</code></td><td>Tarih</td><td>datetime</td></tr>
+<tr><td><code>SIPFISREFNO</code></td><td>Fişin referans numarası; başlık ve satırları bağlar</td><td>int</td></tr>
+<tr><td><code>SIPFISTIPI</code></td><td>Fiş tipi numarası</td><td>int</td></tr>
+<tr><td><code>SIPFISGCFLAG</code></td><td>Hareketin yönü (1 giriş, 2 çıkış)</td><td>int</td></tr>
+<tr><td><code>SIPFISAKFLAG</code></td><td>Sipariş açık mı kapalı mı *</td><td>int</td></tr>
+<tr><td><code>SIPFISKAYONC</code></td><td>Kayıt önceliği</td><td>int</td></tr>
+<tr><td><code>SIPFISKAYNAK</code></td><td>Fişi oluşturan modül</td><td>int</td></tr>
+<tr><td><code>SIPFISIRSREFNO</code></td><td>İrsaliyenin referans numarası</td><td>int</td></tr>
+<tr><td><code>SIPFISIRSTAR</code></td><td>İrsaliye tarihi</td><td>datetime</td></tr>
+<tr><td><code>SIPFISFATREFNO</code></td><td>Faturanın referans numarası</td><td>int</td></tr>
+<tr><td><code>SIPFISFATTAR</code></td><td>Fatura tarihi</td><td>datetime</td></tr>
+<tr><td><code>SIPFISFATFLAG</code></td><td>Faturalandı mı?</td><td>int</td></tr>
+<tr><td><code>SIPFISBASFLAG</code></td><td>Yazdırıldı mı?</td><td>int</td></tr>
+<tr><td><code>SIPFISKDVDAHILFLAG</code></td><td>KDV dahil mi?</td><td>int</td></tr>
+<tr><td><code>SIPFISTERMINTAR</code></td><td>Termin tarihi</td><td>datetime</td></tr>
+<tr><td><code>SIPFISTERMINSAAT</code></td><td>Termin saati</td><td>nvarchar</td></tr>
+<tr><td><code>SIPFISTESLIMTAR</code></td><td>Teslim tarihi</td><td>datetime</td></tr>
+<tr><td><code>SIPFISTESLIMFLAG</code></td><td>Teslim edildi mi?</td><td>int</td></tr>
+<tr><td><code>SIPFISVADETAR</code></td><td>Vade tarihi</td><td>datetime</td></tr>
+<tr><td><code>SIPFISANADEPO</code></td><td>Ana depo</td><td>nvarchar</td></tr>
+<tr><td><code>SIPFISPARTIKOD</code></td><td>Parti kodu</td><td>nvarchar</td></tr>
+<tr><td><code>SIPFISODEMEKOD</code></td><td>Ödeme planı kodu</td><td>nvarchar</td></tr>
+<tr><td><code>SIPFISSATKOD</code></td><td>Satış elemanı kodu</td><td>nvarchar</td></tr>
+<tr><td><code>SIPFISMASMER</code></td><td>Masraf merkezi</td><td>nvarchar</td></tr>
+<tr><td><code>SIPFISCARKOD</code></td><td>Cari kodu</td><td>nvarchar</td></tr>
+<tr><td><code>SIPFISCARUNVAN</code></td><td>Cari unvanı</td><td>nvarchar</td></tr>
+<tr><td><code>SIPFISEVRAKNO1</code></td><td>Evrak numarası 1</td><td>nvarchar</td></tr>
+<tr><td><code>SIPFISEVRAKNO2</code></td><td>Evrak numarası 2</td><td>nvarchar</td></tr>
+<tr><td><code>SIPFISEVRAKNO3</code></td><td>Evrak numarası 3</td><td>nvarchar</td></tr>
+<tr><td><code>SIPFISOZKOD1</code></td><td>Özel kod 1</td><td>nvarchar</td></tr>
+<tr><td><code>SIPFISOZKOD2</code></td><td>Özel kod 2</td><td>nvarchar</td></tr>
+<tr><td><code>SIPFISOZKOD3</code></td><td>Özel kod 3</td><td>nvarchar</td></tr>
+<tr><td><code>SIPFISACIKLAMA1</code></td><td>Açıklama 1</td><td>nvarchar</td></tr>
+<tr><td><code>SIPFISACIKLAMA2</code></td><td>Açıklama 2</td><td>nvarchar</td></tr>
+<tr><td><code>SIPFISACIKLAMA3</code></td><td>Açıklama 3</td><td>nvarchar</td></tr>
+<tr><td><code>SIPFISHAZKOD</code></td><td>Hazırlayan kullanıcı</td><td>nvarchar</td></tr>
+<tr><td><code>SIPFISHAZTAR</code></td><td>Hazırlama tarihi</td><td>datetime</td></tr>
+<tr><td><code>SIPFISHAZNOT</code></td><td>Hazırlayanın notu</td><td>nvarchar</td></tr>
+<tr><td><code>SIPFISKONTKOD</code></td><td>Kontrol eden kullanıcı</td><td>nvarchar</td></tr>
+<tr><td><code>SIPFISKONTTAR</code></td><td>Kontrol tarihi</td><td>datetime</td></tr>
+<tr><td><code>SIPFISKONTNOT</code></td><td>Kontrol notu</td><td>nvarchar</td></tr>
+<tr><td><code>SIPFISONAYKOD</code></td><td>Onaylayan kullanıcı</td><td>nvarchar</td></tr>
+<tr><td><code>SIPFISONAYTAR</code></td><td>Onay tarihi</td><td>datetime</td></tr>
+<tr><td><code>SIPFISONAYNOT</code></td><td>Onay notu</td><td>nvarchar</td></tr>
+<tr><td><code>SIPFISKDVORANI</code></td><td>KDV oranı</td><td>decimal</td></tr>
+<tr><td><code>SIPFISKDVVADETAR</code></td><td>KDV vade tarihi</td><td>datetime</td></tr>
+<tr><td><code>SIPFISMALTOP</code></td><td>Mal toplamı</td><td>decimal</td></tr>
+<tr><td><code>SIPFISKALINDYTOP</code></td><td>Satır iskontoları toplamı (yüzde)</td><td>decimal</td></tr>
+<tr><td><code>SIPFISKALINDTTOP</code></td><td>Satır iskontoları toplamı (tutar)</td><td>decimal</td></tr>
+<tr><td><code>SIPFISSATINDTOP</code></td><td>Satır indirimleri toplamı</td><td>decimal</td></tr>
+<tr><td><code>SIPFISGENINDTOP</code></td><td>Genel indirim toplamı</td><td>decimal</td></tr>
+<tr><td><code>SIPFISSATMASTOP</code></td><td>Satır masrafları toplamı</td><td>decimal</td></tr>
+<tr><td><code>SIPFISGENMASTOP</code></td><td>Genel masraf toplamı</td><td>decimal</td></tr>
+<tr><td><code>SIPFISBRUTTOPLAM</code></td><td>Brüt toplam</td><td>decimal</td></tr>
+<tr><td><code>SIPFISKDVMATRAHI</code></td><td>KDV matrahı</td><td>decimal</td></tr>
+<tr><td><code>SIPFISKDVTUTARI</code></td><td>KDV tutarı</td><td>decimal</td></tr>
+<tr><td><code>SIPFISARATOPLAM</code></td><td>Ara toplam</td><td>decimal</td></tr>
+<tr><td><code>SIPFISKDVALTIINDTOP</code></td><td>KDV sonrası indirim toplamı</td><td>decimal</td></tr>
+<tr><td><code>SIPFISKDVALTIEKTOP</code></td><td>KDV sonrası eklenen toplam</td><td>decimal</td></tr>
+<tr><td><code>SIPFISGENTOPLAM</code></td><td>Genel toplam</td><td>decimal</td></tr>
+<tr><td><code>SIPFISDOVTAR</code></td><td>Kur tarihi</td><td>datetime</td></tr>
+<tr><td><code>SIPFISDOVKOD</code></td><td>Döviz kodu</td><td>nvarchar</td></tr>
+<tr><td><code>SIPFISDOVTUR</code></td><td>Kur türü</td><td>nvarchar</td></tr>
+<tr><td><code>SIPFISDOVKUR</code></td><td>Döviz kuru</td><td>decimal</td></tr>
+<tr><td><code>SIPFISGENDOVTOP</code></td><td>Genel toplam (döviz)</td><td>decimal</td></tr>
+<tr><td><code>SIPFISSEVNO</code></td><td>Erişim seviyesi</td><td>int</td></tr>
+<tr><td><code>SIPFISISYKOD</code></td><td>İş yeri kodu</td><td>nvarchar</td></tr>
+<tr><td><code>SIPFISOTVFLAG</code></td><td>ÖTV var mı?</td><td>int</td></tr>
+<tr><td><code>SIPFISTOPOTV</code></td><td>Toplam ÖTV</td><td>decimal</td></tr>
+<tr><td><code>SIPFISADRESNO</code></td><td>Adres numarası</td><td>int</td></tr>
+<tr><td><code>SIPFISADRES1</code></td><td>Adres 1</td><td>nvarchar</td></tr>
+<tr><td><code>SIPFISADRES2</code></td><td>Adres 2</td><td>nvarchar</td></tr>
+<tr><td><code>SIPFISADRES3</code></td><td>Adres 3</td><td>nvarchar</td></tr>
+<tr><td><code>SIPFISPOSTAKOD</code></td><td>Posta kodu</td><td>nvarchar</td></tr>
+<tr><td><code>SIPFISULKE</code></td><td>Ülke</td><td>nvarchar</td></tr>
+<tr><td><code>SIPFISIL</code></td><td>İl</td><td>nvarchar</td></tr>
+<tr><td><code>SIPFISILCE</code></td><td>İlçe</td><td>nvarchar</td></tr>
+<tr><td><code>SIPFISVERDAIRE</code></td><td>Vergi dairesi</td><td>nvarchar</td></tr>
+<tr><td><code>SIPFISVERHESNO</code></td><td>Vergi numarası</td><td>nvarchar</td></tr>
+<tr><td><code>SIPFISKAPALIFLAG</code></td><td>Kapalı mı?</td><td>int</td></tr>
+<tr><td><code>SIPFISTCKIMLIKNO</code></td><td>T.C. kimlik numarası</td><td>nvarchar</td></tr>
+<tr><td><code>SIPFISEFATFLAG</code></td><td>e-Fatura mı?</td><td>int</td></tr>
+<tr><td><code>SIPFISDISTIP</code></td><td>Dış sistem tipi</td><td>int</td></tr>
+<tr><td><code>SIPFISDISKOD</code></td><td>Dış sistemdeki kodu</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>SIPFISTIPI</code></td><td><a href="SIPFISTIP.html"><code>SIPFISTIP</code></a></td><td>SIPFTNO ile eşleşir</td></tr>
+<tr><td><code>SIPFISANADEPO</code></td><td><a href="DEPO.html"><code>DEPO</code></a></td><td>DEPKOD ile eşleşir</td></tr>
+<tr><td><code>SIPFISCARKOD</code></td><td><a href="CARKART.html"><code>CARKART</code></a></td><td>CARKOD ile eşleşir</td></tr>
+<tr><td><code>SIPFISDOVKOD</code></td><td><a href="DOVTAN.html"><code>DOVTAN</code></a></td><td>DOVTANKOD ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="SIPHAR.html"><code>SIPHAR</code></a>, <a href="SIPFISTOPLAM.html"><code>SIPFISTOPLAM</code></a></p>
+<p><a href="https://github.com/denizcankelle/eta.tablo.rehberi/blob/main/moduller/05-siparis.md#sipfis">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablodur. Açıklamalar alan adlarından yola çıkılarak yazıldı, tipler geneldir. ETA'nın resmî dokümanı değildir. ETA, ETA Bilgisayar'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/SIPFIS.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

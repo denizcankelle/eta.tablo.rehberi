@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CARFIS table: Account slip headers | ETA</title>
+<meta name="description" content="ETA table CARFIS: Account slip headers. Descriptions and types of its 41 fields: CARFISTAR, CARFISREFNO, CARFISTIPI, CARFISKAYONC, CARFISOZELFIS, CARFISKAYNAK.">
+<link rel="canonical" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/CARFIS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/eta.tablo.rehberi/tablo/CARFIS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/CARFIS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ETA Table Guide", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CARFIS", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/CARFIS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ETA Table Guide</a> / <a href="../tablolar.html#m0">Customers and Vendors</a></nav>
+<h1><code>CARFIS</code> table</h1>
+<p>Account slip headers. Part of the Customers and Vendors module in the ETA database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>CARFISTAR</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>CARFISREFNO</code></td><td>Reference number of the slip; links the header and its lines</td><td>int</td></tr>
+<tr><td><code>CARFISTIPI</code></td><td>Slip type number</td><td>int</td></tr>
+<tr><td><code>CARFISKAYONC</code></td><td>Record priority</td><td>int</td></tr>
+<tr><td><code>CARFISOZELFIS</code></td><td>Is a special slip?</td><td>int</td></tr>
+<tr><td><code>CARFISKAYNAK</code></td><td>Module that created the slip</td><td>int</td></tr>
+<tr><td><code>CARFISKARREFNO</code></td><td>Reference number of the counter slip</td><td>int</td></tr>
+<tr><td><code>CARFISMUHREFNO</code></td><td>Reference number of the journal entry</td><td>int</td></tr>
+<tr><td><code>CARFISCARKOD</code></td><td>Account code</td><td>nvarchar</td></tr>
+<tr><td><code>CARFISCARUNVAN</code></td><td>Account name</td><td>nvarchar</td></tr>
+<tr><td><code>CARFISCARKARSIKOD</code></td><td>Counter account code</td><td>nvarchar</td></tr>
+<tr><td><code>CARFISCARKARSIUNVAN</code></td><td>Counter account name</td><td>nvarchar</td></tr>
+<tr><td><code>CARFISOZKOD1</code></td><td>Special code 1</td><td>nvarchar</td></tr>
+<tr><td><code>CARFISOZKOD2</code></td><td>Special code 2</td><td>nvarchar</td></tr>
+<tr><td><code>CARFISOZKOD3</code></td><td>Special code 3</td><td>nvarchar</td></tr>
+<tr><td><code>CARFISACIKLAMA1</code></td><td>Description 1</td><td>nvarchar</td></tr>
+<tr><td><code>CARFISACIKLAMA2</code></td><td>Description 2</td><td>nvarchar</td></tr>
+<tr><td><code>CARFISACIKLAMA3</code></td><td>Description 3</td><td>nvarchar</td></tr>
+<tr><td><code>CARFISEVRAKNO1</code></td><td>Document number 1</td><td>nvarchar</td></tr>
+<tr><td><code>CARFISEVRAKNO2</code></td><td>Document number 2</td><td>nvarchar</td></tr>
+<tr><td><code>CARFISEVRAKNO3</code></td><td>Document number 3</td><td>nvarchar</td></tr>
+<tr><td><code>CARFISDOVTAR</code></td><td>Rate date</td><td>datetime</td></tr>
+<tr><td><code>CARFISBORCTOP</code></td><td>Total debit</td><td>decimal</td></tr>
+<tr><td><code>CARFISALACAKTOP</code></td><td>Total credit</td><td>decimal</td></tr>
+<tr><td><code>CARFISDOVBORCTOP</code></td><td>Total debit (foreign currency)</td><td>decimal</td></tr>
+<tr><td><code>CARFISDOVALACAKTOP</code></td><td>Total credit (foreign currency)</td><td>decimal</td></tr>
+<tr><td><code>CARFISHAZKOD</code></td><td>User who prepared it</td><td>nvarchar</td></tr>
+<tr><td><code>CARFISHAZTAR</code></td><td>Preparation date</td><td>datetime</td></tr>
+<tr><td><code>CARFISHAZNOT</code></td><td>Note of the preparer</td><td>nvarchar</td></tr>
+<tr><td><code>CARFISKONTKOD</code></td><td>User who checked it</td><td>nvarchar</td></tr>
+<tr><td><code>CARFISKONTTAR</code></td><td>Check date</td><td>datetime</td></tr>
+<tr><td><code>CARFISKONTNOT</code></td><td>Check note</td><td>nvarchar</td></tr>
+<tr><td><code>CARFISONAYKOD</code></td><td>User who approved it</td><td>nvarchar</td></tr>
+<tr><td><code>CARFISONAYTAR</code></td><td>Approval date</td><td>datetime</td></tr>
+<tr><td><code>CARFISONAYNOT</code></td><td>Approval note</td><td>nvarchar</td></tr>
+<tr><td><code>CARFISMASMER</code></td><td>Cost centre</td><td>nvarchar</td></tr>
+<tr><td><code>CARFISSEVNO</code></td><td>Access level</td><td>int</td></tr>
+<tr><td><code>CARFISISYKOD</code></td><td>Workplace code</td><td>nvarchar</td></tr>
+<tr><td><code>CARFISDOVKOD</code></td><td>Currency code</td><td>nvarchar</td></tr>
+<tr><td><code>CARFISDOVTUR</code></td><td>Rate type</td><td>nvarchar</td></tr>
+<tr><td><code>CARFISDOVKUR</code></td><td>Exchange rate</td><td>decimal</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>CARFISTIPI</code></td><td><a href="CARFISTIP.html"><code>CARFISTIP</code></a></td><td>matches CARFTNO</td></tr>
+<tr><td><code>CARFISCARKOD</code></td><td><a href="CARKART.html"><code>CARKART</code></a></td><td>matches CARKOD</td></tr>
+<tr><td><code>CARFISDOVKOD</code></td><td><a href="DOVTAN.html"><code>DOVTAN</code></a></td><td>matches DOVTANKOD</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="CARHAR.html"><code>CARHAR</code></a></p>
+<p><a href="https://github.com/denizcankelle/eta.tablo.rehberi/blob/main/en/modules/01-cari.md#carfis">Open on GitHub</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Collected from public sources. * means the table was seen in only one source. The descriptions start from the field names and the types are general. Not official ETA documentation. ETA is a trademark of ETA Bilgisayar.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/CARFIS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

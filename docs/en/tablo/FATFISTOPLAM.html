@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FATFISTOPLAM table: Invoice totals by VAT rate | ETA</title>
+<meta name="description" content="ETA table FATFISTOPLAM: Invoice totals by VAT rate. Descriptions and types of its 27 fields: FFTTAR, FFTREFNO, FFTTIPI, FFTGCFLAG, FFTKAYONC, FFTIPTALFLAG.">
+<link rel="canonical" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/FATFISTOPLAM.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/eta.tablo.rehberi/tablo/FATFISTOPLAM.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/FATFISTOPLAM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ETA Table Guide", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FATFISTOPLAM", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/FATFISTOPLAM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ETA Table Guide</a> / <a href="../tablolar.html#m2">Invoices</a></nav>
+<h1><code>FATFISTOPLAM</code> table</h1>
+<p>Invoice totals by VAT rate *. Part of the Invoices module in the ETA database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>FFTTAR</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>FFTREFNO</code></td><td>Reference number of the slip; links the header and its lines</td><td>int</td></tr>
+<tr><td><code>FFTTIPI</code></td><td>Slip type number</td><td>int</td></tr>
+<tr><td><code>FFTGCFLAG</code></td><td>Direction of the movement (1 in, 2 out)</td><td>int</td></tr>
+<tr><td><code>FFTKAYONC</code></td><td>Record priority</td><td>int</td></tr>
+<tr><td><code>FFTIPTALFLAG</code></td><td>Is cancelled? Filter 0 in reports</td><td>int</td></tr>
+<tr><td><code>FFTKAYNAK</code></td><td>Module that created the slip</td><td>int</td></tr>
+<tr><td><code>FFTIADEFLAG</code></td><td>Is a return?</td><td>int</td></tr>
+<tr><td><code>FFTKDVDAHILFLAG</code></td><td>Is VAT included?</td><td>int</td></tr>
+<tr><td><code>FFTCARKOD</code></td><td>Account code</td><td>nvarchar</td></tr>
+<tr><td><code>FFTEVRAKNO1</code></td><td>Document number 1</td><td>nvarchar</td></tr>
+<tr><td><code>FFTEVRAKNO2</code></td><td>Document number 2</td><td>nvarchar</td></tr>
+<tr><td><code>FFTEVRAKNO3</code></td><td>Document number 3</td><td>nvarchar</td></tr>
+<tr><td><code>FFTKONU</code></td><td>Subject</td><td>int</td></tr>
+<tr><td><code>FFTTUTAR</code></td><td>Amount</td><td>decimal</td></tr>
+<tr><td><code>FFTONCELIK</code></td><td>Priority</td><td>int</td></tr>
+<tr><td><code>FFTMATRAH</code></td><td>Tax base</td><td>decimal</td></tr>
+<tr><td><code>FFTORAN</code></td><td>Rate</td><td>decimal</td></tr>
+<tr><td><code>FFTKDVORAN</code></td><td>VAT rate</td><td>decimal</td></tr>
+<tr><td><code>FFTDOVKOD</code></td><td>Currency code</td><td>nvarchar</td></tr>
+<tr><td><code>FFTDOVTUR</code></td><td>Rate type</td><td>nvarchar</td></tr>
+<tr><td><code>FFTDOVTUTAR</code></td><td>Amount in foreign currency</td><td>decimal</td></tr>
+<tr><td><code>FFTVADETAR</code></td><td>Due date</td><td>datetime</td></tr>
+<tr><td><code>FFTACIKLAMA1</code></td><td>Description 1</td><td>nvarchar</td></tr>
+<tr><td><code>FFTSAYI1</code></td><td>Count 1</td><td>decimal</td></tr>
+<tr><td><code>FFTKARTKOD</code></td><td>Card code</td><td>nvarchar</td></tr>
+<tr><td><code>FFTEFATFLAG</code></td><td>Is an e-invoice?</td><td>int</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>FFTREFNO</code></td><td><a href="FATFIS.html"><code>FATFIS</code></a></td><td>matches FATFISREFNO</td></tr>
+<tr><td><code>FFTCARKOD</code></td><td><a href="CARKART.html"><code>CARKART</code></a></td><td>matches CARKOD</td></tr>
+<tr><td><code>FFTDOVKOD</code></td><td><a href="DOVTAN.html"><code>DOVTAN</code></a></td><td>matches DOVTANKOD</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/eta.tablo.rehberi/blob/main/en/modules/03-fatura.md#fatfistoplam">Open on GitHub</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Collected from public sources. * means the table was seen in only one source. The descriptions start from the field names and the types are general. Not official ETA documentation. ETA is a trademark of ETA Bilgisayar.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/FATFISTOPLAM.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

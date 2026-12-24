@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FATFIS table: Invoice headers | ETA</title>
+<meta name="description" content="ETA table FATFIS: Invoice headers. Descriptions and types of its 91 fields: FATFISTAR, FATFISREFNO, FATFISTIPI, FATFISGCFLAG, FATFISKAYONC, FATFISIPTALFLAG.">
+<link rel="canonical" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/FATFIS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/eta.tablo.rehberi/tablo/FATFIS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/FATFIS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ETA Table Guide", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FATFIS", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/FATFIS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ETA Table Guide</a> / <a href="../tablolar.html#m2">Invoices</a></nav>
+<h1><code>FATFIS</code> table</h1>
+<p>Invoice headers. Part of the Invoices module in the ETA database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>FATFISTAR</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>FATFISREFNO</code></td><td>Reference number of the invoice; links to its lines</td><td>int</td></tr>
+<tr><td><code>FATFISTIPI</code></td><td>Invoice type number (1 purchase invoice; defined in <code>FATFISTIP</code>)</td><td>int</td></tr>
+<tr><td><code>FATFISGCFLAG</code></td><td>Direction of the movement (1 in, 2 out)</td><td>int</td></tr>
+<tr><td><code>FATFISKAYONC</code></td><td>Record priority</td><td>int</td></tr>
+<tr><td><code>FATFISIPTALFLAG</code></td><td>Is cancelled? Filter 0 in reports</td><td>int</td></tr>
+<tr><td><code>FATFISKAYNAK</code></td><td>Module that created the slip</td><td>int</td></tr>
+<tr><td><code>FATFISSTKREFNO</code></td><td>Reference number of the stock slip</td><td>int</td></tr>
+<tr><td><code>FATFISCARREFNO</code></td><td>Reference number of the account slip</td><td>int</td></tr>
+<tr><td><code>FATFISMUHREFNO</code></td><td>Reference number of the journal entry</td><td>int</td></tr>
+<tr><td><code>FATFISKASREFNO</code></td><td>Reference number of the cash slip</td><td>int</td></tr>
+<tr><td><code>FATFISBANREFNO</code></td><td>Reference number of the bank slip</td><td>int</td></tr>
+<tr><td><code>FATFISKAPFLAG</code></td><td>Is a paid (closed) invoice?</td><td>int</td></tr>
+<tr><td><code>FATFISBASFLAG</code></td><td>Has it been printed?</td><td>int</td></tr>
+<tr><td><code>FATFISOZELFIS</code></td><td>Is a special slip?</td><td>int</td></tr>
+<tr><td><code>FATFISDEPOFLAG</code></td><td>Create a warehouse movement?</td><td>int</td></tr>
+<tr><td><code>FATFISIADEFLAG</code></td><td>Is a return?</td><td>int</td></tr>
+<tr><td><code>FATFISKDVDAHILFLAG</code></td><td>Is VAT included?</td><td>int</td></tr>
+<tr><td><code>FATFISTEVKIFATFLAG</code></td><td>Has VAT withholding?</td><td>int</td></tr>
+<tr><td><code>FATFISANADEPO</code></td><td>Main warehouse</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISPARTIKOD</code></td><td>Batch code</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISODEMEKOD</code></td><td>Payment plan code</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISSATKOD</code></td><td>Salesperson code</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISMASMER</code></td><td>Cost centre</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISCARKOD</code></td><td>Account code</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISCARUNVAN</code></td><td>Account name</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISADRESNO</code></td><td>Address number</td><td>int</td></tr>
+<tr><td><code>FATFISADRES1</code></td><td>Address 1</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISADRES2</code></td><td>Address 2</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISADRES3</code></td><td>Address 3</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISPOSTAKOD</code></td><td>Postcode</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISULKE</code></td><td>Country</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISIL</code></td><td>Province</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISILCE</code></td><td>District</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISVERDAIRE</code></td><td>Tax office</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISVERHESNO</code></td><td>Tax number</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISSAAT</code></td><td>Time</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISVADETAR</code></td><td>Due date</td><td>datetime</td></tr>
+<tr><td><code>FATFISKDVVADETAR</code></td><td>VAT due date</td><td>datetime</td></tr>
+<tr><td><code>FATFISIRSTAR</code></td><td>Delivery note date</td><td>datetime</td></tr>
+<tr><td><code>FATFISIRSNO</code></td><td>Delivery note number</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISEVRAKNO1</code></td><td>Document number 1</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISEVRAKNO2</code></td><td>Document number 2</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISEVRAKNO3</code></td><td>Document number 3</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISOZKOD1</code></td><td>Special code 1</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISOZKOD2</code></td><td>Special code 2</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISOZKOD3</code></td><td>Special code 3</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISACIKLAMA1</code></td><td>Description 1</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISACIKLAMA2</code></td><td>Description 2</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISACIKLAMA3</code></td><td>Description 3</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISHAZKOD</code></td><td>User who prepared it</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISHAZTAR</code></td><td>Preparation date</td><td>datetime</td></tr>
+<tr><td><code>FATFISHAZNOT</code></td><td>Note of the preparer</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISKONTKOD</code></td><td>User who checked it</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISKONTTAR</code></td><td>Check date</td><td>datetime</td></tr>
+<tr><td><code>FATFISKONTNOT</code></td><td>Check note</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISONAYKOD</code></td><td>User who approved it</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISONAYTAR</code></td><td>Approval date</td><td>datetime</td></tr>
+<tr><td><code>FATFISONAYNOT</code></td><td>Approval note</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISKDVORANI</code></td><td>VAT rate</td><td>decimal</td></tr>
+<tr><td><code>FATFISMALTOP</code></td><td>Total of goods</td><td>decimal</td></tr>
+<tr><td><code>FATFISKALINDYTOP</code></td><td>Total line discounts (percentage)</td><td>decimal</td></tr>
+<tr><td><code>FATFISKALINDTTOP</code></td><td>Total line discounts (amount)</td><td>decimal</td></tr>
+<tr><td><code>FATFISSATINDTOP</code></td><td>Total line reductions</td><td>decimal</td></tr>
+<tr><td><code>FATFISGENINDTOP</code></td><td>Total general discount</td><td>decimal</td></tr>
+<tr><td><code>FATFISSATMASTOP</code></td><td>Total line expenses</td><td>decimal</td></tr>
+<tr><td><code>FATFISGENMASTOP</code></td><td>Total general expense</td><td>decimal</td></tr>
+<tr><td><code>FATFISBRUTTOPLAM</code></td><td>Gross total</td><td>decimal</td></tr>
+<tr><td><code>FATFISKDVMATRAHI</code></td><td>VAT base</td><td>decimal</td></tr>
+<tr><td><code>FATFISKDVTUTARI</code></td><td>VAT amount</td><td>decimal</td></tr>
+<tr><td><code>FATFISARATOPLAM</code></td><td>Subtotal</td><td>decimal</td></tr>
+<tr><td><code>FATFISKDVALTIINDTOP</code></td><td>Total discount after VAT</td><td>decimal</td></tr>
+<tr><td><code>FATFISKDVALTIEKTOP</code></td><td>Total added after VAT</td><td>decimal</td></tr>
+<tr><td><code>FATFISGENTOPLAM</code></td><td>Grand total</td><td>decimal</td></tr>
+<tr><td><code>FATFISTEVTUTAR</code></td><td>VAT withholding amount</td><td>decimal</td></tr>
+<tr><td><code>FATFISDOVTAR</code></td><td>Rate date</td><td>datetime</td></tr>
+<tr><td><code>FATFISDOVKOD</code></td><td>Currency code</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISDOVTUR</code></td><td>Rate type</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISDOVKUR</code></td><td>Exchange rate</td><td>decimal</td></tr>
+<tr><td><code>FATFISGENDOVTOP</code></td><td>Grand total (foreign currency)</td><td>decimal</td></tr>
+<tr><td><code>FATFISTEVNO</code></td><td>VAT withholding number</td><td>int</td></tr>
+<tr><td><code>FATFISTEVORAN</code></td><td>VAT withholding rate</td><td>decimal</td></tr>
+<tr><td><code>FATFISSEVNO</code></td><td>Access level</td><td>int</td></tr>
+<tr><td><code>FATFISISYKOD</code></td><td>Workplace code</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISOTVFLAG</code></td><td>Has excise duty?</td><td>int</td></tr>
+<tr><td><code>FATFISTOPOTV</code></td><td>Total excise duty</td><td>decimal</td></tr>
+<tr><td><code>FATFISTCKIMLIKNO</code></td><td>National ID number</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISEFATFLAG</code></td><td>Is an e-invoice?</td><td>int</td></tr>
+<tr><td><code>FATFISDISTIP</code></td><td>External system type</td><td>int</td></tr>
+<tr><td><code>FATFISDISKOD</code></td><td>Code in the external system</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISKASKOD</code></td><td>Cash account code</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>FATFISTIPI</code></td><td><a href="FATFISTIP.html"><code>FATFISTIP</code></a></td><td>matches FATFTNO</td></tr>
+<tr><td><code>FATFISANADEPO</code></td><td><a href="DEPO.html"><code>DEPO</code></a></td><td>matches DEPKOD</td></tr>
+<tr><td><code>FATFISCARKOD</code></td><td><a href="CARKART.html"><code>CARKART</code></a></td><td>matches CARKOD</td></tr>
+<tr><td><code>FATFISDOVKOD</code></td><td><a href="DOVTAN.html"><code>DOVTAN</code></a></td><td>matches DOVTANKOD</td></tr>
+<tr><td><code>FATFISKASKOD</code></td><td><a href="KASAKART.html"><code>KASAKART</code></a></td><td>matches KASKOD</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="FATHAR.html"><code>FATHAR</code></a>, <a href="FATFISTOPLAM.html"><code>FATFISTOPLAM</code></a></p>
+<p><a href="https://github.com/denizcankelle/eta.tablo.rehberi/blob/main/en/modules/03-fatura.md#fatfis">Open on GitHub</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Collected from public sources. * means the table was seen in only one source. The descriptions start from the field names and the types are general. Not official ETA documentation. ETA is a trademark of ETA Bilgisayar.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/FATFIS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

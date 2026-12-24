@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FATHAR table: Invoice lines | ETA</title>
+<meta name="description" content="ETA table FATHAR: Invoice lines. Descriptions and types of its 89 fields: FATHARTAR, FATHARREFNO, FATHARTIPI, FATHARGCFLAG, FATHARKAYONC, FATHARIPTALFLAG.">
+<link rel="canonical" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/FATHAR.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/eta.tablo.rehberi/tablo/FATHAR.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/FATHAR.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ETA Table Guide", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FATHAR", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/FATHAR.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ETA Table Guide</a> / <a href="../tablolar.html#m2">Invoices</a></nav>
+<h1><code>FATHAR</code> table</h1>
+<p>Invoice lines. Part of the Invoices module in the ETA database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>FATHARTAR</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>FATHARREFNO</code></td><td>Reference number of the slip; links the header and its lines</td><td>int</td></tr>
+<tr><td><code>FATHARTIPI</code></td><td>Slip type number</td><td>int</td></tr>
+<tr><td><code>FATHARGCFLAG</code></td><td>Direction of the movement (1 in, 2 out)</td><td>int</td></tr>
+<tr><td><code>FATHARKAYONC</code></td><td>Record priority</td><td>int</td></tr>
+<tr><td><code>FATHARIPTALFLAG</code></td><td>Is cancelled? Filter 0 in reports</td><td>int</td></tr>
+<tr><td><code>FATHARKAYNAK</code></td><td>Module that created the slip</td><td>int</td></tr>
+<tr><td><code>FATHARIADE</code></td><td>Is a return?</td><td>int</td></tr>
+<tr><td><code>FATHARCARKOD</code></td><td>Account code</td><td>nvarchar</td></tr>
+<tr><td><code>FATHARSIRANO</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>FATHARSTKKOD</code></td><td>Item code</td><td>nvarchar</td></tr>
+<tr><td><code>FATHARSTKCINS</code></td><td>Item name</td><td>nvarchar</td></tr>
+<tr><td><code>FATHARSTKBRM</code></td><td>Unit</td><td>nvarchar</td></tr>
+<tr><td><code>FATHARDEPOKOD</code></td><td>Warehouse code</td><td>nvarchar</td></tr>
+<tr><td><code>FATHARBARKOD</code></td><td>Barcode</td><td>nvarchar</td></tr>
+<tr><td><code>FATHAROZDESKOD</code></td><td>Identical item code</td><td>nvarchar</td></tr>
+<tr><td><code>FATHARBENZERKOD</code></td><td>Similar item code</td><td>nvarchar</td></tr>
+<tr><td><code>FATHARMIKTAR</code></td><td>Quantity</td><td>decimal</td></tr>
+<tr><td><code>FATHARMIKTAR2</code></td><td>Quantity 2</td><td>decimal</td></tr>
+<tr><td><code>FATHARMIKTAR3</code></td><td>Quantity 3</td><td>decimal</td></tr>
+<tr><td><code>FATHARMIKTAR4</code></td><td>Quantity 4</td><td>decimal</td></tr>
+<tr><td><code>FATHARMIKTAR5</code></td><td>Quantity 5</td><td>decimal</td></tr>
+<tr><td><code>FATHARFIYTIP</code></td><td>Price type</td><td>nvarchar</td></tr>
+<tr><td><code>FATHARFIYAT</code></td><td>Unit price</td><td>decimal</td></tr>
+<tr><td><code>FATHARTUTAR</code></td><td>Amount</td><td>decimal</td></tr>
+<tr><td><code>FATHARDOVKOD</code></td><td>Currency code</td><td>nvarchar</td></tr>
+<tr><td><code>FATHARDOVTUR</code></td><td>Rate type</td><td>nvarchar</td></tr>
+<tr><td><code>FATHARDOVTUTAR</code></td><td>Amount in foreign currency</td><td>decimal</td></tr>
+<tr><td><code>FATHAROZKOD</code></td><td>Special code</td><td>nvarchar</td></tr>
+<tr><td><code>FATHARACIKLAMA</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>FATHARKDVYUZ</code></td><td>VAT percentage</td><td>decimal</td></tr>
+<tr><td><code>FATHARISKYUZ1</code></td><td>Discount percentage 1</td><td>decimal</td></tr>
+<tr><td><code>FATHARISKYUZ2</code></td><td>Discount percentage 2</td><td>decimal</td></tr>
+<tr><td><code>FATHARISKYUZ3</code></td><td>Discount percentage 3</td><td>decimal</td></tr>
+<tr><td><code>FATHARISKYUZ4</code></td><td>Discount percentage 4</td><td>decimal</td></tr>
+<tr><td><code>FATHARISKYUZ5</code></td><td>Discount percentage 5</td><td>decimal</td></tr>
+<tr><td><code>FATHARISKYTUT1</code></td><td>Discount amount from the percentage 1</td><td>decimal</td></tr>
+<tr><td><code>FATHARISKYTUT2</code></td><td>Discount amount from the percentage 2</td><td>decimal</td></tr>
+<tr><td><code>FATHARISKYTUT3</code></td><td>Discount amount from the percentage 3</td><td>decimal</td></tr>
+<tr><td><code>FATHARISKYTUT4</code></td><td>Discount amount from the percentage 4</td><td>decimal</td></tr>
+<tr><td><code>FATHARISKYTUT5</code></td><td>Discount amount from the percentage 5</td><td>decimal</td></tr>
+<tr><td><code>FATHARISKGTUT1</code></td><td>Discount amount entered by hand 1</td><td>decimal</td></tr>
+<tr><td><code>FATHARISKGTUT2</code></td><td>Discount amount entered by hand 2</td><td>decimal</td></tr>
+<tr><td><code>FATHARISKGTUT3</code></td><td>Discount amount entered by hand 3</td><td>decimal</td></tr>
+<tr><td><code>FATHARISKGTUT4</code></td><td>Discount amount entered by hand 4</td><td>decimal</td></tr>
+<tr><td><code>FATHARISKGTUT5</code></td><td>Discount amount entered by hand 5</td><td>decimal</td></tr>
+<tr><td><code>FATHARDIGERIND</code></td><td>Other discounts</td><td>decimal</td></tr>
+<tr><td><code>FATHARTOPLAMIND</code></td><td>Total discount</td><td>decimal</td></tr>
+<tr><td><code>FATHARKDVMATRAH</code></td><td>VAT base</td><td>decimal</td></tr>
+<tr><td><code>FATHARKDVTUTAR</code></td><td>VAT amount</td><td>decimal</td></tr>
+<tr><td><code>FATHARTOPLAMTUT</code></td><td>Total amount</td><td>decimal</td></tr>
+<tr><td><code>FATHARVADETAR</code></td><td>Due date</td><td>datetime</td></tr>
+<tr><td><code>FATHARACIKLAMA1</code></td><td>Description 1</td><td>nvarchar</td></tr>
+<tr><td><code>FATHARACIKLAMA2</code></td><td>Description 2</td><td>nvarchar</td></tr>
+<tr><td><code>FATHARACIKLAMA3</code></td><td>Description 3</td><td>nvarchar</td></tr>
+<tr><td><code>FATHARPARTINO</code></td><td>Batch number</td><td>nvarchar</td></tr>
+<tr><td><code>FATHARMASMER</code></td><td>Cost centre</td><td>nvarchar</td></tr>
+<tr><td><code>FATHARSERINO1</code></td><td>Serial number 1</td><td>nvarchar</td></tr>
+<tr><td><code>FATHARSERINO2</code></td><td>Serial number 2</td><td>nvarchar</td></tr>
+<tr><td><code>FATHARSATKOD</code></td><td>Salesperson code</td><td>nvarchar</td></tr>
+<tr><td><code>FATHARODEMEKOD</code></td><td>Payment plan code</td><td>nvarchar</td></tr>
+<tr><td><code>FATHARTOPLAMMAS</code></td><td>Total expense</td><td>decimal</td></tr>
+<tr><td><code>FATHARNETTUTAR</code></td><td>Amount after discounts</td><td>decimal</td></tr>
+<tr><td><code>FATHARNETFIYAT</code></td><td>Unit price after discounts</td><td>decimal</td></tr>
+<tr><td><code>FATHARMALIYET</code></td><td>Cost</td><td>decimal</td></tr>
+<tr><td><code>FATHAROTVMATRAH</code></td><td>Excise duty base</td><td>decimal</td></tr>
+<tr><td><code>FATHAROTVORAN</code></td><td>Excise duty rate</td><td>decimal</td></tr>
+<tr><td><code>FATHARTOPOTV</code></td><td>Total excise duty</td><td>decimal</td></tr>
+<tr><td><code>FATHAROTVTUTAR</code></td><td>Excise duty amount</td><td>decimal</td></tr>
+<tr><td><code>FATHARMUHKOD</code></td><td>Ledger account code</td><td>nvarchar</td></tr>
+<tr><td><code>FATHARDOVFIYAT</code></td><td>Price in foreign currency</td><td>decimal</td></tr>
+<tr><td><code>FATHAREKCHAR1</code></td><td>Extra text field 1</td><td>nvarchar</td></tr>
+<tr><td><code>FATHAREKCHAR2</code></td><td>Extra text field 2</td><td>nvarchar</td></tr>
+<tr><td><code>FATHAREKINT1</code></td><td>Extra integer field 1</td><td>int</td></tr>
+<tr><td><code>FATHAREKINT2</code></td><td>Extra integer field 2</td><td>int</td></tr>
+<tr><td><code>FATHAREKDATE1</code></td><td>Extra date field 1</td><td>datetime</td></tr>
+<tr><td><code>FATHAREKDATE2</code></td><td>Extra date field 2</td><td>datetime</td></tr>
+<tr><td><code>FATHAREKTUT1</code></td><td>Extra amount field 1</td><td>decimal</td></tr>
+<tr><td><code>FATHAREKTUT2</code></td><td>Extra amount field 2</td><td>decimal</td></tr>
+<tr><td><code>FATHAREKMIK1</code></td><td>Extra quantity field 1</td><td>decimal</td></tr>
+<tr><td><code>FATHAREKMIK2</code></td><td>Extra quantity field 2</td><td>decimal</td></tr>
+<tr><td><code>FATHAREKDOVTUT1</code></td><td>Extra foreign currency amount field 1</td><td>decimal</td></tr>
+<tr><td><code>FATHAREKDOVTUT2</code></td><td>Extra foreign currency amount field 2</td><td>decimal</td></tr>
+<tr><td><code>FATHAREKORAN1</code></td><td>Extra rate field 1</td><td>decimal</td></tr>
+<tr><td><code>FATHAREKORAN2</code></td><td>Extra rate field 2</td><td>decimal</td></tr>
+<tr><td><code>FATHARDOVKUR</code></td><td>Exchange rate</td><td>decimal</td></tr>
+<tr><td><code>FATHAREFATFLAG</code></td><td>Is an e-invoice?</td><td>int</td></tr>
+<tr><td><code>FATHARDISTIP</code></td><td>External system type</td><td>int</td></tr>
+<tr><td><code>FATHARDISKOD</code></td><td>Code in the external system</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>FATHARREFNO</code></td><td><a href="FATFIS.html"><code>FATFIS</code></a></td><td>matches FATFISREFNO</td></tr>
+<tr><td><code>FATHARCARKOD</code></td><td><a href="CARKART.html"><code>CARKART</code></a></td><td>matches CARKOD</td></tr>
+<tr><td><code>FATHARSTKKOD</code></td><td><a href="STKKART.html"><code>STKKART</code></a></td><td>matches STKKOD</td></tr>
+<tr><td><code>FATHARDEPOKOD</code></td><td><a href="DEPO.html"><code>DEPO</code></a></td><td>matches DEPKOD</td></tr>
+<tr><td><code>FATHARDOVKOD</code></td><td><a href="DOVTAN.html"><code>DOVTAN</code></a></td><td>matches DOVTANKOD</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/eta.tablo.rehberi/blob/main/en/modules/03-fatura.md#fathar">Open on GitHub</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Collected from public sources. * means the table was seen in only one source. The descriptions start from the field names and the types are general. Not official ETA documentation. ETA is a trademark of ETA Bilgisayar.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/FATHAR.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

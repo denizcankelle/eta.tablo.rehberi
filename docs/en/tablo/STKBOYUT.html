@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>STKBOYUT table: Balances of an item by dimension (colour, size and so on) | ETA</title>
+<meta name="description" content="ETA table STKBOYUT: Balances of an item by dimension (colour, size and so on). Descriptions and types of its 15 fields: STKBOYSTOKKOD, STKBOYDEPOKOD, STKBOYBOYUT1, STKBOYBOYUT2, STKBOYBOYUT3, STKBOYBOYUT4.">
+<link rel="canonical" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/STKBOYUT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/eta.tablo.rehberi/tablo/STKBOYUT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/STKBOYUT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ETA Table Guide", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "STKBOYUT", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/STKBOYUT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ETA Table Guide</a> / <a href="../tablolar.html#m1">Items and Stock</a></nav>
+<h1><code>STKBOYUT</code> table</h1>
+<p>Balances of an item by dimension (colour, size and so on) *. Part of the Items and Stock module in the ETA database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>STKBOYSTOKKOD</code></td><td>Item code</td><td>nvarchar</td></tr>
+<tr><td><code>STKBOYDEPOKOD</code></td><td>Warehouse code</td><td>nvarchar</td></tr>
+<tr><td><code>STKBOYBOYUT1</code></td><td>Dimension 1</td><td>int</td></tr>
+<tr><td><code>STKBOYBOYUT2</code></td><td>Dimension 2</td><td>int</td></tr>
+<tr><td><code>STKBOYBOYUT3</code></td><td>Dimension 3</td><td>int</td></tr>
+<tr><td><code>STKBOYBOYUT4</code></td><td>Dimension 4</td><td>int</td></tr>
+<tr><td><code>STKBOYBOYUT5</code></td><td>Dimension 5</td><td>int</td></tr>
+<tr><td><code>STKBOYDEVIR</code></td><td>Opening quantity</td><td>decimal</td></tr>
+<tr><td><code>STKBOYGIREN</code></td><td>Quantity in</td><td>decimal</td></tr>
+<tr><td><code>STKBOYCIKAN</code></td><td>Quantity out</td><td>decimal</td></tr>
+<tr><td><code>STKBOYBAKIYE</code></td><td>Balance</td><td>decimal</td></tr>
+<tr><td><code>STKBOYACIKLAMA</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>STKBOYOZELKOD</code></td><td>Special code</td><td>nvarchar</td></tr>
+<tr><td><code>STKBOYGIRSIPMIK</code></td><td>Quantity on open purchase orders</td><td>decimal</td></tr>
+<tr><td><code>STKBOYCIKSIPMIK</code></td><td>Quantity on open sales orders</td><td>decimal</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>STKBOYSTOKKOD</code></td><td><a href="STKKART.html"><code>STKKART</code></a></td><td>matches STKKOD</td></tr>
+<tr><td><code>STKBOYDEPOKOD</code></td><td><a href="DEPO.html"><code>DEPO</code></a></td><td>matches DEPKOD</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/eta.tablo.rehberi/blob/main/en/modules/02-stok.md#stkboyut">Open on GitHub</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Collected from public sources. * means the table was seen in only one source. The descriptions start from the field names and the types are general. Not official ETA documentation. ETA is a trademark of ETA Bilgisayar.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/STKBOYUT.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

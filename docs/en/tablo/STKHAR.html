@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>STKHAR table: Stock movements (in and out) | ETA</title>
+<meta name="description" content="ETA table STKHAR: Stock movements (in and out). Descriptions and types of its 87 fields: STKHARTAR, STKHARREFNO, STKHARTIPI, STKHARGCFLAG, STKHARKAYONC, STKHAROZELFIS.">
+<link rel="canonical" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/STKHAR.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/eta.tablo.rehberi/tablo/STKHAR.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/STKHAR.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ETA Table Guide", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "STKHAR", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/STKHAR.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ETA Table Guide</a> / <a href="../tablolar.html#m1">Items and Stock</a></nav>
+<h1><code>STKHAR</code> table</h1>
+<p>Stock movements (in and out). Part of the Items and Stock module in the ETA database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>STKHARTAR</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>STKHARREFNO</code></td><td>Reference number of the slip; links the header and its lines</td><td>int</td></tr>
+<tr><td><code>STKHARTIPI</code></td><td>Slip type number</td><td>int</td></tr>
+<tr><td><code>STKHARGCFLAG</code></td><td>Direction of the movement (1 in, 2 out)</td><td>int</td></tr>
+<tr><td><code>STKHARKAYONC</code></td><td>Record priority</td><td>int</td></tr>
+<tr><td><code>STKHAROZELFIS</code></td><td>Is a special slip?</td><td>int</td></tr>
+<tr><td><code>STKHARIADE</code></td><td>Is a return?</td><td>int</td></tr>
+<tr><td><code>STKHARKAYNAK</code></td><td>Module that created the slip</td><td>int</td></tr>
+<tr><td><code>STKHARCARKOD</code></td><td>Account code</td><td>nvarchar</td></tr>
+<tr><td><code>STKHARREFNO2</code></td><td>Reference number of the slip; links the header and its lines 2</td><td>int</td></tr>
+<tr><td><code>STKHARANADEPO</code></td><td>Main warehouse</td><td>nvarchar</td></tr>
+<tr><td><code>STKHARKARDEPO</code></td><td>Counter warehouse</td><td>nvarchar</td></tr>
+<tr><td><code>STKHARSTKKOD</code></td><td>Item code</td><td>nvarchar</td></tr>
+<tr><td><code>STKHARSTKCINS</code></td><td>Item name</td><td>nvarchar</td></tr>
+<tr><td><code>STKHARSTKBRM</code></td><td>Unit</td><td>nvarchar</td></tr>
+<tr><td><code>STKHARBARKOD</code></td><td>Barcode</td><td>nvarchar</td></tr>
+<tr><td><code>STKHAROZDESKOD</code></td><td>Identical item code</td><td>nvarchar</td></tr>
+<tr><td><code>STKHARBENZERKOD</code></td><td>Similar item code</td><td>nvarchar</td></tr>
+<tr><td><code>STKHARMIKTAR</code></td><td>Quantity</td><td>decimal</td></tr>
+<tr><td><code>STKHARMIKTAR2</code></td><td>Quantity 2</td><td>decimal</td></tr>
+<tr><td><code>STKHARMIKTAR3</code></td><td>Quantity 3</td><td>decimal</td></tr>
+<tr><td><code>STKHARMIKTAR4</code></td><td>Quantity 4</td><td>decimal</td></tr>
+<tr><td><code>STKHARMIKTAR5</code></td><td>Quantity 5</td><td>decimal</td></tr>
+<tr><td><code>STKHARFIYAT</code></td><td>Unit price</td><td>decimal</td></tr>
+<tr><td><code>STKHARTUTAR</code></td><td>Amount</td><td>decimal</td></tr>
+<tr><td><code>STKHARDOVKOD</code></td><td>Currency code</td><td>nvarchar</td></tr>
+<tr><td><code>STKHARDOVTUR</code></td><td>Rate type</td><td>nvarchar</td></tr>
+<tr><td><code>STKHARDOVTUTAR</code></td><td>Amount in foreign currency</td><td>decimal</td></tr>
+<tr><td><code>STKHAROZKOD</code></td><td>Special code</td><td>nvarchar</td></tr>
+<tr><td><code>STKHARACIKLAMA</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>STKHARKDVYUZ</code></td><td>VAT percentage</td><td>decimal</td></tr>
+<tr><td><code>STKHARISKYUZ1</code></td><td>Discount percentage 1</td><td>decimal</td></tr>
+<tr><td><code>STKHARISKYUZ2</code></td><td>Discount percentage 2</td><td>decimal</td></tr>
+<tr><td><code>STKHARISKYUZ3</code></td><td>Discount percentage 3</td><td>decimal</td></tr>
+<tr><td><code>STKHARISKYUZ4</code></td><td>Discount percentage 4</td><td>decimal</td></tr>
+<tr><td><code>STKHARISKYUZ5</code></td><td>Discount percentage 5</td><td>decimal</td></tr>
+<tr><td><code>STKHARISKYTUT1</code></td><td>Discount amount from the percentage 1</td><td>decimal</td></tr>
+<tr><td><code>STKHARISKYTUT2</code></td><td>Discount amount from the percentage 2</td><td>decimal</td></tr>
+<tr><td><code>STKHARISKYTUT3</code></td><td>Discount amount from the percentage 3</td><td>decimal</td></tr>
+<tr><td><code>STKHARISKYTUT4</code></td><td>Discount amount from the percentage 4</td><td>decimal</td></tr>
+<tr><td><code>STKHARISKYTUT5</code></td><td>Discount amount from the percentage 5</td><td>decimal</td></tr>
+<tr><td><code>STKHARISKGTUT1</code></td><td>Discount amount entered by hand 1</td><td>decimal</td></tr>
+<tr><td><code>STKHARISKGTUT2</code></td><td>Discount amount entered by hand 2</td><td>decimal</td></tr>
+<tr><td><code>STKHARISKGTUT3</code></td><td>Discount amount entered by hand 3</td><td>decimal</td></tr>
+<tr><td><code>STKHARISKGTUT4</code></td><td>Discount amount entered by hand 4</td><td>decimal</td></tr>
+<tr><td><code>STKHARISKGTUT5</code></td><td>Discount amount entered by hand 5</td><td>decimal</td></tr>
+<tr><td><code>STKHARDIGERIND</code></td><td>Other discounts</td><td>decimal</td></tr>
+<tr><td><code>STKHARTOPLAMIND</code></td><td>Total discount</td><td>decimal</td></tr>
+<tr><td><code>STKHARKDVMATRAH</code></td><td>VAT base</td><td>decimal</td></tr>
+<tr><td><code>STKHARKDVTUTAR</code></td><td>VAT amount</td><td>decimal</td></tr>
+<tr><td><code>STKHARTOPLAMTUT</code></td><td>Total amount</td><td>decimal</td></tr>
+<tr><td><code>STKHARVADETAR</code></td><td>Due date</td><td>datetime</td></tr>
+<tr><td><code>STKHARACIKLAMA1</code></td><td>Description 1</td><td>nvarchar</td></tr>
+<tr><td><code>STKHARACIKLAMA2</code></td><td>Description 2</td><td>nvarchar</td></tr>
+<tr><td><code>STKHARACIKLAMA3</code></td><td>Description 3</td><td>nvarchar</td></tr>
+<tr><td><code>STKHARPARTINO</code></td><td>Batch number</td><td>nvarchar</td></tr>
+<tr><td><code>STKHARMASMER</code></td><td>Cost centre</td><td>nvarchar</td></tr>
+<tr><td><code>STKHARSERINO1</code></td><td>Serial number 1</td><td>nvarchar</td></tr>
+<tr><td><code>STKHARSERINO2</code></td><td>Serial number 2</td><td>nvarchar</td></tr>
+<tr><td><code>STKHARFIYTIP</code></td><td>Price type</td><td>nvarchar</td></tr>
+<tr><td><code>STKHARSIRANO</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>STKHARTOPLAMMAS</code></td><td>Total expense</td><td>decimal</td></tr>
+<tr><td><code>STKHARNETTUTAR</code></td><td>Amount after discounts</td><td>decimal</td></tr>
+<tr><td><code>STKHARNETFIYAT</code></td><td>Unit price after discounts</td><td>decimal</td></tr>
+<tr><td><code>STKHARMALIYET</code></td><td>Cost</td><td>decimal</td></tr>
+<tr><td><code>STKHAROTVMATRAH</code></td><td>Excise duty base</td><td>decimal</td></tr>
+<tr><td><code>STKHAROTVORAN</code></td><td>Excise duty rate</td><td>decimal</td></tr>
+<tr><td><code>STKHARTOPOTV</code></td><td>Total excise duty</td><td>decimal</td></tr>
+<tr><td><code>STKHAROTVTUTAR</code></td><td>Excise duty amount</td><td>decimal</td></tr>
+<tr><td><code>STKHARDOVFIYAT</code></td><td>Price in foreign currency</td><td>decimal</td></tr>
+<tr><td><code>STKHAREKCHAR1</code></td><td>Extra text field 1</td><td>nvarchar</td></tr>
+<tr><td><code>STKHAREKCHAR2</code></td><td>Extra text field 2</td><td>nvarchar</td></tr>
+<tr><td><code>STKHAREKINT1</code></td><td>Extra integer field 1</td><td>int</td></tr>
+<tr><td><code>STKHAREKINT2</code></td><td>Extra integer field 2</td><td>int</td></tr>
+<tr><td><code>STKHAREKDATE1</code></td><td>Extra date field 1</td><td>datetime</td></tr>
+<tr><td><code>STKHAREKDATE2</code></td><td>Extra date field 2</td><td>datetime</td></tr>
+<tr><td><code>STKHAREKTUT1</code></td><td>Extra amount field 1</td><td>decimal</td></tr>
+<tr><td><code>STKHAREKTUT2</code></td><td>Extra amount field 2</td><td>decimal</td></tr>
+<tr><td><code>STKHAREKMIK1</code></td><td>Extra quantity field 1</td><td>decimal</td></tr>
+<tr><td><code>STKHAREKMIK2</code></td><td>Extra quantity field 2</td><td>decimal</td></tr>
+<tr><td><code>STKHAREKDOVTUT1</code></td><td>Extra foreign currency amount field 1</td><td>decimal</td></tr>
+<tr><td><code>STKHAREKDOVTUT2</code></td><td>Extra foreign currency amount field 2</td><td>decimal</td></tr>
+<tr><td><code>STKHAREKORAN1</code></td><td>Extra rate field 1</td><td>decimal</td></tr>
+<tr><td><code>STKHAREKORAN2</code></td><td>Extra rate field 2</td><td>decimal</td></tr>
+<tr><td><code>STKHARDOVKUR</code></td><td>Exchange rate</td><td>decimal</td></tr>
+<tr><td><code>STKHARDISTIP</code></td><td>External system type</td><td>int</td></tr>
+<tr><td><code>STKHARDISKOD</code></td><td>Code in the external system</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>STKHARREFNO</code></td><td><a href="STKFIS.html"><code>STKFIS</code></a></td><td>matches STKFISREFNO</td></tr>
+<tr><td><code>STKHARCARKOD</code></td><td><a href="CARKART.html"><code>CARKART</code></a></td><td>matches CARKOD</td></tr>
+<tr><td><code>STKHARANADEPO</code></td><td><a href="DEPO.html"><code>DEPO</code></a></td><td>matches DEPKOD</td></tr>
+<tr><td><code>STKHARSTKKOD</code></td><td><a href="STKKART.html"><code>STKKART</code></a></td><td>matches STKKOD</td></tr>
+<tr><td><code>STKHARDOVKOD</code></td><td><a href="DOVTAN.html"><code>DOVTAN</code></a></td><td>matches DOVTANKOD</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/eta.tablo.rehberi/blob/main/en/modules/02-stok.md#stkhar">Open on GitHub</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Collected from public sources. * means the table was seen in only one source. The descriptions start from the field names and the types are general. Not official ETA documentation. ETA is a trademark of ETA Bilgisayar.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/STKHAR.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

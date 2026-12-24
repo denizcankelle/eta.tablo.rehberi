@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KASAKART table: Cash accounts | ETA</title>
+<meta name="description" content="ETA table KASAKART: Cash accounts. Descriptions and types of its 29 fields: KASKOD, KASADI, KASADI2, KASADI3, KASYETKILI, KASYETKILI2.">
+<link rel="canonical" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/KASAKART.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/eta.tablo.rehberi/tablo/KASAKART.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/KASAKART.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ETA Table Guide", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "KASAKART", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/KASAKART.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ETA Table Guide</a> / <a href="../tablolar.html#m5">Cash</a></nav>
+<h1><code>KASAKART</code> table</h1>
+<p>Cash accounts *. Part of the Cash module in the ETA database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>KASKOD</code></td><td>Code</td><td>nvarchar</td></tr>
+<tr><td><code>KASADI</code></td><td>Name</td><td>nvarchar</td></tr>
+<tr><td><code>KASADI2</code></td><td>Name 2</td><td>nvarchar</td></tr>
+<tr><td><code>KASADI3</code></td><td>Name 3</td><td>nvarchar</td></tr>
+<tr><td><code>KASYETKILI</code></td><td>Contact person</td><td>nvarchar</td></tr>
+<tr><td><code>KASYETKILI2</code></td><td>Contact person 2</td><td>nvarchar</td></tr>
+<tr><td><code>KASYETKILI3</code></td><td>Contact person 3</td><td>nvarchar</td></tr>
+<tr><td><code>KASOZKOD1</code></td><td>Special code 1</td><td>nvarchar</td></tr>
+<tr><td><code>KASOZKOD2</code></td><td>Special code 2</td><td>nvarchar</td></tr>
+<tr><td><code>KASOZKOD3</code></td><td>Special code 3</td><td>nvarchar</td></tr>
+<tr><td><code>KASOZKOD4</code></td><td>Special code 4</td><td>nvarchar</td></tr>
+<tr><td><code>KASOZKOD5</code></td><td>Special code 5</td><td>nvarchar</td></tr>
+<tr><td><code>KASDOVKOD</code></td><td>Currency code</td><td>nvarchar</td></tr>
+<tr><td><code>KASDOVTUR</code></td><td>Rate type</td><td>nvarchar</td></tr>
+<tr><td><code>KASACIK1</code></td><td>Description 1</td><td>nvarchar</td></tr>
+<tr><td><code>KASACIK2</code></td><td>Description 2</td><td>nvarchar</td></tr>
+<tr><td><code>KASACIK3</code></td><td>Description 3</td><td>nvarchar</td></tr>
+<tr><td><code>KASACIK4</code></td><td>Description 4</td><td>nvarchar</td></tr>
+<tr><td><code>KASACIK5</code></td><td>Description 5</td><td>nvarchar</td></tr>
+<tr><td><code>KASMUHKODU</code></td><td>Ledger account code</td><td>nvarchar</td></tr>
+<tr><td><code>KASCALFLAG</code></td><td>Is in use?</td><td>int</td></tr>
+<tr><td><code>KASONAYTAR</code></td><td>Approval date</td><td>datetime</td></tr>
+<tr><td><code>KASBORCTOP</code></td><td>Total debit</td><td>decimal</td></tr>
+<tr><td><code>KASALACAKTOP</code></td><td>Total credit</td><td>decimal</td></tr>
+<tr><td><code>KASBAKIYE</code></td><td>Balance</td><td>decimal</td></tr>
+<tr><td><code>KASSEVNO</code></td><td>Access level</td><td>int</td></tr>
+<tr><td><code>KASOZELBORCTOP</code></td><td>Total debit of special slips</td><td>decimal</td></tr>
+<tr><td><code>KASOZELALACAKTOP</code></td><td>Total credit of special slips</td><td>decimal</td></tr>
+<tr><td><code>KASOZELBAKIYE</code></td><td>Balance of special slips</td><td>decimal</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>KASDOVKOD</code></td><td><a href="DOVTAN.html"><code>DOVTAN</code></a></td><td>matches DOVTANKOD</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="FATFIS.html"><code>FATFIS</code></a>, <a href="KASAFIS.html"><code>KASAFIS</code></a>, <a href="KASAHAR.html"><code>KASAHAR</code></a></p>
+<p><a href="https://github.com/denizcankelle/eta.tablo.rehberi/blob/main/en/modules/06-kasa.md#kasakart">Open on GitHub</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Collected from public sources. * means the table was seen in only one source. The descriptions start from the field names and the types are general. Not official ETA documentation. ETA is a trademark of ETA Bilgisayar.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/KASAKART.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

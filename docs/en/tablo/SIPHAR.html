@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SIPHAR table: Order lines | ETA</title>
+<meta name="description" content="ETA table SIPHAR: Order lines. Descriptions and types of its 98 fields: SIPHARTAR, SIPHARREFNO, SIPHARTIPI, SIPHARGCFLAG, SIPHARAKFLAG, SIPHARKAYONC.">
+<link rel="canonical" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/SIPHAR.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/eta.tablo.rehberi/tablo/SIPHAR.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/SIPHAR.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ETA Table Guide", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SIPHAR", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/SIPHAR.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ETA Table Guide</a> / <a href="../tablolar.html#m4">Orders</a></nav>
+<h1><code>SIPHAR</code> table</h1>
+<p>Order lines. Part of the Orders module in the ETA database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>SIPHARTAR</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>SIPHARREFNO</code></td><td>Reference number of the slip; links the header and its lines</td><td>int</td></tr>
+<tr><td><code>SIPHARTIPI</code></td><td>Order type number (defined in <code>SIPFISTIP</code>)</td><td>int</td></tr>
+<tr><td><code>SIPHARGCFLAG</code></td><td>Direction of the movement (1 in, 2 out)</td><td>int</td></tr>
+<tr><td><code>SIPHARAKFLAG</code></td><td>Whether the order is open or closed *</td><td>int</td></tr>
+<tr><td><code>SIPHARKAYONC</code></td><td>Record priority</td><td>int</td></tr>
+<tr><td><code>SIPHARKAYNAK</code></td><td>Module that created the slip</td><td>int</td></tr>
+<tr><td><code>SIPHARCARKOD</code></td><td>Account code</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHAREVRAKNO</code></td><td>Document number</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHARSIRANO</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>SIPHARSTKKOD</code></td><td>Item code</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHARSTKCINS</code></td><td>Item name</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHARSTKBRM</code></td><td>Unit</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHARDEPOKOD</code></td><td>Warehouse code</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHARBARKOD</code></td><td>Barcode</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHAROZDESKOD</code></td><td>Identical item code</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHARBENZERKOD</code></td><td>Similar item code</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHARMIKTAR</code></td><td>Quantity</td><td>decimal</td></tr>
+<tr><td><code>SIPHARMIKTAR2</code></td><td>Quantity 2</td><td>decimal</td></tr>
+<tr><td><code>SIPHARMIKTAR3</code></td><td>Quantity 3</td><td>decimal</td></tr>
+<tr><td><code>SIPHARMIKTAR4</code></td><td>Quantity 4</td><td>decimal</td></tr>
+<tr><td><code>SIPHARMIKTAR5</code></td><td>Quantity 5</td><td>decimal</td></tr>
+<tr><td><code>SIPHARFIYTIP</code></td><td>Price type</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHARFIYAT</code></td><td>Unit price</td><td>decimal</td></tr>
+<tr><td><code>SIPHARTUTAR</code></td><td>Amount</td><td>decimal</td></tr>
+<tr><td><code>SIPHARDOVKOD</code></td><td>Currency code</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHARDOVTUR</code></td><td>Rate type</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHARDOVTUTAR</code></td><td>Amount in foreign currency</td><td>decimal</td></tr>
+<tr><td><code>SIPHAROZKOD</code></td><td>Special code</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHARACIKLAMA</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHARKDVYUZ</code></td><td>VAT percentage</td><td>decimal</td></tr>
+<tr><td><code>SIPHARISKYUZ1</code></td><td>Discount percentage 1</td><td>decimal</td></tr>
+<tr><td><code>SIPHARISKYUZ2</code></td><td>Discount percentage 2</td><td>decimal</td></tr>
+<tr><td><code>SIPHARISKYUZ3</code></td><td>Discount percentage 3</td><td>decimal</td></tr>
+<tr><td><code>SIPHARISKYUZ4</code></td><td>Discount percentage 4</td><td>decimal</td></tr>
+<tr><td><code>SIPHARISKYUZ5</code></td><td>Discount percentage 5</td><td>decimal</td></tr>
+<tr><td><code>SIPHARISKYTUT1</code></td><td>Discount amount from the percentage 1</td><td>decimal</td></tr>
+<tr><td><code>SIPHARISKYTUT2</code></td><td>Discount amount from the percentage 2</td><td>decimal</td></tr>
+<tr><td><code>SIPHARISKYTUT3</code></td><td>Discount amount from the percentage 3</td><td>decimal</td></tr>
+<tr><td><code>SIPHARISKYTUT4</code></td><td>Discount amount from the percentage 4</td><td>decimal</td></tr>
+<tr><td><code>SIPHARISKYTUT5</code></td><td>Discount amount from the percentage 5</td><td>decimal</td></tr>
+<tr><td><code>SIPHARISKGTUT1</code></td><td>Discount amount entered by hand 1</td><td>decimal</td></tr>
+<tr><td><code>SIPHARISKGTUT2</code></td><td>Discount amount entered by hand 2</td><td>decimal</td></tr>
+<tr><td><code>SIPHARISKGTUT3</code></td><td>Discount amount entered by hand 3</td><td>decimal</td></tr>
+<tr><td><code>SIPHARISKGTUT4</code></td><td>Discount amount entered by hand 4</td><td>decimal</td></tr>
+<tr><td><code>SIPHARISKGTUT5</code></td><td>Discount amount entered by hand 5</td><td>decimal</td></tr>
+<tr><td><code>SIPHARDIGERIND</code></td><td>Other discounts</td><td>decimal</td></tr>
+<tr><td><code>SIPHARTOPLAMIND</code></td><td>Total discount</td><td>decimal</td></tr>
+<tr><td><code>SIPHARKDVMATRAH</code></td><td>VAT base</td><td>decimal</td></tr>
+<tr><td><code>SIPHARKDVTUTAR</code></td><td>VAT amount</td><td>decimal</td></tr>
+<tr><td><code>SIPHARTOPLAMTUT</code></td><td>Total amount</td><td>decimal</td></tr>
+<tr><td><code>SIPHARVADETAR</code></td><td>Due date</td><td>datetime</td></tr>
+<tr><td><code>SIPHARACIKLAMA1</code></td><td>Description 1</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHARACIKLAMA2</code></td><td>Description 2</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHARACIKLAMA3</code></td><td>Description 3</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHARPARTINO</code></td><td>Batch number</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHARMASMER</code></td><td>Cost centre</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHARSERINO1</code></td><td>Serial number 1</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHARSERINO2</code></td><td>Serial number 2</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHARSATKOD</code></td><td>Salesperson code</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHARODEMEKOD</code></td><td>Payment plan code</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHARTOPLAMMAS</code></td><td>Total expense</td><td>decimal</td></tr>
+<tr><td><code>SIPHARNETTUTAR</code></td><td>Amount after discounts</td><td>decimal</td></tr>
+<tr><td><code>SIPHARNETFIYAT</code></td><td>Unit price after discounts</td><td>decimal</td></tr>
+<tr><td><code>SIPHARTERMINTAR</code></td><td>Due date</td><td>datetime</td></tr>
+<tr><td><code>SIPHARTESMIKTAR</code></td><td>Quantity delivered</td><td>decimal</td></tr>
+<tr><td><code>SIPHARTESMIKTAR2</code></td><td>Quantity delivered 2</td><td>decimal</td></tr>
+<tr><td><code>SIPHARTESMIKTAR3</code></td><td>Quantity delivered 3</td><td>decimal</td></tr>
+<tr><td><code>SIPHARTESMIKTAR4</code></td><td>Quantity delivered 4</td><td>decimal</td></tr>
+<tr><td><code>SIPHARTESMIKTAR5</code></td><td>Quantity delivered 5</td><td>decimal</td></tr>
+<tr><td><code>SIPHARKALMIKTAR</code></td><td>Remaining quantity</td><td>decimal</td></tr>
+<tr><td><code>SIPHARKALMIKTAR2</code></td><td>Remaining quantity 2</td><td>decimal</td></tr>
+<tr><td><code>SIPHARKALMIKTAR3</code></td><td>Remaining quantity 3</td><td>decimal</td></tr>
+<tr><td><code>SIPHARKALMIKTAR4</code></td><td>Remaining quantity 4</td><td>decimal</td></tr>
+<tr><td><code>SIPHARKALMIKTAR5</code></td><td>Remaining quantity 5</td><td>decimal</td></tr>
+<tr><td><code>SIPHAROTVMATRAH</code></td><td>Excise duty base</td><td>decimal</td></tr>
+<tr><td><code>SIPHAROTVORAN</code></td><td>Excise duty rate</td><td>decimal</td></tr>
+<tr><td><code>SIPHARTOPOTV</code></td><td>Total excise duty</td><td>decimal</td></tr>
+<tr><td><code>SIPHAROTVTUTAR</code></td><td>Excise duty amount</td><td>decimal</td></tr>
+<tr><td><code>SIPHARDOVFIYAT</code></td><td>Price in foreign currency</td><td>decimal</td></tr>
+<tr><td><code>SIPHAREKCHAR1</code></td><td>Extra text field 1</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHAREKCHAR2</code></td><td>Extra text field 2</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHAREKINT1</code></td><td>Extra integer field 1</td><td>int</td></tr>
+<tr><td><code>SIPHAREKINT2</code></td><td>Extra integer field 2</td><td>int</td></tr>
+<tr><td><code>SIPHAREKDATE1</code></td><td>Extra date field 1</td><td>datetime</td></tr>
+<tr><td><code>SIPHAREKDATE2</code></td><td>Extra date field 2</td><td>datetime</td></tr>
+<tr><td><code>SIPHAREKTUT1</code></td><td>Extra amount field 1</td><td>decimal</td></tr>
+<tr><td><code>SIPHAREKTUT2</code></td><td>Extra amount field 2</td><td>decimal</td></tr>
+<tr><td><code>SIPHAREKMIK1</code></td><td>Extra quantity field 1</td><td>decimal</td></tr>
+<tr><td><code>SIPHAREKMIK2</code></td><td>Extra quantity field 2</td><td>decimal</td></tr>
+<tr><td><code>SIPHAREKDOVTUT1</code></td><td>Extra foreign currency amount field 1</td><td>decimal</td></tr>
+<tr><td><code>SIPHAREKDOVTUT2</code></td><td>Extra foreign currency amount field 2</td><td>decimal</td></tr>
+<tr><td><code>SIPHAREKORAN1</code></td><td>Extra rate field 1</td><td>decimal</td></tr>
+<tr><td><code>SIPHAREKORAN2</code></td><td>Extra rate field 2</td><td>decimal</td></tr>
+<tr><td><code>SIPHARDOVKUR</code></td><td>Exchange rate</td><td>decimal</td></tr>
+<tr><td><code>SIPHAREFATFLAG</code></td><td>Is an e-invoice?</td><td>int</td></tr>
+<tr><td><code>SIPHARDISTIP</code></td><td>External system type</td><td>int</td></tr>
+<tr><td><code>SIPHARDISKOD</code></td><td>Code in the external system</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>SIPHARREFNO</code></td><td><a href="SIPFIS.html"><code>SIPFIS</code></a></td><td>matches SIPFISREFNO</td></tr>
+<tr><td><code>SIPHARCARKOD</code></td><td><a href="CARKART.html"><code>CARKART</code></a></td><td>matches CARKOD</td></tr>
+<tr><td><code>SIPHARSTKKOD</code></td><td><a href="STKKART.html"><code>STKKART</code></a></td><td>matches STKKOD</td></tr>
+<tr><td><code>SIPHARDEPOKOD</code></td><td><a href="DEPO.html"><code>DEPO</code></a></td><td>matches DEPKOD</td></tr>
+<tr><td><code>SIPHARDOVKOD</code></td><td><a href="DOVTAN.html"><code>DOVTAN</code></a></td><td>matches DOVTANKOD</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/eta.tablo.rehberi/blob/main/en/modules/05-siparis.md#siphar">Open on GitHub</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Collected from public sources. * means the table was seen in only one source. The descriptions start from the field names and the types are general. Not official ETA documentation. ETA is a trademark of ETA Bilgisayar.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/SIPHAR.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>
