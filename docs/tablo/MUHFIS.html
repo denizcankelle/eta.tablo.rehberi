@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MUHFIS tablosu: Muhasebe fişi başlıkları | ETA</title>
+<meta name="description" content="ETA MUHFIS tablosu: Muhasebe fişi başlıkları. 42 alanın Türkçe açıklaması ve tipi: MUHFISTAR, MUHFISNO, MUHFISCINSI, MUHFISYEVNO, MUHFISREFNO, MUHFISKAYITONC.">
+<link rel="canonical" href="https://denizcankelle.github.io/eta.tablo.rehberi/tablo/MUHFIS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/eta.tablo.rehberi/tablo/MUHFIS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/MUHFIS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ETA Tablo Rehberi", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "MUHFIS", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/tablo/MUHFIS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ETA Tablo Rehberi</a> / <a href="../tablolar.html#m8">Muhasebe</a></nav>
+<h1><code>MUHFIS</code> tablosu</h1>
+<p>Muhasebe fişi başlıkları. ETA veritabanında, Muhasebe modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MUHFISTAR</code></td><td>Tarih</td><td>datetime</td></tr>
+<tr><td><code>MUHFISNO</code></td><td>Numara</td><td>nvarchar</td></tr>
+<tr><td><code>MUHFISCINSI</code></td><td>Fiş tipi numarası</td><td>int</td></tr>
+<tr><td><code>MUHFISYEVNO</code></td><td>Yevmiye numarası</td><td>int</td></tr>
+<tr><td><code>MUHFISREFNO</code></td><td>Fişin referans numarası; başlık ve satırları bağlar</td><td>int</td></tr>
+<tr><td><code>MUHFISKAYITONC</code></td><td>Kayıt önceliği</td><td>int</td></tr>
+<tr><td><code>MUHFISBORCTOP</code></td><td>Borç toplamı</td><td>decimal</td></tr>
+<tr><td><code>MUHFISALACAKTOP</code></td><td>Alacak toplamı</td><td>decimal</td></tr>
+<tr><td><code>MUHFISDOVBORCTOP</code></td><td>Borç toplamı (döviz)</td><td>decimal</td></tr>
+<tr><td><code>MUHFISDOVALACAKTOP</code></td><td>Alacak toplamı (döviz)</td><td>decimal</td></tr>
+<tr><td><code>MUHFISMASMER</code></td><td>Masraf merkezi</td><td>nvarchar</td></tr>
+<tr><td><code>MUHFISOZELKOD1</code></td><td>Özel kod 1</td><td>nvarchar</td></tr>
+<tr><td><code>MUHFISOZELKOD2</code></td><td>Özel kod 2</td><td>nvarchar</td></tr>
+<tr><td><code>MUHFISOZELKOD3</code></td><td>Özel kod 3</td><td>nvarchar</td></tr>
+<tr><td><code>MUHFISKAYNAK</code></td><td>Fişi oluşturan modül</td><td>int</td></tr>
+<tr><td><code>MUHFISBASFLAG</code></td><td>Yazdırıldı mı?</td><td>int</td></tr>
+<tr><td><code>MUHFISHAZKOD</code></td><td>Hazırlayan kullanıcı</td><td>nvarchar</td></tr>
+<tr><td><code>MUHFISHAZTAR</code></td><td>Hazırlama tarihi</td><td>datetime</td></tr>
+<tr><td><code>MUHFISHAZNOT</code></td><td>Hazırlayanın notu</td><td>nvarchar</td></tr>
+<tr><td><code>MUHFISKONTKOD</code></td><td>Kontrol eden kullanıcı</td><td>nvarchar</td></tr>
+<tr><td><code>MUHFISKONTTAR</code></td><td>Kontrol tarihi</td><td>datetime</td></tr>
+<tr><td><code>MUHFISKONTNOT</code></td><td>Kontrol notu</td><td>nvarchar</td></tr>
+<tr><td><code>MUHFISONAYKOD</code></td><td>Onaylayan kullanıcı</td><td>nvarchar</td></tr>
+<tr><td><code>MUHFISONAYTAR</code></td><td>Onay tarihi</td><td>datetime</td></tr>
+<tr><td><code>MUHFISONAYNOT</code></td><td>Onay notu</td><td>nvarchar</td></tr>
+<tr><td><code>MUHFISSEVNO</code></td><td>Erişim seviyesi</td><td>int</td></tr>
+<tr><td><code>MUHFISISYKOD</code></td><td>İş yeri kodu</td><td>nvarchar</td></tr>
+<tr><td><code>MUHFISDOVTAR</code></td><td>Kur tarihi</td><td>datetime</td></tr>
+<tr><td><code>MUHFISDOVKOD</code></td><td>Döviz kodu</td><td>nvarchar</td></tr>
+<tr><td><code>MUHFISDOVTUR</code></td><td>Kur türü</td><td>nvarchar</td></tr>
+<tr><td><code>MUHFISDOVKUR</code></td><td>Döviz kuru</td><td>decimal</td></tr>
+<tr><td><code>MUHFISBELTUR</code></td><td>Belge türü</td><td>nvarchar</td></tr>
+<tr><td><code>MUHFISEKCHAR1</code></td><td>Ek metin alanı 1</td><td>nvarchar</td></tr>
+<tr><td><code>MUHFISEKCHAR2</code></td><td>Ek metin alanı 2</td><td>nvarchar</td></tr>
+<tr><td><code>MUHFISEKINT1</code></td><td>Ek tam sayı alanı 1</td><td>int</td></tr>
+<tr><td><code>MUHFISEKINT2</code></td><td>Ek tam sayı alanı 2</td><td>int</td></tr>
+<tr><td><code>MUHFISEKTUT1</code></td><td>Ek tutar alanı 1</td><td>decimal</td></tr>
+<tr><td><code>MUHFISEKTUT2</code></td><td>Ek tutar alanı 2</td><td>decimal</td></tr>
+<tr><td><code>MUHFISSAAT</code></td><td>Saat</td><td>nvarchar</td></tr>
+<tr><td><code>MUHFISEKCHAR3</code></td><td>Ek metin alanı 3</td><td>nvarchar</td></tr>
+<tr><td><code>MUHFISEKCHAR4</code></td><td>Ek metin alanı 4</td><td>nvarchar</td></tr>
+<tr><td><code>MUHFISEKCHAR5</code></td><td>Ek metin alanı 5</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>MUHFISCINSI</code></td><td><a href="MUHFISTIP.html"><code>MUHFISTIP</code></a></td><td>MUHFTNO ile eşleşir</td></tr>
+<tr><td><code>MUHFISDOVKOD</code></td><td><a href="DOVTAN.html"><code>DOVTAN</code></a></td><td>DOVTANKOD ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="MUHHAR.html"><code>MUHHAR</code></a></p>
+<p><a href="https://github.com/denizcankelle/eta.tablo.rehberi/blob/main/moduller/09-muhasebe.md#muhfis">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablodur. Açıklamalar alan adlarından yola çıkılarak yazıldı, tipler geneldir. ETA'nın resmî dokümanı değildir. ETA, ETA Bilgisayar'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/MUHFIS.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

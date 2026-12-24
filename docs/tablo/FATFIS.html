@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FATFIS tablosu: Fatura başlıkları | ETA</title>
+<meta name="description" content="ETA FATFIS tablosu: Fatura başlıkları. 91 alanın Türkçe açıklaması ve tipi: FATFISTAR, FATFISREFNO, FATFISTIPI, FATFISGCFLAG, FATFISKAYONC, FATFISIPTALFLAG.">
+<link rel="canonical" href="https://denizcankelle.github.io/eta.tablo.rehberi/tablo/FATFIS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/eta.tablo.rehberi/tablo/FATFIS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/FATFIS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ETA Tablo Rehberi", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FATFIS", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/tablo/FATFIS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ETA Tablo Rehberi</a> / <a href="../tablolar.html#m2">Fatura</a></nav>
+<h1><code>FATFIS</code> tablosu</h1>
+<p>Fatura başlıkları. ETA veritabanında, Fatura modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>FATFISTAR</code></td><td>Tarih</td><td>datetime</td></tr>
+<tr><td><code>FATFISREFNO</code></td><td>Faturanın referans numarası; satırlara bağlanır</td><td>int</td></tr>
+<tr><td><code>FATFISTIPI</code></td><td>Fatura tipi numarası (1 alış faturası; tanımı <code>FATFISTIP</code> tablosunda)</td><td>int</td></tr>
+<tr><td><code>FATFISGCFLAG</code></td><td>Hareketin yönü (1 giriş, 2 çıkış)</td><td>int</td></tr>
+<tr><td><code>FATFISKAYONC</code></td><td>Kayıt önceliği</td><td>int</td></tr>
+<tr><td><code>FATFISIPTALFLAG</code></td><td>İptal edildi mi? Raporda 0 süzün</td><td>int</td></tr>
+<tr><td><code>FATFISKAYNAK</code></td><td>Fişi oluşturan modül</td><td>int</td></tr>
+<tr><td><code>FATFISSTKREFNO</code></td><td>Stok fişinin referans numarası</td><td>int</td></tr>
+<tr><td><code>FATFISCARREFNO</code></td><td>Cari fişinin referans numarası</td><td>int</td></tr>
+<tr><td><code>FATFISMUHREFNO</code></td><td>Muhasebe fişinin referans numarası</td><td>int</td></tr>
+<tr><td><code>FATFISKASREFNO</code></td><td>Kasa fişinin referans numarası</td><td>int</td></tr>
+<tr><td><code>FATFISBANREFNO</code></td><td>Banka fişinin referans numarası</td><td>int</td></tr>
+<tr><td><code>FATFISKAPFLAG</code></td><td>Kapalı fatura mı?</td><td>int</td></tr>
+<tr><td><code>FATFISBASFLAG</code></td><td>Yazdırıldı mı?</td><td>int</td></tr>
+<tr><td><code>FATFISOZELFIS</code></td><td>Özel fiş mi?</td><td>int</td></tr>
+<tr><td><code>FATFISDEPOFLAG</code></td><td>Depo hareketi oluşsun mu?</td><td>int</td></tr>
+<tr><td><code>FATFISIADEFLAG</code></td><td>İade mi?</td><td>int</td></tr>
+<tr><td><code>FATFISKDVDAHILFLAG</code></td><td>KDV dahil mi?</td><td>int</td></tr>
+<tr><td><code>FATFISTEVKIFATFLAG</code></td><td>Tevkifat var mı?</td><td>int</td></tr>
+<tr><td><code>FATFISANADEPO</code></td><td>Ana depo</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISPARTIKOD</code></td><td>Parti kodu</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISODEMEKOD</code></td><td>Ödeme planı kodu</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISSATKOD</code></td><td>Satış elemanı kodu</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISMASMER</code></td><td>Masraf merkezi</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISCARKOD</code></td><td>Cari kodu</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISCARUNVAN</code></td><td>Cari unvanı</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISADRESNO</code></td><td>Adres numarası</td><td>int</td></tr>
+<tr><td><code>FATFISADRES1</code></td><td>Adres 1</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISADRES2</code></td><td>Adres 2</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISADRES3</code></td><td>Adres 3</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISPOSTAKOD</code></td><td>Posta kodu</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISULKE</code></td><td>Ülke</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISIL</code></td><td>İl</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISILCE</code></td><td>İlçe</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISVERDAIRE</code></td><td>Vergi dairesi</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISVERHESNO</code></td><td>Vergi numarası</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISSAAT</code></td><td>Saat</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISVADETAR</code></td><td>Vade tarihi</td><td>datetime</td></tr>
+<tr><td><code>FATFISKDVVADETAR</code></td><td>KDV vade tarihi</td><td>datetime</td></tr>
+<tr><td><code>FATFISIRSTAR</code></td><td>İrsaliye tarihi</td><td>datetime</td></tr>
+<tr><td><code>FATFISIRSNO</code></td><td>İrsaliye numarası</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISEVRAKNO1</code></td><td>Evrak numarası 1</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISEVRAKNO2</code></td><td>Evrak numarası 2</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISEVRAKNO3</code></td><td>Evrak numarası 3</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISOZKOD1</code></td><td>Özel kod 1</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISOZKOD2</code></td><td>Özel kod 2</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISOZKOD3</code></td><td>Özel kod 3</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISACIKLAMA1</code></td><td>Açıklama 1</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISACIKLAMA2</code></td><td>Açıklama 2</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISACIKLAMA3</code></td><td>Açıklama 3</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISHAZKOD</code></td><td>Hazırlayan kullanıcı</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISHAZTAR</code></td><td>Hazırlama tarihi</td><td>datetime</td></tr>
+<tr><td><code>FATFISHAZNOT</code></td><td>Hazırlayanın notu</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISKONTKOD</code></td><td>Kontrol eden kullanıcı</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISKONTTAR</code></td><td>Kontrol tarihi</td><td>datetime</td></tr>
+<tr><td><code>FATFISKONTNOT</code></td><td>Kontrol notu</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISONAYKOD</code></td><td>Onaylayan kullanıcı</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISONAYTAR</code></td><td>Onay tarihi</td><td>datetime</td></tr>
+<tr><td><code>FATFISONAYNOT</code></td><td>Onay notu</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISKDVORANI</code></td><td>KDV oranı</td><td>decimal</td></tr>
+<tr><td><code>FATFISMALTOP</code></td><td>Mal toplamı</td><td>decimal</td></tr>
+<tr><td><code>FATFISKALINDYTOP</code></td><td>Satır iskontoları toplamı (yüzde)</td><td>decimal</td></tr>
+<tr><td><code>FATFISKALINDTTOP</code></td><td>Satır iskontoları toplamı (tutar)</td><td>decimal</td></tr>
+<tr><td><code>FATFISSATINDTOP</code></td><td>Satır indirimleri toplamı</td><td>decimal</td></tr>
+<tr><td><code>FATFISGENINDTOP</code></td><td>Genel indirim toplamı</td><td>decimal</td></tr>
+<tr><td><code>FATFISSATMASTOP</code></td><td>Satır masrafları toplamı</td><td>decimal</td></tr>
+<tr><td><code>FATFISGENMASTOP</code></td><td>Genel masraf toplamı</td><td>decimal</td></tr>
+<tr><td><code>FATFISBRUTTOPLAM</code></td><td>Brüt toplam</td><td>decimal</td></tr>
+<tr><td><code>FATFISKDVMATRAHI</code></td><td>KDV matrahı</td><td>decimal</td></tr>
+<tr><td><code>FATFISKDVTUTARI</code></td><td>KDV tutarı</td><td>decimal</td></tr>
+<tr><td><code>FATFISARATOPLAM</code></td><td>Ara toplam</td><td>decimal</td></tr>
+<tr><td><code>FATFISKDVALTIINDTOP</code></td><td>KDV sonrası indirim toplamı</td><td>decimal</td></tr>
+<tr><td><code>FATFISKDVALTIEKTOP</code></td><td>KDV sonrası eklenen toplam</td><td>decimal</td></tr>
+<tr><td><code>FATFISGENTOPLAM</code></td><td>Genel toplam</td><td>decimal</td></tr>
+<tr><td><code>FATFISTEVTUTAR</code></td><td>Tevkifat tutarı</td><td>decimal</td></tr>
+<tr><td><code>FATFISDOVTAR</code></td><td>Kur tarihi</td><td>datetime</td></tr>
+<tr><td><code>FATFISDOVKOD</code></td><td>Döviz kodu</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISDOVTUR</code></td><td>Kur türü</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISDOVKUR</code></td><td>Döviz kuru</td><td>decimal</td></tr>
+<tr><td><code>FATFISGENDOVTOP</code></td><td>Genel toplam (döviz)</td><td>decimal</td></tr>
+<tr><td><code>FATFISTEVNO</code></td><td>Tevkifat numarası</td><td>int</td></tr>
+<tr><td><code>FATFISTEVORAN</code></td><td>Tevkifat oranı</td><td>decimal</td></tr>
+<tr><td><code>FATFISSEVNO</code></td><td>Erişim seviyesi</td><td>int</td></tr>
+<tr><td><code>FATFISISYKOD</code></td><td>İş yeri kodu</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISOTVFLAG</code></td><td>ÖTV var mı?</td><td>int</td></tr>
+<tr><td><code>FATFISTOPOTV</code></td><td>Toplam ÖTV</td><td>decimal</td></tr>
+<tr><td><code>FATFISTCKIMLIKNO</code></td><td>T.C. kimlik numarası</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISEFATFLAG</code></td><td>e-Fatura mı?</td><td>int</td></tr>
+<tr><td><code>FATFISDISTIP</code></td><td>Dış sistem tipi</td><td>int</td></tr>
+<tr><td><code>FATFISDISKOD</code></td><td>Dış sistemdeki kodu</td><td>nvarchar</td></tr>
+<tr><td><code>FATFISKASKOD</code></td><td>Kasa kodu</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>FATFISTIPI</code></td><td><a href="FATFISTIP.html"><code>FATFISTIP</code></a></td><td>FATFTNO ile eşleşir</td></tr>
+<tr><td><code>FATFISANADEPO</code></td><td><a href="DEPO.html"><code>DEPO</code></a></td><td>DEPKOD ile eşleşir</td></tr>
+<tr><td><code>FATFISCARKOD</code></td><td><a href="CARKART.html"><code>CARKART</code></a></td><td>CARKOD ile eşleşir</td></tr>
+<tr><td><code>FATFISDOVKOD</code></td><td><a href="DOVTAN.html"><code>DOVTAN</code></a></td><td>DOVTANKOD ile eşleşir</td></tr>
+<tr><td><code>FATFISKASKOD</code></td><td><a href="KASAKART.html"><code>KASAKART</code></a></td><td>KASKOD ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="FATHAR.html"><code>FATHAR</code></a>, <a href="FATFISTOPLAM.html"><code>FATFISTOPLAM</code></a></p>
+<p><a href="https://github.com/denizcankelle/eta.tablo.rehberi/blob/main/moduller/03-fatura.md#fatfis">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablodur. Açıklamalar alan adlarından yola çıkılarak yazıldı, tipler geneldir. ETA'nın resmî dokümanı değildir. ETA, ETA Bilgisayar'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/FATFIS.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

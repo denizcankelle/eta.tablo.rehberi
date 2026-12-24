@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BANKAHAR table: Bank movements | ETA</title>
+<meta name="description" content="ETA table BANKAHAR: Bank movements. Descriptions and types of its 52 fields: BANHARTAR, BANHARREFNO, BANHARTIPI, BANHARKAYONC, BANHAROZELFIS, BANHARKAYNAK.">
+<link rel="canonical" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/BANKAHAR.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/eta.tablo.rehberi/tablo/BANKAHAR.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/BANKAHAR.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ETA Table Guide", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "BANKAHAR", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/BANKAHAR.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ETA Table Guide</a> / <a href="../tablolar.html#m6">Bank</a></nav>
+<h1><code>BANKAHAR</code> table</h1>
+<p>Bank movements. Part of the Bank module in the ETA database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>BANHARTAR</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>BANHARREFNO</code></td><td>Reference number of the slip; links the header and its lines</td><td>int</td></tr>
+<tr><td><code>BANHARTIPI</code></td><td>Slip type number</td><td>int</td></tr>
+<tr><td><code>BANHARKAYONC</code></td><td>Record priority</td><td>int</td></tr>
+<tr><td><code>BANHAROZELFIS</code></td><td>Is a special slip?</td><td>int</td></tr>
+<tr><td><code>BANHARKAYNAK</code></td><td>Module that created the slip</td><td>int</td></tr>
+<tr><td><code>BANHARGCFLAG</code></td><td>Direction of the movement (1 in, 2 out)</td><td>int</td></tr>
+<tr><td><code>BANHARKARREFNO</code></td><td>Reference number of the counter slip</td><td>int</td></tr>
+<tr><td><code>BANHARMUHREFNO</code></td><td>Reference number of the journal entry</td><td>int</td></tr>
+<tr><td><code>BANHARHESKOD</code></td><td>Account code</td><td>nvarchar</td></tr>
+<tr><td><code>BANHARHESADI</code></td><td>Account name</td><td>nvarchar</td></tr>
+<tr><td><code>BANHARSIRANO</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>BANHARISTIPNO</code></td><td>Transaction type number</td><td>int</td></tr>
+<tr><td><code>BANHARISTIPKOD</code></td><td>Transaction type code</td><td>nvarchar</td></tr>
+<tr><td><code>BANHAREVRAKNO</code></td><td>Document number</td><td>nvarchar</td></tr>
+<tr><td><code>BANHARACIKLAMA</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>BANHARTUTAR</code></td><td>Amount</td><td>decimal</td></tr>
+<tr><td><code>BANHARDOVKOD</code></td><td>Currency code</td><td>nvarchar</td></tr>
+<tr><td><code>BANHARDOVTUR</code></td><td>Rate type</td><td>nvarchar</td></tr>
+<tr><td><code>BANHARDOVTUTAR</code></td><td>Amount in foreign currency</td><td>decimal</td></tr>
+<tr><td><code>BANHARVALORTAR</code></td><td>Value date</td><td>datetime</td></tr>
+<tr><td><code>BANHARVADETAR</code></td><td>Due date</td><td>datetime</td></tr>
+<tr><td><code>BANHAROZKOD</code></td><td>Special code</td><td>nvarchar</td></tr>
+<tr><td><code>BANHARACIKLAMA1</code></td><td>Description 1</td><td>nvarchar</td></tr>
+<tr><td><code>BANHARACIKLAMA2</code></td><td>Description 2</td><td>nvarchar</td></tr>
+<tr><td><code>BANHARACIKLAMA3</code></td><td>Description 3</td><td>nvarchar</td></tr>
+<tr><td><code>BANHARMASMER</code></td><td>Cost centre</td><td>nvarchar</td></tr>
+<tr><td><code>BANHARODENDI</code></td><td>Has it been paid?</td><td>int</td></tr>
+<tr><td><code>BANHAREKCHAR1</code></td><td>Extra text field 1</td><td>nvarchar</td></tr>
+<tr><td><code>BANHAREKCHAR2</code></td><td>Extra text field 2</td><td>nvarchar</td></tr>
+<tr><td><code>BANHAREKINT1</code></td><td>Extra integer field 1</td><td>int</td></tr>
+<tr><td><code>BANHAREKINT2</code></td><td>Extra integer field 2</td><td>int</td></tr>
+<tr><td><code>BANHAREKDATE1</code></td><td>Extra date field 1</td><td>datetime</td></tr>
+<tr><td><code>BANHAREKDATE2</code></td><td>Extra date field 2</td><td>datetime</td></tr>
+<tr><td><code>BANHAREKTUT1</code></td><td>Extra amount field 1</td><td>decimal</td></tr>
+<tr><td><code>BANHAREKTUT2</code></td><td>Extra amount field 2</td><td>decimal</td></tr>
+<tr><td><code>BANHAREKMIK1</code></td><td>Extra quantity field 1</td><td>decimal</td></tr>
+<tr><td><code>BANHAREKMIK2</code></td><td>Extra quantity field 2</td><td>decimal</td></tr>
+<tr><td><code>BANHAREKDOVTUT1</code></td><td>Extra foreign currency amount field 1</td><td>decimal</td></tr>
+<tr><td><code>BANHAREKDOVTUT2</code></td><td>Extra foreign currency amount field 2</td><td>decimal</td></tr>
+<tr><td><code>BANHAREKORAN1</code></td><td>Extra rate field 1</td><td>decimal</td></tr>
+<tr><td><code>BANHAREKORAN2</code></td><td>Extra rate field 2</td><td>decimal</td></tr>
+<tr><td><code>BANHARDOVKOD2</code></td><td>Currency code 2</td><td>nvarchar</td></tr>
+<tr><td><code>BANHARDOVTUR2</code></td><td>Rate type 2</td><td>nvarchar</td></tr>
+<tr><td><code>BANHARDOVTUTAR2</code></td><td>Amount in foreign currency 2</td><td>decimal</td></tr>
+<tr><td><code>BANHARDOVKUR</code></td><td>Exchange rate</td><td>decimal</td></tr>
+<tr><td><code>BANHARDOVKUR2</code></td><td>Exchange rate 2</td><td>decimal</td></tr>
+<tr><td><code>BANHARNETTUTAR</code></td><td>Amount after discounts</td><td>decimal</td></tr>
+<tr><td><code>BANHARODEREFNO</code></td><td>Reference number of the matched payment</td><td>int</td></tr>
+<tr><td><code>BANHARODESIRANO</code></td><td>Line number of the matched payment</td><td>int</td></tr>
+<tr><td><code>BANHARDISTIP</code></td><td>External system type</td><td>int</td></tr>
+<tr><td><code>BANHARDISKOD</code></td><td>Code in the external system</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BANHARREFNO</code></td><td><a href="BANKAFIS.html"><code>BANKAFIS</code></a></td><td>matches BANFISREFNO</td></tr>
+<tr><td><code>BANHARDOVKOD</code></td><td><a href="DOVTAN.html"><code>DOVTAN</code></a></td><td>matches DOVTANKOD</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/eta.tablo.rehberi/blob/main/en/modules/07-banka.md#bankahar">Open on GitHub</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Collected from public sources. * means the table was seen in only one source. The descriptions start from the field names and the types are general. Not official ETA documentation. ETA is a trademark of ETA Bilgisayar.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/BANKAHAR.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DEMKART table: Fixed asset cards | ETA</title>
+<meta name="description" content="ETA table DEMKART: Fixed asset cards. Descriptions and types of its 50 fields: DMKKOD, DMKCINSI, DMKACIKLAMA1, DMKACIKLAMA2, DMKACIKLAMA3, DMKAMORTYUZDE.">
+<link rel="canonical" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/DEMKART.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/eta.tablo.rehberi/tablo/DEMKART.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/DEMKART.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ETA Table Guide", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "DEMKART", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/DEMKART.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ETA Table Guide</a> / <a href="../tablolar.html#m9">Fixed Assets</a></nav>
+<h1><code>DEMKART</code> table</h1>
+<p>Fixed asset cards *. Part of the Fixed Assets module in the ETA database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>DMKKOD</code></td><td>Code</td><td>nvarchar</td></tr>
+<tr><td><code>DMKCINSI</code></td><td>Name</td><td>nvarchar</td></tr>
+<tr><td><code>DMKACIKLAMA1</code></td><td>Description 1</td><td>nvarchar</td></tr>
+<tr><td><code>DMKACIKLAMA2</code></td><td>Description 2</td><td>nvarchar</td></tr>
+<tr><td><code>DMKACIKLAMA3</code></td><td>Description 3</td><td>nvarchar</td></tr>
+<tr><td><code>DMKAMORTYUZDE</code></td><td>Depreciation percentage</td><td>decimal</td></tr>
+<tr><td><code>DMKAMORTSEKLI</code></td><td>Depreciation method</td><td>int</td></tr>
+<tr><td><code>DMKGIRTARIH</code></td><td>Acquisition date</td><td>datetime</td></tr>
+<tr><td><code>DMKGIRTUTAR</code></td><td>Acquisition amount</td><td>decimal</td></tr>
+<tr><td><code>DMKAMORTSURE</code></td><td>Depreciation period</td><td>int</td></tr>
+<tr><td><code>DMKAMORTBITIS</code></td><td>Depreciation end year</td><td>int</td></tr>
+<tr><td><code>DMKKDVTUTAR</code></td><td>VAT amount</td><td>decimal</td></tr>
+<tr><td><code>DMKAKTIFDEGER</code></td><td>Asset value</td><td>decimal</td></tr>
+<tr><td><code>DMKBIRIKDEGER</code></td><td>Accumulated depreciation</td><td>decimal</td></tr>
+<tr><td><code>DMKNETDEGER</code></td><td>Net value</td><td>decimal</td></tr>
+<tr><td><code>DMKCIKISFLAG</code></td><td>Has it been disposed of?</td><td>int</td></tr>
+<tr><td><code>DMKCIKISSEKLI</code></td><td>Disposal method</td><td>int</td></tr>
+<tr><td><code>DMKCIKTARIH</code></td><td>Disposal date</td><td>datetime</td></tr>
+<tr><td><code>DMKCIKTUTAR</code></td><td>Disposal amount</td><td>decimal</td></tr>
+<tr><td><code>DMKKARZARAR</code></td><td>Profit or loss</td><td>decimal</td></tr>
+<tr><td><code>DMKMUHKOD1</code></td><td>Ledger account code 1</td><td>nvarchar</td></tr>
+<tr><td><code>DMKMUHKOD2</code></td><td>Ledger account code 2</td><td>nvarchar</td></tr>
+<tr><td><code>DMKOZELKOD1</code></td><td>Special code 1</td><td>nvarchar</td></tr>
+<tr><td><code>DMKOZELKOD2</code></td><td>Special code 2</td><td>nvarchar</td></tr>
+<tr><td><code>DMKOZELKOD3</code></td><td>Special code 3</td><td>nvarchar</td></tr>
+<tr><td><code>DMKALTARIH</code></td><td>Purchase date</td><td>datetime</td></tr>
+<tr><td><code>DMKALFATNO</code></td><td>Purchase invoice number</td><td>nvarchar</td></tr>
+<tr><td><code>DMKALCARIKOD</code></td><td>Vendor code</td><td>nvarchar</td></tr>
+<tr><td><code>DMKALUNVANI</code></td><td>Vendor name</td><td>nvarchar</td></tr>
+<tr><td><code>DMKALTUTAR</code></td><td>Purchase amount</td><td>decimal</td></tr>
+<tr><td><code>DMKALKDVTUTAR</code></td><td>Purchase VAT amount</td><td>decimal</td></tr>
+<tr><td><code>DMKSATTARIH</code></td><td>Sale date</td><td>datetime</td></tr>
+<tr><td><code>DMKSATFATNO</code></td><td>Sales invoice number</td><td>nvarchar</td></tr>
+<tr><td><code>DMKSATCARIKOD</code></td><td>Customer code</td><td>nvarchar</td></tr>
+<tr><td><code>DMKSATUNVANI</code></td><td>Customer name</td><td>nvarchar</td></tr>
+<tr><td><code>DMKSATTUTAR</code></td><td>Sales amount</td><td>decimal</td></tr>
+<tr><td><code>DMKSATKDVTUTAR</code></td><td>Sales VAT amount</td><td>decimal</td></tr>
+<tr><td><code>DMKBIRIM</code></td><td>Unit</td><td>nvarchar</td></tr>
+<tr><td><code>DMKGIRTUTAR1</code></td><td>Acquisition amount 1</td><td>decimal</td></tr>
+<tr><td><code>DMKGIRTUTAR2</code></td><td>Acquisition amount 2</td><td>decimal</td></tr>
+<tr><td><code>DMKGIRTUTAR3</code></td><td>Acquisition amount 3</td><td>decimal</td></tr>
+<tr><td><code>DMKGIRTUTAR4</code></td><td>Acquisition amount 4</td><td>decimal</td></tr>
+<tr><td><code>DMKGIRTUTAR5</code></td><td>Acquisition amount 5</td><td>decimal</td></tr>
+<tr><td><code>DMKGIRTUTAR6</code></td><td>Acquisition amount 6</td><td>decimal</td></tr>
+<tr><td><code>DMKGIRTUTAR7</code></td><td>Acquisition amount 7</td><td>decimal</td></tr>
+<tr><td><code>DMKGIRTUTAR8</code></td><td>Acquisition amount 8</td><td>decimal</td></tr>
+<tr><td><code>DMKSERINO</code></td><td>Serial number</td><td>nvarchar</td></tr>
+<tr><td><code>DMKGARANSURE</code></td><td>Warranty period</td><td>int</td></tr>
+<tr><td><code>DMKDEMMUHGRUP</code></td><td>Asset posting group</td><td>nvarchar</td></tr>
+<tr><td><code>DMKOTVTUTAR</code></td><td>Excise duty amount</td><td>decimal</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="DEMHAR.html"><code>DEMHAR</code></a>, <a href="DEMTFRS.html"><code>DEMTFRS</code></a></p>
+<p><a href="https://github.com/denizcankelle/eta.tablo.rehberi/blob/main/en/modules/10-demirbas.md#demkart">Open on GitHub</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Collected from public sources. * means the table was seen in only one source. The descriptions start from the field names and the types are general. Not official ETA documentation. ETA is a trademark of ETA Bilgisayar.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/DEMKART.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

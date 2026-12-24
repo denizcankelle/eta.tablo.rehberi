@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SIPHAR tablosu: Sipariş satırları | ETA</title>
+<meta name="description" content="ETA SIPHAR tablosu: Sipariş satırları. 98 alanın Türkçe açıklaması ve tipi: SIPHARTAR, SIPHARREFNO, SIPHARTIPI, SIPHARGCFLAG, SIPHARAKFLAG, SIPHARKAYONC.">
+<link rel="canonical" href="https://denizcankelle.github.io/eta.tablo.rehberi/tablo/SIPHAR.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/eta.tablo.rehberi/tablo/SIPHAR.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/SIPHAR.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ETA Tablo Rehberi", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SIPHAR", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/tablo/SIPHAR.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ETA Tablo Rehberi</a> / <a href="../tablolar.html#m4">Sipariş</a></nav>
+<h1><code>SIPHAR</code> tablosu</h1>
+<p>Sipariş satırları. ETA veritabanında, Sipariş modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>SIPHARTAR</code></td><td>Tarih</td><td>datetime</td></tr>
+<tr><td><code>SIPHARREFNO</code></td><td>Fişin referans numarası; başlık ve satırları bağlar</td><td>int</td></tr>
+<tr><td><code>SIPHARTIPI</code></td><td>Sipariş tipi numarası (tanımı <code>SIPFISTIP</code> tablosunda)</td><td>int</td></tr>
+<tr><td><code>SIPHARGCFLAG</code></td><td>Hareketin yönü (1 giriş, 2 çıkış)</td><td>int</td></tr>
+<tr><td><code>SIPHARAKFLAG</code></td><td>Sipariş açık mı kapalı mı *</td><td>int</td></tr>
+<tr><td><code>SIPHARKAYONC</code></td><td>Kayıt önceliği</td><td>int</td></tr>
+<tr><td><code>SIPHARKAYNAK</code></td><td>Fişi oluşturan modül</td><td>int</td></tr>
+<tr><td><code>SIPHARCARKOD</code></td><td>Cari kodu</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHAREVRAKNO</code></td><td>Evrak numarası</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHARSIRANO</code></td><td>Satır sırası</td><td>int</td></tr>
+<tr><td><code>SIPHARSTKKOD</code></td><td>Stok kodu</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHARSTKCINS</code></td><td>Stok adı</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHARSTKBRM</code></td><td>Birim</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHARDEPOKOD</code></td><td>Depo kodu</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHARBARKOD</code></td><td>Barkod</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHAROZDESKOD</code></td><td>Özdeş stok kodu</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHARBENZERKOD</code></td><td>Benzer stok kodu</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHARMIKTAR</code></td><td>Miktar</td><td>decimal</td></tr>
+<tr><td><code>SIPHARMIKTAR2</code></td><td>Miktar 2</td><td>decimal</td></tr>
+<tr><td><code>SIPHARMIKTAR3</code></td><td>Miktar 3</td><td>decimal</td></tr>
+<tr><td><code>SIPHARMIKTAR4</code></td><td>Miktar 4</td><td>decimal</td></tr>
+<tr><td><code>SIPHARMIKTAR5</code></td><td>Miktar 5</td><td>decimal</td></tr>
+<tr><td><code>SIPHARFIYTIP</code></td><td>Fiyat tipi</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHARFIYAT</code></td><td>Birim fiyat</td><td>decimal</td></tr>
+<tr><td><code>SIPHARTUTAR</code></td><td>Tutar</td><td>decimal</td></tr>
+<tr><td><code>SIPHARDOVKOD</code></td><td>Döviz kodu</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHARDOVTUR</code></td><td>Kur türü</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHARDOVTUTAR</code></td><td>Döviz tutarı</td><td>decimal</td></tr>
+<tr><td><code>SIPHAROZKOD</code></td><td>Özel kod</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHARACIKLAMA</code></td><td>Açıklama</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHARKDVYUZ</code></td><td>KDV yüzdesi</td><td>decimal</td></tr>
+<tr><td><code>SIPHARISKYUZ1</code></td><td>İskonto yüzdesi 1</td><td>decimal</td></tr>
+<tr><td><code>SIPHARISKYUZ2</code></td><td>İskonto yüzdesi 2</td><td>decimal</td></tr>
+<tr><td><code>SIPHARISKYUZ3</code></td><td>İskonto yüzdesi 3</td><td>decimal</td></tr>
+<tr><td><code>SIPHARISKYUZ4</code></td><td>İskonto yüzdesi 4</td><td>decimal</td></tr>
+<tr><td><code>SIPHARISKYUZ5</code></td><td>İskonto yüzdesi 5</td><td>decimal</td></tr>
+<tr><td><code>SIPHARISKYTUT1</code></td><td>Yüzdeyle hesaplanan iskonto tutarı 1</td><td>decimal</td></tr>
+<tr><td><code>SIPHARISKYTUT2</code></td><td>Yüzdeyle hesaplanan iskonto tutarı 2</td><td>decimal</td></tr>
+<tr><td><code>SIPHARISKYTUT3</code></td><td>Yüzdeyle hesaplanan iskonto tutarı 3</td><td>decimal</td></tr>
+<tr><td><code>SIPHARISKYTUT4</code></td><td>Yüzdeyle hesaplanan iskonto tutarı 4</td><td>decimal</td></tr>
+<tr><td><code>SIPHARISKYTUT5</code></td><td>Yüzdeyle hesaplanan iskonto tutarı 5</td><td>decimal</td></tr>
+<tr><td><code>SIPHARISKGTUT1</code></td><td>Elle girilen iskonto tutarı 1</td><td>decimal</td></tr>
+<tr><td><code>SIPHARISKGTUT2</code></td><td>Elle girilen iskonto tutarı 2</td><td>decimal</td></tr>
+<tr><td><code>SIPHARISKGTUT3</code></td><td>Elle girilen iskonto tutarı 3</td><td>decimal</td></tr>
+<tr><td><code>SIPHARISKGTUT4</code></td><td>Elle girilen iskonto tutarı 4</td><td>decimal</td></tr>
+<tr><td><code>SIPHARISKGTUT5</code></td><td>Elle girilen iskonto tutarı 5</td><td>decimal</td></tr>
+<tr><td><code>SIPHARDIGERIND</code></td><td>Diğer indirimler</td><td>decimal</td></tr>
+<tr><td><code>SIPHARTOPLAMIND</code></td><td>Toplam indirim</td><td>decimal</td></tr>
+<tr><td><code>SIPHARKDVMATRAH</code></td><td>KDV matrahı</td><td>decimal</td></tr>
+<tr><td><code>SIPHARKDVTUTAR</code></td><td>KDV tutarı</td><td>decimal</td></tr>
+<tr><td><code>SIPHARTOPLAMTUT</code></td><td>Toplam tutar</td><td>decimal</td></tr>
+<tr><td><code>SIPHARVADETAR</code></td><td>Vade tarihi</td><td>datetime</td></tr>
+<tr><td><code>SIPHARACIKLAMA1</code></td><td>Açıklama 1</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHARACIKLAMA2</code></td><td>Açıklama 2</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHARACIKLAMA3</code></td><td>Açıklama 3</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHARPARTINO</code></td><td>Parti numarası</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHARMASMER</code></td><td>Masraf merkezi</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHARSERINO1</code></td><td>Seri numarası 1</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHARSERINO2</code></td><td>Seri numarası 2</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHARSATKOD</code></td><td>Satış elemanı kodu</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHARODEMEKOD</code></td><td>Ödeme planı kodu</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHARTOPLAMMAS</code></td><td>Toplam masraf</td><td>decimal</td></tr>
+<tr><td><code>SIPHARNETTUTAR</code></td><td>İndirimli tutar</td><td>decimal</td></tr>
+<tr><td><code>SIPHARNETFIYAT</code></td><td>İndirimli birim fiyat</td><td>decimal</td></tr>
+<tr><td><code>SIPHARTERMINTAR</code></td><td>Termin tarihi</td><td>datetime</td></tr>
+<tr><td><code>SIPHARTESMIKTAR</code></td><td>Teslim edilen miktar</td><td>decimal</td></tr>
+<tr><td><code>SIPHARTESMIKTAR2</code></td><td>Teslim edilen miktar 2</td><td>decimal</td></tr>
+<tr><td><code>SIPHARTESMIKTAR3</code></td><td>Teslim edilen miktar 3</td><td>decimal</td></tr>
+<tr><td><code>SIPHARTESMIKTAR4</code></td><td>Teslim edilen miktar 4</td><td>decimal</td></tr>
+<tr><td><code>SIPHARTESMIKTAR5</code></td><td>Teslim edilen miktar 5</td><td>decimal</td></tr>
+<tr><td><code>SIPHARKALMIKTAR</code></td><td>Kalan miktar</td><td>decimal</td></tr>
+<tr><td><code>SIPHARKALMIKTAR2</code></td><td>Kalan miktar 2</td><td>decimal</td></tr>
+<tr><td><code>SIPHARKALMIKTAR3</code></td><td>Kalan miktar 3</td><td>decimal</td></tr>
+<tr><td><code>SIPHARKALMIKTAR4</code></td><td>Kalan miktar 4</td><td>decimal</td></tr>
+<tr><td><code>SIPHARKALMIKTAR5</code></td><td>Kalan miktar 5</td><td>decimal</td></tr>
+<tr><td><code>SIPHAROTVMATRAH</code></td><td>ÖTV matrahı</td><td>decimal</td></tr>
+<tr><td><code>SIPHAROTVORAN</code></td><td>ÖTV oranı</td><td>decimal</td></tr>
+<tr><td><code>SIPHARTOPOTV</code></td><td>Toplam ÖTV</td><td>decimal</td></tr>
+<tr><td><code>SIPHAROTVTUTAR</code></td><td>ÖTV tutarı</td><td>decimal</td></tr>
+<tr><td><code>SIPHARDOVFIYAT</code></td><td>Dövizli fiyat</td><td>decimal</td></tr>
+<tr><td><code>SIPHAREKCHAR1</code></td><td>Ek metin alanı 1</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHAREKCHAR2</code></td><td>Ek metin alanı 2</td><td>nvarchar</td></tr>
+<tr><td><code>SIPHAREKINT1</code></td><td>Ek tam sayı alanı 1</td><td>int</td></tr>
+<tr><td><code>SIPHAREKINT2</code></td><td>Ek tam sayı alanı 2</td><td>int</td></tr>
+<tr><td><code>SIPHAREKDATE1</code></td><td>Ek tarih alanı 1</td><td>datetime</td></tr>
+<tr><td><code>SIPHAREKDATE2</code></td><td>Ek tarih alanı 2</td><td>datetime</td></tr>
+<tr><td><code>SIPHAREKTUT1</code></td><td>Ek tutar alanı 1</td><td>decimal</td></tr>
+<tr><td><code>SIPHAREKTUT2</code></td><td>Ek tutar alanı 2</td><td>decimal</td></tr>
+<tr><td><code>SIPHAREKMIK1</code></td><td>Ek miktar alanı 1</td><td>decimal</td></tr>
+<tr><td><code>SIPHAREKMIK2</code></td><td>Ek miktar alanı 2</td><td>decimal</td></tr>
+<tr><td><code>SIPHAREKDOVTUT1</code></td><td>Ek döviz tutarı alanı 1</td><td>decimal</td></tr>
+<tr><td><code>SIPHAREKDOVTUT2</code></td><td>Ek döviz tutarı alanı 2</td><td>decimal</td></tr>
+<tr><td><code>SIPHAREKORAN1</code></td><td>Ek oran alanı 1</td><td>decimal</td></tr>
+<tr><td><code>SIPHAREKORAN2</code></td><td>Ek oran alanı 2</td><td>decimal</td></tr>
+<tr><td><code>SIPHARDOVKUR</code></td><td>Döviz kuru</td><td>decimal</td></tr>
+<tr><td><code>SIPHAREFATFLAG</code></td><td>e-Fatura mı?</td><td>int</td></tr>
+<tr><td><code>SIPHARDISTIP</code></td><td>Dış sistem tipi</td><td>int</td></tr>
+<tr><td><code>SIPHARDISKOD</code></td><td>Dış sistemdeki kodu</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>SIPHARREFNO</code></td><td><a href="SIPFIS.html"><code>SIPFIS</code></a></td><td>SIPFISREFNO ile eşleşir</td></tr>
+<tr><td><code>SIPHARCARKOD</code></td><td><a href="CARKART.html"><code>CARKART</code></a></td><td>CARKOD ile eşleşir</td></tr>
+<tr><td><code>SIPHARSTKKOD</code></td><td><a href="STKKART.html"><code>STKKART</code></a></td><td>STKKOD ile eşleşir</td></tr>
+<tr><td><code>SIPHARDEPOKOD</code></td><td><a href="DEPO.html"><code>DEPO</code></a></td><td>DEPKOD ile eşleşir</td></tr>
+<tr><td><code>SIPHARDOVKOD</code></td><td><a href="DOVTAN.html"><code>DOVTAN</code></a></td><td>DOVTANKOD ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/eta.tablo.rehberi/blob/main/moduller/05-siparis.md#siphar">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablodur. Açıklamalar alan adlarından yola çıkılarak yazıldı, tipler geneldir. ETA'nın resmî dokümanı değildir. ETA, ETA Bilgisayar'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/SIPHAR.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IRSHAR table: Delivery note lines | ETA</title>
+<meta name="description" content="ETA table IRSHAR: Delivery note lines. Descriptions and types of its 89 fields: IRSHARTAR, IRSHARREFNO, IRSHARTIPI, IRSHARGCFLAG, IRSHARKAYONC, IRSHARIPTALFLAG.">
+<link rel="canonical" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/IRSHAR.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/eta.tablo.rehberi/tablo/IRSHAR.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/IRSHAR.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ETA Table Guide", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "IRSHAR", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/IRSHAR.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ETA Table Guide</a> / <a href="../tablolar.html#m3">Delivery Notes</a></nav>
+<h1><code>IRSHAR</code> table</h1>
+<p>Delivery note lines. Part of the Delivery Notes module in the ETA database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>IRSHARTAR</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>IRSHARREFNO</code></td><td>Reference number of the slip; links the header and its lines</td><td>int</td></tr>
+<tr><td><code>IRSHARTIPI</code></td><td>Slip type number</td><td>int</td></tr>
+<tr><td><code>IRSHARGCFLAG</code></td><td>Direction of the movement (1 in, 2 out)</td><td>int</td></tr>
+<tr><td><code>IRSHARKAYONC</code></td><td>Record priority</td><td>int</td></tr>
+<tr><td><code>IRSHARIPTALFLAG</code></td><td>Is cancelled? Filter 0 in reports</td><td>int</td></tr>
+<tr><td><code>IRSHARKAYNAK</code></td><td>Module that created the slip</td><td>int</td></tr>
+<tr><td><code>IRSHARIADE</code></td><td>Is a return?</td><td>int</td></tr>
+<tr><td><code>IRSHARCARKOD</code></td><td>Account code</td><td>nvarchar</td></tr>
+<tr><td><code>IRSHARSIRANO</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>IRSHARSTKKOD</code></td><td>Item code</td><td>nvarchar</td></tr>
+<tr><td><code>IRSHARSTKCINS</code></td><td>Item name</td><td>nvarchar</td></tr>
+<tr><td><code>IRSHARSTKBRM</code></td><td>Unit</td><td>nvarchar</td></tr>
+<tr><td><code>IRSHARDEPOKOD</code></td><td>Warehouse code</td><td>nvarchar</td></tr>
+<tr><td><code>IRSHARBARKOD</code></td><td>Barcode</td><td>nvarchar</td></tr>
+<tr><td><code>IRSHAROZDESKOD</code></td><td>Identical item code</td><td>nvarchar</td></tr>
+<tr><td><code>IRSHARBENZERKOD</code></td><td>Similar item code</td><td>nvarchar</td></tr>
+<tr><td><code>IRSHARMIKTAR</code></td><td>Quantity</td><td>decimal</td></tr>
+<tr><td><code>IRSHARMIKTAR2</code></td><td>Quantity 2</td><td>decimal</td></tr>
+<tr><td><code>IRSHARMIKTAR3</code></td><td>Quantity 3</td><td>decimal</td></tr>
+<tr><td><code>IRSHARMIKTAR4</code></td><td>Quantity 4</td><td>decimal</td></tr>
+<tr><td><code>IRSHARMIKTAR5</code></td><td>Quantity 5</td><td>decimal</td></tr>
+<tr><td><code>IRSHARFIYTIP</code></td><td>Price type</td><td>nvarchar</td></tr>
+<tr><td><code>IRSHARFIYAT</code></td><td>Unit price</td><td>decimal</td></tr>
+<tr><td><code>IRSHARTUTAR</code></td><td>Amount</td><td>decimal</td></tr>
+<tr><td><code>IRSHARDOVKOD</code></td><td>Currency code</td><td>nvarchar</td></tr>
+<tr><td><code>IRSHARDOVTUR</code></td><td>Rate type</td><td>nvarchar</td></tr>
+<tr><td><code>IRSHARDOVTUTAR</code></td><td>Amount in foreign currency</td><td>decimal</td></tr>
+<tr><td><code>IRSHAROZKOD</code></td><td>Special code</td><td>nvarchar</td></tr>
+<tr><td><code>IRSHARACIKLAMA</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>IRSHARKDVYUZ</code></td><td>VAT percentage</td><td>decimal</td></tr>
+<tr><td><code>IRSHARISKYUZ1</code></td><td>Discount percentage 1</td><td>decimal</td></tr>
+<tr><td><code>IRSHARISKYUZ2</code></td><td>Discount percentage 2</td><td>decimal</td></tr>
+<tr><td><code>IRSHARISKYUZ3</code></td><td>Discount percentage 3</td><td>decimal</td></tr>
+<tr><td><code>IRSHARISKYUZ4</code></td><td>Discount percentage 4</td><td>decimal</td></tr>
+<tr><td><code>IRSHARISKYUZ5</code></td><td>Discount percentage 5</td><td>decimal</td></tr>
+<tr><td><code>IRSHARISKYTUT1</code></td><td>Discount amount from the percentage 1</td><td>decimal</td></tr>
+<tr><td><code>IRSHARISKYTUT2</code></td><td>Discount amount from the percentage 2</td><td>decimal</td></tr>
+<tr><td><code>IRSHARISKYTUT3</code></td><td>Discount amount from the percentage 3</td><td>decimal</td></tr>
+<tr><td><code>IRSHARISKYTUT4</code></td><td>Discount amount from the percentage 4</td><td>decimal</td></tr>
+<tr><td><code>IRSHARISKYTUT5</code></td><td>Discount amount from the percentage 5</td><td>decimal</td></tr>
+<tr><td><code>IRSHARISKGTUT1</code></td><td>Discount amount entered by hand 1</td><td>decimal</td></tr>
+<tr><td><code>IRSHARISKGTUT2</code></td><td>Discount amount entered by hand 2</td><td>decimal</td></tr>
+<tr><td><code>IRSHARISKGTUT3</code></td><td>Discount amount entered by hand 3</td><td>decimal</td></tr>
+<tr><td><code>IRSHARISKGTUT4</code></td><td>Discount amount entered by hand 4</td><td>decimal</td></tr>
+<tr><td><code>IRSHARISKGTUT5</code></td><td>Discount amount entered by hand 5</td><td>decimal</td></tr>
+<tr><td><code>IRSHARDIGERIND</code></td><td>Other discounts</td><td>decimal</td></tr>
+<tr><td><code>IRSHARTOPLAMIND</code></td><td>Total discount</td><td>decimal</td></tr>
+<tr><td><code>IRSHARKDVMATRAH</code></td><td>VAT base</td><td>decimal</td></tr>
+<tr><td><code>IRSHARKDVTUTAR</code></td><td>VAT amount</td><td>decimal</td></tr>
+<tr><td><code>IRSHARTOPLAMTUT</code></td><td>Total amount</td><td>decimal</td></tr>
+<tr><td><code>IRSHARVADETAR</code></td><td>Due date</td><td>datetime</td></tr>
+<tr><td><code>IRSHARACIKLAMA1</code></td><td>Description 1</td><td>nvarchar</td></tr>
+<tr><td><code>IRSHARACIKLAMA2</code></td><td>Description 2</td><td>nvarchar</td></tr>
+<tr><td><code>IRSHARACIKLAMA3</code></td><td>Description 3</td><td>nvarchar</td></tr>
+<tr><td><code>IRSHARPARTINO</code></td><td>Batch number</td><td>nvarchar</td></tr>
+<tr><td><code>IRSHARMASMER</code></td><td>Cost centre</td><td>nvarchar</td></tr>
+<tr><td><code>IRSHARSERINO1</code></td><td>Serial number 1</td><td>nvarchar</td></tr>
+<tr><td><code>IRSHARSERINO2</code></td><td>Serial number 2</td><td>nvarchar</td></tr>
+<tr><td><code>IRSHARSATKOD</code></td><td>Salesperson code</td><td>nvarchar</td></tr>
+<tr><td><code>IRSHARODEMEKOD</code></td><td>Payment plan code</td><td>nvarchar</td></tr>
+<tr><td><code>IRSHARTOPLAMMAS</code></td><td>Total expense</td><td>decimal</td></tr>
+<tr><td><code>IRSHARNETTUTAR</code></td><td>Amount after discounts</td><td>decimal</td></tr>
+<tr><td><code>IRSHARNETFIYAT</code></td><td>Unit price after discounts</td><td>decimal</td></tr>
+<tr><td><code>IRSHARMALIYET</code></td><td>Cost</td><td>decimal</td></tr>
+<tr><td><code>IRSHAROTVMATRAH</code></td><td>Excise duty base</td><td>decimal</td></tr>
+<tr><td><code>IRSHAROTVORAN</code></td><td>Excise duty rate</td><td>decimal</td></tr>
+<tr><td><code>IRSHARTOPOTV</code></td><td>Total excise duty</td><td>decimal</td></tr>
+<tr><td><code>IRSHAROTVTUTAR</code></td><td>Excise duty amount</td><td>decimal</td></tr>
+<tr><td><code>IRSHARMUHKOD</code></td><td>Ledger account code</td><td>nvarchar</td></tr>
+<tr><td><code>IRSHARDOVFIYAT</code></td><td>Price in foreign currency</td><td>decimal</td></tr>
+<tr><td><code>IRSHAREKCHAR1</code></td><td>Extra text field 1</td><td>nvarchar</td></tr>
+<tr><td><code>IRSHAREKCHAR2</code></td><td>Extra text field 2</td><td>nvarchar</td></tr>
+<tr><td><code>IRSHAREKINT1</code></td><td>Extra integer field 1</td><td>int</td></tr>
+<tr><td><code>IRSHAREKINT2</code></td><td>Extra integer field 2</td><td>int</td></tr>
+<tr><td><code>IRSHAREKDATE1</code></td><td>Extra date field 1</td><td>datetime</td></tr>
+<tr><td><code>IRSHAREKDATE2</code></td><td>Extra date field 2</td><td>datetime</td></tr>
+<tr><td><code>IRSHAREKTUT1</code></td><td>Extra amount field 1</td><td>decimal</td></tr>
+<tr><td><code>IRSHAREKTUT2</code></td><td>Extra amount field 2</td><td>decimal</td></tr>
+<tr><td><code>IRSHAREKMIK1</code></td><td>Extra quantity field 1</td><td>decimal</td></tr>
+<tr><td><code>IRSHAREKMIK2</code></td><td>Extra quantity field 2</td><td>decimal</td></tr>
+<tr><td><code>IRSHAREKDOVTUT1</code></td><td>Extra foreign currency amount field 1</td><td>decimal</td></tr>
+<tr><td><code>IRSHAREKDOVTUT2</code></td><td>Extra foreign currency amount field 2</td><td>decimal</td></tr>
+<tr><td><code>IRSHAREKORAN1</code></td><td>Extra rate field 1</td><td>decimal</td></tr>
+<tr><td><code>IRSHAREKORAN2</code></td><td>Extra rate field 2</td><td>decimal</td></tr>
+<tr><td><code>IRSHARDOVKUR</code></td><td>Exchange rate</td><td>decimal</td></tr>
+<tr><td><code>IRSHAREFATFLAG</code></td><td>Is an e-invoice?</td><td>int</td></tr>
+<tr><td><code>IRSHARDISTIP</code></td><td>External system type</td><td>int</td></tr>
+<tr><td><code>IRSHARDISKOD</code></td><td>Code in the external system</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>IRSHARREFNO</code></td><td><a href="IRSFIS.html"><code>IRSFIS</code></a></td><td>matches IRSFISREFNO</td></tr>
+<tr><td><code>IRSHARCARKOD</code></td><td><a href="CARKART.html"><code>CARKART</code></a></td><td>matches CARKOD</td></tr>
+<tr><td><code>IRSHARSTKKOD</code></td><td><a href="STKKART.html"><code>STKKART</code></a></td><td>matches STKKOD</td></tr>
+<tr><td><code>IRSHARDEPOKOD</code></td><td><a href="DEPO.html"><code>DEPO</code></a></td><td>matches DEPKOD</td></tr>
+<tr><td><code>IRSHARDOVKOD</code></td><td><a href="DOVTAN.html"><code>DOVTAN</code></a></td><td>matches DOVTANKOD</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/eta.tablo.rehberi/blob/main/en/modules/04-irsaliye.md#irshar">Open on GitHub</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Collected from public sources. * means the table was seen in only one source. The descriptions start from the field names and the types are general. Not official ETA documentation. ETA is a trademark of ETA Bilgisayar.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/IRSHAR.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

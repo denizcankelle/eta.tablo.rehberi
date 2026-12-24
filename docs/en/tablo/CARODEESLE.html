@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CARODEESLE table: Matching of debits and credits | ETA</title>
+<meta name="description" content="ETA table CARODEESLE: Matching of debits and credits. Descriptions and types of its 9 fields: CARESLBRCTAR, CARESLBRCREFNO, CARESLBRCSIRANO, CARESLALCTAR, CARESLALCREFNO, CARESLALCSIRANO.">
+<link rel="canonical" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/CARODEESLE.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/eta.tablo.rehberi/tablo/CARODEESLE.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/CARODEESLE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ETA Table Guide", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CARODEESLE", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/CARODEESLE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ETA Table Guide</a> / <a href="../tablolar.html#m0">Customers and Vendors</a></nav>
+<h1><code>CARODEESLE</code> table</h1>
+<p>Matching of debits and credits *. Part of the Customers and Vendors module in the ETA database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>CARESLBRCTAR</code></td><td>Date of the debit</td><td>datetime</td></tr>
+<tr><td><code>CARESLBRCREFNO</code></td><td>Reference number of the debit</td><td>int</td></tr>
+<tr><td><code>CARESLBRCSIRANO</code></td><td>Line number of the debit</td><td>int</td></tr>
+<tr><td><code>CARESLALCTAR</code></td><td>Date of the credit</td><td>datetime</td></tr>
+<tr><td><code>CARESLALCREFNO</code></td><td>Reference number of the credit</td><td>int</td></tr>
+<tr><td><code>CARESLALCSIRANO</code></td><td>Line number of the credit</td><td>int</td></tr>
+<tr><td><code>CARESLSIRANO</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>CARESLCARKOD</code></td><td>Account code</td><td>nvarchar</td></tr>
+<tr><td><code>CARESLTUTAR</code></td><td>Amount</td><td>decimal</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>CARESLCARKOD</code></td><td><a href="CARKART.html"><code>CARKART</code></a></td><td>matches CARKOD</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/eta.tablo.rehberi/blob/main/en/modules/01-cari.md#carodeesle">Open on GitHub</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Collected from public sources. * means the table was seen in only one source. The descriptions start from the field names and the types are general. Not official ETA documentation. ETA is a trademark of ETA Bilgisayar.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/CARODEESLE.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

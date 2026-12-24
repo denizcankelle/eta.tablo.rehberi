@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CSNFIS table: Cheque and note payroll headers | ETA</title>
+<meta name="description" content="ETA table CSNFIS: Cheque and note payroll headers. Descriptions and types of its 49 fields: CSNFISTAR, CSNFISREFNO, CSNFISTIPI, CSNFISKAYONC, CSNFISKAYNAK, CSNFISCSFLAG.">
+<link rel="canonical" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/CSNFIS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/eta.tablo.rehberi/tablo/CSNFIS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/CSNFIS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ETA Table Guide", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CSNFIS", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/CSNFIS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ETA Table Guide</a> / <a href="../tablolar.html#m7">Cheques and Notes</a></nav>
+<h1><code>CSNFIS</code> table</h1>
+<p>Cheque and note payroll headers *. Part of the Cheques and Notes module in the ETA database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>CSNFISTAR</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>CSNFISREFNO</code></td><td>Reference number of the slip; links the header and its lines</td><td>int</td></tr>
+<tr><td><code>CSNFISTIPI</code></td><td>Slip type number</td><td>int</td></tr>
+<tr><td><code>CSNFISKAYONC</code></td><td>Record priority</td><td>int</td></tr>
+<tr><td><code>CSNFISKAYNAK</code></td><td>Module that created the slip</td><td>int</td></tr>
+<tr><td><code>CSNFISCSFLAG</code></td><td>Cheque or note</td><td>int</td></tr>
+<tr><td><code>CSNFISMFTIP</code></td><td>Customer or company *</td><td>int</td></tr>
+<tr><td><code>CSNFISGCFLAG</code></td><td>Direction of the movement (1 in, 2 out)</td><td>int</td></tr>
+<tr><td><code>CSNFISKARTTIP</code></td><td>Card type</td><td>int</td></tr>
+<tr><td><code>CSNFISKARTKOD</code></td><td>Card code</td><td>nvarchar</td></tr>
+<tr><td><code>CSNFISKARTUNVAN</code></td><td>Card name</td><td>nvarchar</td></tr>
+<tr><td><code>CSNFISPOZKOD</code></td><td>Position code</td><td>nvarchar</td></tr>
+<tr><td><code>CSNFISCARREFNO</code></td><td>Reference number of the account slip</td><td>int</td></tr>
+<tr><td><code>CSNFISMUHREFNO</code></td><td>Reference number of the journal entry</td><td>int</td></tr>
+<tr><td><code>CSNFISKASREFNO</code></td><td>Reference number of the cash slip</td><td>int</td></tr>
+<tr><td><code>CSNFISBANREFNO</code></td><td>Reference number of the bank slip</td><td>int</td></tr>
+<tr><td><code>CSNFISOZKOD1</code></td><td>Special code 1</td><td>nvarchar</td></tr>
+<tr><td><code>CSNFISOZKOD2</code></td><td>Special code 2</td><td>nvarchar</td></tr>
+<tr><td><code>CSNFISOZKOD3</code></td><td>Special code 3</td><td>nvarchar</td></tr>
+<tr><td><code>CSNFISACIKLAMA1</code></td><td>Description 1</td><td>nvarchar</td></tr>
+<tr><td><code>CSNFISACIKLAMA2</code></td><td>Description 2</td><td>nvarchar</td></tr>
+<tr><td><code>CSNFISACIKLAMA3</code></td><td>Description 3</td><td>nvarchar</td></tr>
+<tr><td><code>CSNFISEVRAKNO1</code></td><td>Document number 1</td><td>nvarchar</td></tr>
+<tr><td><code>CSNFISEVRAKNO2</code></td><td>Document number 2</td><td>nvarchar</td></tr>
+<tr><td><code>CSNFISEVRAKNO3</code></td><td>Document number 3</td><td>nvarchar</td></tr>
+<tr><td><code>CSNFISDOVTAR</code></td><td>Rate date</td><td>datetime</td></tr>
+<tr><td><code>CSNFISTOP</code></td><td>Total amount</td><td>decimal</td></tr>
+<tr><td><code>CSNFISHAZKOD</code></td><td>User who prepared it</td><td>nvarchar</td></tr>
+<tr><td><code>CSNFISHAZTAR</code></td><td>Preparation date</td><td>datetime</td></tr>
+<tr><td><code>CSNFISHAZNOT</code></td><td>Note of the preparer</td><td>nvarchar</td></tr>
+<tr><td><code>CSNFISKONTKOD</code></td><td>User who checked it</td><td>nvarchar</td></tr>
+<tr><td><code>CSNFISKONTTAR</code></td><td>Check date</td><td>datetime</td></tr>
+<tr><td><code>CSNFISKONTNOT</code></td><td>Check note</td><td>nvarchar</td></tr>
+<tr><td><code>CSNFISONAYKOD</code></td><td>User who approved it</td><td>nvarchar</td></tr>
+<tr><td><code>CSNFISONAYTAR</code></td><td>Approval date</td><td>datetime</td></tr>
+<tr><td><code>CSNFISONAYNOT</code></td><td>Approval note</td><td>nvarchar</td></tr>
+<tr><td><code>CSNFISMASMER</code></td><td>Cost centre</td><td>nvarchar</td></tr>
+<tr><td><code>CSNFISVADENO</code></td><td>Term number</td><td>nvarchar</td></tr>
+<tr><td><code>CSNFISVADESURE</code></td><td>Term length</td><td>int</td></tr>
+<tr><td><code>CSNFISVADEGUNSAY</code></td><td>Number of term days</td><td>int</td></tr>
+<tr><td><code>CSNFISORTVADE</code></td><td>Average term</td><td>datetime</td></tr>
+<tr><td><code>CSNFISBASFLAG</code></td><td>Has it been printed?</td><td>int</td></tr>
+<tr><td><code>CSNFISSEVNO</code></td><td>Access level</td><td>int</td></tr>
+<tr><td><code>CSNFISISYKOD</code></td><td>Workplace code</td><td>nvarchar</td></tr>
+<tr><td><code>CSNFISDOVKOD</code></td><td>Currency code</td><td>nvarchar</td></tr>
+<tr><td><code>CSNFISDOVTUR</code></td><td>Rate type</td><td>nvarchar</td></tr>
+<tr><td><code>CSNFISDOVKUR</code></td><td>Exchange rate</td><td>decimal</td></tr>
+<tr><td><code>CSNFISDISTIP</code></td><td>External system type</td><td>int</td></tr>
+<tr><td><code>CSNFISDISKOD</code></td><td>Code in the external system</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>CSNFISTIPI</code></td><td><a href="CSNFISTIP.html"><code>CSNFISTIP</code></a></td><td>matches CSNFTNO</td></tr>
+<tr><td><code>CSNFISDOVKOD</code></td><td><a href="DOVTAN.html"><code>DOVTAN</code></a></td><td>matches DOVTANKOD</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="CSNHAR.html"><code>CSNHAR</code></a></p>
+<p><a href="https://github.com/denizcankelle/eta.tablo.rehberi/blob/main/en/modules/08-cek-senet.md#csnfis">Open on GitHub</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Collected from public sources. * means the table was seen in only one source. The descriptions start from the field names and the types are general. Not official ETA documentation. ETA is a trademark of ETA Bilgisayar.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/CSNFIS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

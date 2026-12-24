@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IRSFIS table: Delivery note headers | ETA</title>
+<meta name="description" content="ETA table IRSFIS: Delivery note headers. Descriptions and types of its 87 fields: IRSFISTAR, IRSFISREFNO, IRSFISTIPI, IRSFISGCFLAG, IRSFISKAYONC, IRSFISIPTALFLAG.">
+<link rel="canonical" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/IRSFIS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/eta.tablo.rehberi/tablo/IRSFIS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/IRSFIS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ETA Table Guide", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "IRSFIS", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/IRSFIS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ETA Table Guide</a> / <a href="../tablolar.html#m3">Delivery Notes</a></nav>
+<h1><code>IRSFIS</code> table</h1>
+<p>Delivery note headers. Part of the Delivery Notes module in the ETA database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>IRSFISTAR</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>IRSFISREFNO</code></td><td>Reference number of the slip; links the header and its lines</td><td>int</td></tr>
+<tr><td><code>IRSFISTIPI</code></td><td>Slip type number</td><td>int</td></tr>
+<tr><td><code>IRSFISGCFLAG</code></td><td>Direction of the movement (1 in, 2 out)</td><td>int</td></tr>
+<tr><td><code>IRSFISKAYONC</code></td><td>Record priority</td><td>int</td></tr>
+<tr><td><code>IRSFISIPTALFLAG</code></td><td>Is cancelled? Filter 0 in reports</td><td>int</td></tr>
+<tr><td><code>IRSFISKAYNAK</code></td><td>Module that created the slip</td><td>int</td></tr>
+<tr><td><code>IRSFISSTKREFNO</code></td><td>Reference number of the stock slip</td><td>int</td></tr>
+<tr><td><code>IRSFISFATREFNO</code></td><td>Reference number of the invoice</td><td>int</td></tr>
+<tr><td><code>IRSFISFATTAR</code></td><td>Invoice date</td><td>datetime</td></tr>
+<tr><td><code>IRSFISFATFLAG</code></td><td>Has it been invoiced?</td><td>int</td></tr>
+<tr><td><code>IRSFISKAPFLAG</code></td><td>Is a paid (closed) invoice?</td><td>int</td></tr>
+<tr><td><code>IRSFISBASFLAG</code></td><td>Has it been printed?</td><td>int</td></tr>
+<tr><td><code>IRSFISOZELFIS</code></td><td>Is a special slip?</td><td>int</td></tr>
+<tr><td><code>IRSFISDEPOFLAG</code></td><td>Create a warehouse movement?</td><td>int</td></tr>
+<tr><td><code>IRSFISIADEFLAG</code></td><td>Is a return?</td><td>int</td></tr>
+<tr><td><code>IRSFISKDVDAHILFLAG</code></td><td>Is VAT included?</td><td>int</td></tr>
+<tr><td><code>IRSFISTEVKIFATFLAG</code></td><td>Has VAT withholding?</td><td>int</td></tr>
+<tr><td><code>IRSFISANADEPO</code></td><td>Main warehouse</td><td>nvarchar</td></tr>
+<tr><td><code>IRSFISPARTIKOD</code></td><td>Batch code</td><td>nvarchar</td></tr>
+<tr><td><code>IRSFISODEMEKOD</code></td><td>Payment plan code</td><td>nvarchar</td></tr>
+<tr><td><code>IRSFISSATKOD</code></td><td>Salesperson code</td><td>nvarchar</td></tr>
+<tr><td><code>IRSFISMASMER</code></td><td>Cost centre</td><td>nvarchar</td></tr>
+<tr><td><code>IRSFISCARKOD</code></td><td>Account code</td><td>nvarchar</td></tr>
+<tr><td><code>IRSFISCARUNVAN</code></td><td>Account name</td><td>nvarchar</td></tr>
+<tr><td><code>IRSFISADRESNO</code></td><td>Address number</td><td>int</td></tr>
+<tr><td><code>IRSFISADRES1</code></td><td>Address 1</td><td>nvarchar</td></tr>
+<tr><td><code>IRSFISADRES2</code></td><td>Address 2</td><td>nvarchar</td></tr>
+<tr><td><code>IRSFISADRES3</code></td><td>Address 3</td><td>nvarchar</td></tr>
+<tr><td><code>IRSFISPOSTAKOD</code></td><td>Postcode</td><td>nvarchar</td></tr>
+<tr><td><code>IRSFISULKE</code></td><td>Country</td><td>nvarchar</td></tr>
+<tr><td><code>IRSFISIL</code></td><td>Province</td><td>nvarchar</td></tr>
+<tr><td><code>IRSFISILCE</code></td><td>District</td><td>nvarchar</td></tr>
+<tr><td><code>IRSFISVERDAIRE</code></td><td>Tax office</td><td>nvarchar</td></tr>
+<tr><td><code>IRSFISVERHESNO</code></td><td>Tax number</td><td>nvarchar</td></tr>
+<tr><td><code>IRSFISSAAT</code></td><td>Time</td><td>nvarchar</td></tr>
+<tr><td><code>IRSFISVADETAR</code></td><td>Due date</td><td>datetime</td></tr>
+<tr><td><code>IRSFISKDVVADETAR</code></td><td>VAT due date</td><td>datetime</td></tr>
+<tr><td><code>IRSFISEVRAKNO1</code></td><td>Document number 1</td><td>nvarchar</td></tr>
+<tr><td><code>IRSFISEVRAKNO2</code></td><td>Document number 2</td><td>nvarchar</td></tr>
+<tr><td><code>IRSFISEVRAKNO3</code></td><td>Document number 3</td><td>nvarchar</td></tr>
+<tr><td><code>IRSFISOZKOD1</code></td><td>Special code 1</td><td>nvarchar</td></tr>
+<tr><td><code>IRSFISOZKOD2</code></td><td>Special code 2</td><td>nvarchar</td></tr>
+<tr><td><code>IRSFISOZKOD3</code></td><td>Special code 3</td><td>nvarchar</td></tr>
+<tr><td><code>IRSFISACIKLAMA1</code></td><td>Description 1</td><td>nvarchar</td></tr>
+<tr><td><code>IRSFISACIKLAMA2</code></td><td>Description 2</td><td>nvarchar</td></tr>
+<tr><td><code>IRSFISACIKLAMA3</code></td><td>Description 3</td><td>nvarchar</td></tr>
+<tr><td><code>IRSFISHAZKOD</code></td><td>User who prepared it</td><td>nvarchar</td></tr>
+<tr><td><code>IRSFISHAZTAR</code></td><td>Preparation date</td><td>datetime</td></tr>
+<tr><td><code>IRSFISHAZNOT</code></td><td>Note of the preparer</td><td>nvarchar</td></tr>
+<tr><td><code>IRSFISKONTKOD</code></td><td>User who checked it</td><td>nvarchar</td></tr>
+<tr><td><code>IRSFISKONTTAR</code></td><td>Check date</td><td>datetime</td></tr>
+<tr><td><code>IRSFISKONTNOT</code></td><td>Check note</td><td>nvarchar</td></tr>
+<tr><td><code>IRSFISONAYKOD</code></td><td>User who approved it</td><td>nvarchar</td></tr>
+<tr><td><code>IRSFISONAYTAR</code></td><td>Approval date</td><td>datetime</td></tr>
+<tr><td><code>IRSFISONAYNOT</code></td><td>Approval note</td><td>nvarchar</td></tr>
+<tr><td><code>IRSFISKDVORANI</code></td><td>VAT rate</td><td>decimal</td></tr>
+<tr><td><code>IRSFISMALTOP</code></td><td>Total of goods</td><td>decimal</td></tr>
+<tr><td><code>IRSFISKALINDYTOP</code></td><td>Total line discounts (percentage)</td><td>decimal</td></tr>
+<tr><td><code>IRSFISKALINDTTOP</code></td><td>Total line discounts (amount)</td><td>decimal</td></tr>
+<tr><td><code>IRSFISSATINDTOP</code></td><td>Total line reductions</td><td>decimal</td></tr>
+<tr><td><code>IRSFISGENINDTOP</code></td><td>Total general discount</td><td>decimal</td></tr>
+<tr><td><code>IRSFISSATMASTOP</code></td><td>Total line expenses</td><td>decimal</td></tr>
+<tr><td><code>IRSFISGENMASTOP</code></td><td>Total general expense</td><td>decimal</td></tr>
+<tr><td><code>IRSFISBRUTTOPLAM</code></td><td>Gross total</td><td>decimal</td></tr>
+<tr><td><code>IRSFISKDVMATRAHI</code></td><td>VAT base</td><td>decimal</td></tr>
+<tr><td><code>IRSFISKDVTUTARI</code></td><td>VAT amount</td><td>decimal</td></tr>
+<tr><td><code>IRSFISARATOPLAM</code></td><td>Subtotal</td><td>decimal</td></tr>
+<tr><td><code>IRSFISKDVALTIINDTOP</code></td><td>Total discount after VAT</td><td>decimal</td></tr>
+<tr><td><code>IRSFISKDVALTIEKTOP</code></td><td>Total added after VAT</td><td>decimal</td></tr>
+<tr><td><code>IRSFISGENTOPLAM</code></td><td>Grand total</td><td>decimal</td></tr>
+<tr><td><code>IRSFISTEVTUTAR</code></td><td>VAT withholding amount</td><td>decimal</td></tr>
+<tr><td><code>IRSFISDOVTAR</code></td><td>Rate date</td><td>datetime</td></tr>
+<tr><td><code>IRSFISDOVKOD</code></td><td>Currency code</td><td>nvarchar</td></tr>
+<tr><td><code>IRSFISDOVTUR</code></td><td>Rate type</td><td>nvarchar</td></tr>
+<tr><td><code>IRSFISDOVKUR</code></td><td>Exchange rate</td><td>decimal</td></tr>
+<tr><td><code>IRSFISGENDOVTOP</code></td><td>Grand total (foreign currency)</td><td>decimal</td></tr>
+<tr><td><code>IRSFISTEVNO</code></td><td>VAT withholding number</td><td>int</td></tr>
+<tr><td><code>IRSFISTEVORAN</code></td><td>VAT withholding rate</td><td>decimal</td></tr>
+<tr><td><code>IRSFISSEVNO</code></td><td>Access level</td><td>int</td></tr>
+<tr><td><code>IRSFISISYKOD</code></td><td>Workplace code</td><td>nvarchar</td></tr>
+<tr><td><code>IRSFISOTVFLAG</code></td><td>Has excise duty?</td><td>int</td></tr>
+<tr><td><code>IRSFISTOPOTV</code></td><td>Total excise duty</td><td>decimal</td></tr>
+<tr><td><code>IRSFISTCKIMLIKNO</code></td><td>National ID number</td><td>nvarchar</td></tr>
+<tr><td><code>IRSFISEFATFLAG</code></td><td>Is an e-invoice?</td><td>int</td></tr>
+<tr><td><code>IRSFISDISTIP</code></td><td>External system type</td><td>int</td></tr>
+<tr><td><code>IRSFISDISKOD</code></td><td>Code in the external system</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>IRSFISTIPI</code></td><td><a href="IRSFISTIP.html"><code>IRSFISTIP</code></a></td><td>matches IRSFTNO</td></tr>
+<tr><td><code>IRSFISANADEPO</code></td><td><a href="DEPO.html"><code>DEPO</code></a></td><td>matches DEPKOD</td></tr>
+<tr><td><code>IRSFISCARKOD</code></td><td><a href="CARKART.html"><code>CARKART</code></a></td><td>matches CARKOD</td></tr>
+<tr><td><code>IRSFISDOVKOD</code></td><td><a href="DOVTAN.html"><code>DOVTAN</code></a></td><td>matches DOVTANKOD</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="IRSHAR.html"><code>IRSHAR</code></a>, <a href="IRSFISTOPLAM.html"><code>IRSFISTOPLAM</code></a></p>
+<p><a href="https://github.com/denizcankelle/eta.tablo.rehberi/blob/main/en/modules/04-irsaliye.md#irsfis">Open on GitHub</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Collected from public sources. * means the table was seen in only one source. The descriptions start from the field names and the types are general. Not official ETA documentation. ETA is a trademark of ETA Bilgisayar.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/IRSFIS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

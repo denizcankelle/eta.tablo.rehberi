@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MUHHAR table: Journal entry lines | ETA</title>
+<meta name="description" content="ETA table MUHHAR: Journal entry lines. Descriptions and types of its 46 fields: MUHHARTAR, MUHHARREFNO, MUHHARSIRANO, MUHHARMUHKOD, MUHHARACIKLAMA, MUHHARBATIPI.">
+<link rel="canonical" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/MUHHAR.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/eta.tablo.rehberi/tablo/MUHHAR.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/MUHHAR.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ETA Table Guide", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "MUHHAR", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/MUHHAR.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ETA Table Guide</a> / <a href="../tablolar.html#m8">General Ledger</a></nav>
+<h1><code>MUHHAR</code> table</h1>
+<p>Journal entry lines. Part of the General Ledger module in the ETA database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MUHHARTAR</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>MUHHARREFNO</code></td><td>Reference number of the slip; links the header and its lines</td><td>int</td></tr>
+<tr><td><code>MUHHARSIRANO</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>MUHHARMUHKOD</code></td><td>Account code</td><td>nvarchar</td></tr>
+<tr><td><code>MUHHARACIKLAMA</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>MUHHARBATIPI</code></td><td>Debit or credit (1 debit, 2 credit)</td><td>int</td></tr>
+<tr><td><code>MUHHARTUTAR</code></td><td>Amount</td><td>decimal</td></tr>
+<tr><td><code>MUHHARDOVKOD</code></td><td>Currency code</td><td>nvarchar</td></tr>
+<tr><td><code>MUHHARDOVTUR</code></td><td>Rate type</td><td>nvarchar</td></tr>
+<tr><td><code>MUHHARDOVTUTAR</code></td><td>Amount in foreign currency</td><td>decimal</td></tr>
+<tr><td><code>MUHHARMASMER</code></td><td>Cost centre</td><td>nvarchar</td></tr>
+<tr><td><code>MUHHAREVRAKNO</code></td><td>Document number</td><td>nvarchar</td></tr>
+<tr><td><code>MUHHAROZELKOD</code></td><td>Special code</td><td>nvarchar</td></tr>
+<tr><td><code>MUHHARACIKLAMA1</code></td><td>Description 1</td><td>nvarchar</td></tr>
+<tr><td><code>MUHHARACIKLAMA2</code></td><td>Description 2</td><td>nvarchar</td></tr>
+<tr><td><code>MUHHARACIKLAMA3</code></td><td>Description 3</td><td>nvarchar</td></tr>
+<tr><td><code>MUHHARMIKTUT</code></td><td>Quantity</td><td>decimal</td></tr>
+<tr><td><code>MUHHARNO</code></td><td>Number</td><td>nvarchar</td></tr>
+<tr><td><code>MUHHARCINSI</code></td><td>Name</td><td>int</td></tr>
+<tr><td><code>MUHHARYEVNO</code></td><td>Journal number</td><td>int</td></tr>
+<tr><td><code>MUHHARKAYITONC</code></td><td>Record priority</td><td>int</td></tr>
+<tr><td><code>MUHHARKAYNAK</code></td><td>Module that created the slip</td><td>int</td></tr>
+<tr><td><code>MUHHAREKCHAR1</code></td><td>Extra text field 1</td><td>nvarchar</td></tr>
+<tr><td><code>MUHHAREKCHAR2</code></td><td>Extra text field 2</td><td>nvarchar</td></tr>
+<tr><td><code>MUHHAREKINT1</code></td><td>Extra integer field 1</td><td>int</td></tr>
+<tr><td><code>MUHHAREKINT2</code></td><td>Extra integer field 2</td><td>int</td></tr>
+<tr><td><code>MUHHAREKDATE1</code></td><td>Extra date field 1</td><td>datetime</td></tr>
+<tr><td><code>MUHHAREKDATE2</code></td><td>Extra date field 2</td><td>datetime</td></tr>
+<tr><td><code>MUHHAREKTUT1</code></td><td>Extra amount field 1</td><td>decimal</td></tr>
+<tr><td><code>MUHHAREKTUT2</code></td><td>Extra amount field 2</td><td>decimal</td></tr>
+<tr><td><code>MUHHAREKMIK1</code></td><td>Extra quantity field 1</td><td>decimal</td></tr>
+<tr><td><code>MUHHAREKMIK2</code></td><td>Extra quantity field 2</td><td>decimal</td></tr>
+<tr><td><code>MUHHAREKDOVTUT1</code></td><td>Extra foreign currency amount field 1</td><td>decimal</td></tr>
+<tr><td><code>MUHHAREKDOVTUT2</code></td><td>Extra foreign currency amount field 2</td><td>decimal</td></tr>
+<tr><td><code>MUHHAREKORAN1</code></td><td>Extra rate field 1</td><td>decimal</td></tr>
+<tr><td><code>MUHHAREKORAN2</code></td><td>Extra rate field 2</td><td>decimal</td></tr>
+<tr><td><code>MUHHARDOVKUR</code></td><td>Exchange rate</td><td>decimal</td></tr>
+<tr><td><code>MUHHAREVRAKTAR</code></td><td>Document date</td><td>datetime</td></tr>
+<tr><td><code>MUHHARVADEORAN</code></td><td>Term rate</td><td>decimal</td></tr>
+<tr><td><code>MUHHARBELTUR</code></td><td>Document type</td><td>nvarchar</td></tr>
+<tr><td><code>MUHHARVKNTCKNO</code></td><td>Tax or national ID number</td><td>nvarchar</td></tr>
+<tr><td><code>MUHHARTEVKOD</code></td><td>VAT withholding code</td><td>nvarchar</td></tr>
+<tr><td><code>MUHHARTEVORAN</code></td><td>VAT withholding rate</td><td>decimal</td></tr>
+<tr><td><code>MUHHARSTKKOD</code></td><td>Item code</td><td>nvarchar</td></tr>
+<tr><td><code>MUHHARSTKCINSI</code></td><td>Item name</td><td>nvarchar</td></tr>
+<tr><td><code>MUHHARSTKBIRIM</code></td><td>Unit</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>MUHHARREFNO</code></td><td><a href="MUHFIS.html"><code>MUHFIS</code></a></td><td>matches MUHFISREFNO</td></tr>
+<tr><td><code>MUHHARMUHKOD</code></td><td><a href="MUHHESAP.html"><code>MUHHESAP</code></a></td><td>matches MUHKOD</td></tr>
+<tr><td><code>MUHHARDOVKOD</code></td><td><a href="DOVTAN.html"><code>DOVTAN</code></a></td><td>matches DOVTANKOD</td></tr>
+<tr><td><code>MUHHARSTKKOD</code></td><td><a href="STKKART.html"><code>STKKART</code></a></td><td>matches STKKOD</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/eta.tablo.rehberi/blob/main/en/modules/09-muhasebe.md#muhhar">Open on GitHub</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Collected from public sources. * means the table was seen in only one source. The descriptions start from the field names and the types are general. Not official ETA documentation. ETA is a trademark of ETA Bilgisayar.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/MUHHAR.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

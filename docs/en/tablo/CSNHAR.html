@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CSNHAR table: Cheque and note movements | ETA</title>
+<meta name="description" content="ETA table CSNHAR: Cheque and note movements. Descriptions and types of its 43 fields: CSNHARTAR, CSNHARREFNO, CSNHARTIPI, CSNHARKAYONC, CSNHARKAYNAK, CSNHARCSFLAG.">
+<link rel="canonical" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/CSNHAR.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/eta.tablo.rehberi/tablo/CSNHAR.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/CSNHAR.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ETA Table Guide", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CSNHAR", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/CSNHAR.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ETA Table Guide</a> / <a href="../tablolar.html#m7">Cheques and Notes</a></nav>
+<h1><code>CSNHAR</code> table</h1>
+<p>Cheque and note movements. Part of the Cheques and Notes module in the ETA database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>CSNHARTAR</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>CSNHARREFNO</code></td><td>Reference number of the slip; links the header and its lines</td><td>int</td></tr>
+<tr><td><code>CSNHARTIPI</code></td><td>Slip type number</td><td>int</td></tr>
+<tr><td><code>CSNHARKAYONC</code></td><td>Record priority</td><td>int</td></tr>
+<tr><td><code>CSNHARKAYNAK</code></td><td>Module that created the slip</td><td>int</td></tr>
+<tr><td><code>CSNHARCSFLAG</code></td><td>Cheque or note</td><td>int</td></tr>
+<tr><td><code>CSNHARMFTIP</code></td><td>Customer or company *</td><td>int</td></tr>
+<tr><td><code>CSNHARGCFLAG</code></td><td>Direction of the movement (1 in, 2 out)</td><td>int</td></tr>
+<tr><td><code>CSNHARKARTTIP</code></td><td>Card type</td><td>int</td></tr>
+<tr><td><code>CSNHARKARTKOD</code></td><td>Card code</td><td>nvarchar</td></tr>
+<tr><td><code>CSNHARKARTUNVAN</code></td><td>Card name</td><td>nvarchar</td></tr>
+<tr><td><code>CSNHARCARREFNO</code></td><td>Reference number of the account slip</td><td>int</td></tr>
+<tr><td><code>CSNHARMUHREFNO</code></td><td>Reference number of the journal entry</td><td>int</td></tr>
+<tr><td><code>CSNHARKASREFNO</code></td><td>Reference number of the cash slip</td><td>int</td></tr>
+<tr><td><code>CSNHARBANREFNO</code></td><td>Reference number of the bank slip</td><td>int</td></tr>
+<tr><td><code>CSNHARSIRANO</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>CSNHARCSKOD</code></td><td>Portfolio number of the cheque or note</td><td>nvarchar</td></tr>
+<tr><td><code>CSNHARPOZKOD</code></td><td>Position code</td><td>nvarchar</td></tr>
+<tr><td><code>CSNHARVADETAR</code></td><td>Due date</td><td>datetime</td></tr>
+<tr><td><code>CSNHARTUTAR</code></td><td>Amount</td><td>decimal</td></tr>
+<tr><td><code>CSNHARDOVKOD</code></td><td>Currency code</td><td>nvarchar</td></tr>
+<tr><td><code>CSNHARDOVTUR</code></td><td>Rate type</td><td>nvarchar</td></tr>
+<tr><td><code>CSNHARDOVTUTAR</code></td><td>Amount in foreign currency</td><td>decimal</td></tr>
+<tr><td><code>CSNHARMUHKODU</code></td><td>Ledger account code</td><td>nvarchar</td></tr>
+<tr><td><code>CSNHARMASMER</code></td><td>Cost centre</td><td>nvarchar</td></tr>
+<tr><td><code>CSNHAREVRAKNO</code></td><td>Document number</td><td>nvarchar</td></tr>
+<tr><td><code>CSNHAREKCHAR1</code></td><td>Extra text field 1</td><td>nvarchar</td></tr>
+<tr><td><code>CSNHAREKCHAR2</code></td><td>Extra text field 2</td><td>nvarchar</td></tr>
+<tr><td><code>CSNHAREKINT1</code></td><td>Extra integer field 1</td><td>int</td></tr>
+<tr><td><code>CSNHAREKINT2</code></td><td>Extra integer field 2</td><td>int</td></tr>
+<tr><td><code>CSNHAREKDATE1</code></td><td>Extra date field 1</td><td>datetime</td></tr>
+<tr><td><code>CSNHAREKDATE2</code></td><td>Extra date field 2</td><td>datetime</td></tr>
+<tr><td><code>CSNHAREKTUT1</code></td><td>Extra amount field 1</td><td>decimal</td></tr>
+<tr><td><code>CSNHAREKTUT2</code></td><td>Extra amount field 2</td><td>decimal</td></tr>
+<tr><td><code>CSNHAREKMIK1</code></td><td>Extra quantity field 1</td><td>decimal</td></tr>
+<tr><td><code>CSNHAREKMIK2</code></td><td>Extra quantity field 2</td><td>decimal</td></tr>
+<tr><td><code>CSNHAREKDOVTUT1</code></td><td>Extra foreign currency amount field 1</td><td>decimal</td></tr>
+<tr><td><code>CSNHAREKDOVTUT2</code></td><td>Extra foreign currency amount field 2</td><td>decimal</td></tr>
+<tr><td><code>CSNHAREKORAN1</code></td><td>Extra rate field 1</td><td>decimal</td></tr>
+<tr><td><code>CSNHAREKORAN2</code></td><td>Extra rate field 2</td><td>decimal</td></tr>
+<tr><td><code>CSNHARDOVKUR</code></td><td>Exchange rate</td><td>decimal</td></tr>
+<tr><td><code>CSNHARDISTIP</code></td><td>External system type</td><td>int</td></tr>
+<tr><td><code>CSNHARDISKOD</code></td><td>Code in the external system</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>CSNHARREFNO</code></td><td><a href="CSNFIS.html"><code>CSNFIS</code></a></td><td>matches CSNFISREFNO</td></tr>
+<tr><td><code>CSNHARDOVKOD</code></td><td><a href="DOVTAN.html"><code>DOVTAN</code></a></td><td>matches DOVTANKOD</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/eta.tablo.rehberi/blob/main/en/modules/08-cek-senet.md#csnhar">Open on GitHub</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Collected from public sources. * means the table was seen in only one source. The descriptions start from the field names and the types are general. Not official ETA documentation. ETA is a trademark of ETA Bilgisayar.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/CSNHAR.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

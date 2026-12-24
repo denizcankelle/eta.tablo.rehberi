@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CSNKART table: Cheque and note cards | ETA</title>
+<meta name="description" content="ETA table CSNKART: Cheque and note cards. Descriptions and types of its 50 fields: CSKCSTIP, CSKMFTIP, CSKPORTFOYNO, CSKTANZIMTAR, CSKVADETAR, CSKTUTAR.">
+<link rel="canonical" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/CSNKART.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/eta.tablo.rehberi/tablo/CSNKART.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/CSNKART.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ETA Table Guide", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CSNKART", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/CSNKART.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ETA Table Guide</a> / <a href="../tablolar.html#m7">Cheques and Notes</a></nav>
+<h1><code>CSNKART</code> table</h1>
+<p>Cheque and note cards. Part of the Cheques and Notes module in the ETA database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>CSKCSTIP</code></td><td>Cheque or note (1 cheque)</td><td>int</td></tr>
+<tr><td><code>CSKMFTIP</code></td><td>Customer or company *</td><td>int</td></tr>
+<tr><td><code>CSKPORTFOYNO</code></td><td>Portfolio number</td><td>nvarchar</td></tr>
+<tr><td><code>CSKTANZIMTAR</code></td><td>Issue date</td><td>datetime</td></tr>
+<tr><td><code>CSKVADETAR</code></td><td>Due date</td><td>datetime</td></tr>
+<tr><td><code>CSKTUTAR</code></td><td>Amount</td><td>decimal</td></tr>
+<tr><td><code>CSKDOVKOD</code></td><td>Currency code</td><td>nvarchar</td></tr>
+<tr><td><code>CSKDOVTUR</code></td><td>Rate type</td><td>nvarchar</td></tr>
+<tr><td><code>CSKDOVTUTAR</code></td><td>Amount in foreign currency</td><td>decimal</td></tr>
+<tr><td><code>CSKSEHIR</code></td><td>City</td><td>nvarchar</td></tr>
+<tr><td><code>CSKILKVERKODU</code></td><td>Code of the first giver</td><td>nvarchar</td></tr>
+<tr><td><code>CSKILKVERADI</code></td><td>Name of the first giver</td><td>nvarchar</td></tr>
+<tr><td><code>CSKKENDI</code></td><td>Is it our own cheque or note?</td><td>int</td></tr>
+<tr><td><code>CSKASILKODU</code></td><td>Code of the principal debtor</td><td>nvarchar</td></tr>
+<tr><td><code>CSKASILBORCLU</code></td><td>Principal debtor</td><td>nvarchar</td></tr>
+<tr><td><code>CSKSONVERKODU</code></td><td>Code of the last holder</td><td>nvarchar</td></tr>
+<tr><td><code>CSKSONVERADI</code></td><td>Name of the last holder</td><td>nvarchar</td></tr>
+<tr><td><code>CSKBANHESKOD</code></td><td>Bank account code</td><td>nvarchar</td></tr>
+<tr><td><code>CSKBANHESBANKOD</code></td><td>Bank code</td><td>nvarchar</td></tr>
+<tr><td><code>CSKBANHESSUBKOD</code></td><td>Bank branch code</td><td>nvarchar</td></tr>
+<tr><td><code>CSKBANCEKHESNO</code></td><td>Cheque account number</td><td>nvarchar</td></tr>
+<tr><td><code>CSKBANCEKSERINO</code></td><td>Cheque serial number</td><td>nvarchar</td></tr>
+<tr><td><code>CSKBANCEKNO</code></td><td>Cheque number</td><td>nvarchar</td></tr>
+<tr><td><code>CSKOZKOD1</code></td><td>Special code 1</td><td>nvarchar</td></tr>
+<tr><td><code>CSKOZKOD2</code></td><td>Special code 2</td><td>nvarchar</td></tr>
+<tr><td><code>CSKOZKOD3</code></td><td>Special code 3</td><td>nvarchar</td></tr>
+<tr><td><code>CSKOZKOD4</code></td><td>Special code 4</td><td>nvarchar</td></tr>
+<tr><td><code>CSKOZKOD5</code></td><td>Special code 5</td><td>nvarchar</td></tr>
+<tr><td><code>CSKACIK1</code></td><td>Description 1</td><td>nvarchar</td></tr>
+<tr><td><code>CSKACIK2</code></td><td>Description 2</td><td>nvarchar</td></tr>
+<tr><td><code>CSKACIK3</code></td><td>Description 3</td><td>nvarchar</td></tr>
+<tr><td><code>CSKACIK4</code></td><td>Description 4</td><td>nvarchar</td></tr>
+<tr><td><code>CSKACIK5</code></td><td>Description 5</td><td>nvarchar</td></tr>
+<tr><td><code>CSKVADEORAN</code></td><td>Term rate</td><td>decimal</td></tr>
+<tr><td><code>CSKVADESURE</code></td><td>Term length</td><td>int</td></tr>
+<tr><td><code>CSKVADEGUNSAY</code></td><td>Number of term days</td><td>int</td></tr>
+<tr><td><code>CSKEKSIKTUTAR</code></td><td>Missing amount</td><td>decimal</td></tr>
+<tr><td><code>CSKMUHKODU</code></td><td>Ledger account code</td><td>nvarchar</td></tr>
+<tr><td><code>CSKMAHKEME</code></td><td>Court with jurisdiction</td><td>nvarchar</td></tr>
+<tr><td><code>CSKILKHARTAR</code></td><td>Date of the first movement</td><td>datetime</td></tr>
+<tr><td><code>CSKILKHARREFNO</code></td><td>Reference number of the first movement</td><td>int</td></tr>
+<tr><td><code>CSKILKHARPOZKOD</code></td><td>First position</td><td>nvarchar</td></tr>
+<tr><td><code>CSKSONHARTAR</code></td><td>Date of the last movement</td><td>datetime</td></tr>
+<tr><td><code>CSKSONHARREFNO</code></td><td>Reference number of the last movement</td><td>int</td></tr>
+<tr><td><code>CSKSONHARPOZKOD</code></td><td>Last position</td><td>nvarchar</td></tr>
+<tr><td><code>CSKSONHARKARTTIP</code></td><td>Card type of the last movement</td><td>int</td></tr>
+<tr><td><code>CSKSONHARKARTKOD</code></td><td>Card code of the last movement</td><td>nvarchar</td></tr>
+<tr><td><code>CSKSEVNO</code></td><td>Access level</td><td>int</td></tr>
+<tr><td><code>CSKBARKOD</code></td><td>Barcode</td><td>nvarchar</td></tr>
+<tr><td><code>CSKBANIBANNO</code></td><td>IBAN</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>CSKDOVKOD</code></td><td><a href="DOVTAN.html"><code>DOVTAN</code></a></td><td>matches DOVTANKOD</td></tr>
+<tr><td><code>CSKBANHESKOD</code></td><td><a href="BANKHESAP.html"><code>BANKHESAP</code></a></td><td>matches BANHESKOD</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/eta.tablo.rehberi/blob/main/en/modules/08-cek-senet.md#csnkart">Open on GitHub</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Collected from public sources. * means the table was seen in only one source. The descriptions start from the field names and the types are general. Not official ETA documentation. ETA is a trademark of ETA Bilgisayar.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/CSNKART.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

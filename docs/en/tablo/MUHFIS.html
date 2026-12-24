@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MUHFIS table: Journal entry headers | ETA</title>
+<meta name="description" content="ETA table MUHFIS: Journal entry headers. Descriptions and types of its 42 fields: MUHFISTAR, MUHFISNO, MUHFISCINSI, MUHFISYEVNO, MUHFISREFNO, MUHFISKAYITONC.">
+<link rel="canonical" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/MUHFIS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/eta.tablo.rehberi/tablo/MUHFIS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/MUHFIS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ETA Table Guide", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "MUHFIS", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/MUHFIS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ETA Table Guide</a> / <a href="../tablolar.html#m8">General Ledger</a></nav>
+<h1><code>MUHFIS</code> table</h1>
+<p>Journal entry headers. Part of the General Ledger module in the ETA database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MUHFISTAR</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>MUHFISNO</code></td><td>Number</td><td>nvarchar</td></tr>
+<tr><td><code>MUHFISCINSI</code></td><td>Slip type number</td><td>int</td></tr>
+<tr><td><code>MUHFISYEVNO</code></td><td>Journal number</td><td>int</td></tr>
+<tr><td><code>MUHFISREFNO</code></td><td>Reference number of the slip; links the header and its lines</td><td>int</td></tr>
+<tr><td><code>MUHFISKAYITONC</code></td><td>Record priority</td><td>int</td></tr>
+<tr><td><code>MUHFISBORCTOP</code></td><td>Total debit</td><td>decimal</td></tr>
+<tr><td><code>MUHFISALACAKTOP</code></td><td>Total credit</td><td>decimal</td></tr>
+<tr><td><code>MUHFISDOVBORCTOP</code></td><td>Total debit (foreign currency)</td><td>decimal</td></tr>
+<tr><td><code>MUHFISDOVALACAKTOP</code></td><td>Total credit (foreign currency)</td><td>decimal</td></tr>
+<tr><td><code>MUHFISMASMER</code></td><td>Cost centre</td><td>nvarchar</td></tr>
+<tr><td><code>MUHFISOZELKOD1</code></td><td>Special code 1</td><td>nvarchar</td></tr>
+<tr><td><code>MUHFISOZELKOD2</code></td><td>Special code 2</td><td>nvarchar</td></tr>
+<tr><td><code>MUHFISOZELKOD3</code></td><td>Special code 3</td><td>nvarchar</td></tr>
+<tr><td><code>MUHFISKAYNAK</code></td><td>Module that created the slip</td><td>int</td></tr>
+<tr><td><code>MUHFISBASFLAG</code></td><td>Has it been printed?</td><td>int</td></tr>
+<tr><td><code>MUHFISHAZKOD</code></td><td>User who prepared it</td><td>nvarchar</td></tr>
+<tr><td><code>MUHFISHAZTAR</code></td><td>Preparation date</td><td>datetime</td></tr>
+<tr><td><code>MUHFISHAZNOT</code></td><td>Note of the preparer</td><td>nvarchar</td></tr>
+<tr><td><code>MUHFISKONTKOD</code></td><td>User who checked it</td><td>nvarchar</td></tr>
+<tr><td><code>MUHFISKONTTAR</code></td><td>Check date</td><td>datetime</td></tr>
+<tr><td><code>MUHFISKONTNOT</code></td><td>Check note</td><td>nvarchar</td></tr>
+<tr><td><code>MUHFISONAYKOD</code></td><td>User who approved it</td><td>nvarchar</td></tr>
+<tr><td><code>MUHFISONAYTAR</code></td><td>Approval date</td><td>datetime</td></tr>
+<tr><td><code>MUHFISONAYNOT</code></td><td>Approval note</td><td>nvarchar</td></tr>
+<tr><td><code>MUHFISSEVNO</code></td><td>Access level</td><td>int</td></tr>
+<tr><td><code>MUHFISISYKOD</code></td><td>Workplace code</td><td>nvarchar</td></tr>
+<tr><td><code>MUHFISDOVTAR</code></td><td>Rate date</td><td>datetime</td></tr>
+<tr><td><code>MUHFISDOVKOD</code></td><td>Currency code</td><td>nvarchar</td></tr>
+<tr><td><code>MUHFISDOVTUR</code></td><td>Rate type</td><td>nvarchar</td></tr>
+<tr><td><code>MUHFISDOVKUR</code></td><td>Exchange rate</td><td>decimal</td></tr>
+<tr><td><code>MUHFISBELTUR</code></td><td>Document type</td><td>nvarchar</td></tr>
+<tr><td><code>MUHFISEKCHAR1</code></td><td>Extra text field 1</td><td>nvarchar</td></tr>
+<tr><td><code>MUHFISEKCHAR2</code></td><td>Extra text field 2</td><td>nvarchar</td></tr>
+<tr><td><code>MUHFISEKINT1</code></td><td>Extra integer field 1</td><td>int</td></tr>
+<tr><td><code>MUHFISEKINT2</code></td><td>Extra integer field 2</td><td>int</td></tr>
+<tr><td><code>MUHFISEKTUT1</code></td><td>Extra amount field 1</td><td>decimal</td></tr>
+<tr><td><code>MUHFISEKTUT2</code></td><td>Extra amount field 2</td><td>decimal</td></tr>
+<tr><td><code>MUHFISSAAT</code></td><td>Time</td><td>nvarchar</td></tr>
+<tr><td><code>MUHFISEKCHAR3</code></td><td>Extra text field 3</td><td>nvarchar</td></tr>
+<tr><td><code>MUHFISEKCHAR4</code></td><td>Extra text field 4</td><td>nvarchar</td></tr>
+<tr><td><code>MUHFISEKCHAR5</code></td><td>Extra text field 5</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>MUHFISCINSI</code></td><td><a href="MUHFISTIP.html"><code>MUHFISTIP</code></a></td><td>matches MUHFTNO</td></tr>
+<tr><td><code>MUHFISDOVKOD</code></td><td><a href="DOVTAN.html"><code>DOVTAN</code></a></td><td>matches DOVTANKOD</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="MUHHAR.html"><code>MUHHAR</code></a></p>
+<p><a href="https://github.com/denizcankelle/eta.tablo.rehberi/blob/main/en/modules/09-muhasebe.md#muhfis">Open on GitHub</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Collected from public sources. * means the table was seen in only one source. The descriptions start from the field names and the types are general. Not official ETA documentation. ETA is a trademark of ETA Bilgisayar.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/MUHFIS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

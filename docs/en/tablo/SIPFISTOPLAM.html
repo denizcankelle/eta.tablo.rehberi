@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SIPFISTOPLAM table: Order totals by VAT rate | ETA</title>
+<meta name="description" content="ETA table SIPFISTOPLAM: Order totals by VAT rate. Descriptions and types of its 27 fields: SPTTAR, SPTREFNO, SPTTIPI, SPTGCFLAG, SPTKAYONC, SPTAKFLAG.">
+<link rel="canonical" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/SIPFISTOPLAM.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/eta.tablo.rehberi/tablo/SIPFISTOPLAM.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/SIPFISTOPLAM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ETA Table Guide", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SIPFISTOPLAM", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/SIPFISTOPLAM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ETA Table Guide</a> / <a href="../tablolar.html#m4">Orders</a></nav>
+<h1><code>SIPFISTOPLAM</code> table</h1>
+<p>Order totals by VAT rate *. Part of the Orders module in the ETA database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>SPTTAR</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>SPTREFNO</code></td><td>Reference number of the slip; links the header and its lines</td><td>int</td></tr>
+<tr><td><code>SPTTIPI</code></td><td>Slip type number</td><td>int</td></tr>
+<tr><td><code>SPTGCFLAG</code></td><td>Direction of the movement (1 in, 2 out)</td><td>int</td></tr>
+<tr><td><code>SPTKAYONC</code></td><td>Record priority</td><td>int</td></tr>
+<tr><td><code>SPTAKFLAG</code></td><td>Whether the order is open or closed *</td><td>int</td></tr>
+<tr><td><code>SPTKAYNAK</code></td><td>Module that created the slip</td><td>int</td></tr>
+<tr><td><code>SPTIADEFLAG</code></td><td>Is a return?</td><td>int</td></tr>
+<tr><td><code>SPTKDVDAHILFLAG</code></td><td>Is VAT included?</td><td>int</td></tr>
+<tr><td><code>SPTCARKOD</code></td><td>Account code</td><td>nvarchar</td></tr>
+<tr><td><code>SPTEVRAKNO1</code></td><td>Document number 1</td><td>nvarchar</td></tr>
+<tr><td><code>SPTEVRAKNO2</code></td><td>Document number 2</td><td>nvarchar</td></tr>
+<tr><td><code>SPTEVRAKNO3</code></td><td>Document number 3</td><td>nvarchar</td></tr>
+<tr><td><code>SPTKONU</code></td><td>Subject</td><td>int</td></tr>
+<tr><td><code>SPTTUTAR</code></td><td>Amount</td><td>decimal</td></tr>
+<tr><td><code>SPTONCELIK</code></td><td>Priority</td><td>int</td></tr>
+<tr><td><code>SPTMATRAH</code></td><td>Tax base</td><td>decimal</td></tr>
+<tr><td><code>SPTORAN</code></td><td>Rate</td><td>decimal</td></tr>
+<tr><td><code>SPTKDVORAN</code></td><td>VAT rate</td><td>decimal</td></tr>
+<tr><td><code>SPTDOVKOD</code></td><td>Currency code</td><td>nvarchar</td></tr>
+<tr><td><code>SPTDOVTUR</code></td><td>Rate type</td><td>nvarchar</td></tr>
+<tr><td><code>SPTDOVTUTAR</code></td><td>Amount in foreign currency</td><td>decimal</td></tr>
+<tr><td><code>SPTVADETAR</code></td><td>Due date</td><td>datetime</td></tr>
+<tr><td><code>SPTACIKLAMA1</code></td><td>Description 1</td><td>nvarchar</td></tr>
+<tr><td><code>SPTSAYI1</code></td><td>Count 1</td><td>decimal</td></tr>
+<tr><td><code>SPTKARTKOD</code></td><td>Card code</td><td>nvarchar</td></tr>
+<tr><td><code>SPTEFATFLAG</code></td><td>Is an e-invoice?</td><td>int</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>SPTREFNO</code></td><td><a href="SIPFIS.html"><code>SIPFIS</code></a></td><td>matches SIPFISREFNO</td></tr>
+<tr><td><code>SPTCARKOD</code></td><td><a href="CARKART.html"><code>CARKART</code></a></td><td>matches CARKOD</td></tr>
+<tr><td><code>SPTDOVKOD</code></td><td><a href="DOVTAN.html"><code>DOVTAN</code></a></td><td>matches DOVTANKOD</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/eta.tablo.rehberi/blob/main/en/modules/05-siparis.md#sipfistoplam">Open on GitHub</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Collected from public sources. * means the table was seen in only one source. The descriptions start from the field names and the types are general. Not official ETA documentation. ETA is a trademark of ETA Bilgisayar.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/SIPFISTOPLAM.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

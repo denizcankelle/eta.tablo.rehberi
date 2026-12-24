@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IRSFISTOPLAM table: Delivery note totals by VAT rate | ETA</title>
+<meta name="description" content="ETA table IRSFISTOPLAM: Delivery note totals by VAT rate. Descriptions and types of its 27 fields: IFTTAR, IFTREFNO, IFTTIPI, IFTGCFLAG, IFTKAYONC, IFTIPTALFLAG.">
+<link rel="canonical" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/IRSFISTOPLAM.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/eta.tablo.rehberi/tablo/IRSFISTOPLAM.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/IRSFISTOPLAM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ETA Table Guide", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "IRSFISTOPLAM", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/IRSFISTOPLAM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ETA Table Guide</a> / <a href="../tablolar.html#m3">Delivery Notes</a></nav>
+<h1><code>IRSFISTOPLAM</code> table</h1>
+<p>Delivery note totals by VAT rate *. Part of the Delivery Notes module in the ETA database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>IFTTAR</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>IFTREFNO</code></td><td>Reference number of the slip; links the header and its lines</td><td>int</td></tr>
+<tr><td><code>IFTTIPI</code></td><td>Slip type number</td><td>int</td></tr>
+<tr><td><code>IFTGCFLAG</code></td><td>Direction of the movement (1 in, 2 out)</td><td>int</td></tr>
+<tr><td><code>IFTKAYONC</code></td><td>Record priority</td><td>int</td></tr>
+<tr><td><code>IFTIPTALFLAG</code></td><td>Is cancelled? Filter 0 in reports</td><td>int</td></tr>
+<tr><td><code>IFTKAYNAK</code></td><td>Module that created the slip</td><td>int</td></tr>
+<tr><td><code>IFTIADEFLAG</code></td><td>Is a return?</td><td>int</td></tr>
+<tr><td><code>IFTKDVDAHILFLAG</code></td><td>Is VAT included?</td><td>int</td></tr>
+<tr><td><code>IFTCARKOD</code></td><td>Account code</td><td>nvarchar</td></tr>
+<tr><td><code>IFTEVRAKNO1</code></td><td>Document number 1</td><td>nvarchar</td></tr>
+<tr><td><code>IFTEVRAKNO2</code></td><td>Document number 2</td><td>nvarchar</td></tr>
+<tr><td><code>IFTEVRAKNO3</code></td><td>Document number 3</td><td>nvarchar</td></tr>
+<tr><td><code>IFTKONU</code></td><td>Subject</td><td>int</td></tr>
+<tr><td><code>IFTTUTAR</code></td><td>Amount</td><td>decimal</td></tr>
+<tr><td><code>IFTONCELIK</code></td><td>Priority</td><td>int</td></tr>
+<tr><td><code>IFTMATRAH</code></td><td>Tax base</td><td>decimal</td></tr>
+<tr><td><code>IFTORAN</code></td><td>Rate</td><td>decimal</td></tr>
+<tr><td><code>IFTKDVORAN</code></td><td>VAT rate</td><td>decimal</td></tr>
+<tr><td><code>IFTDOVKOD</code></td><td>Currency code</td><td>nvarchar</td></tr>
+<tr><td><code>IFTDOVTUR</code></td><td>Rate type</td><td>nvarchar</td></tr>
+<tr><td><code>IFTDOVTUTAR</code></td><td>Amount in foreign currency</td><td>decimal</td></tr>
+<tr><td><code>IFTVADETAR</code></td><td>Due date</td><td>datetime</td></tr>
+<tr><td><code>IFTACIKLAMA1</code></td><td>Description 1</td><td>nvarchar</td></tr>
+<tr><td><code>IFTSAYI1</code></td><td>Count 1</td><td>decimal</td></tr>
+<tr><td><code>IFTKARTKOD</code></td><td>Card code</td><td>nvarchar</td></tr>
+<tr><td><code>IFTEFATFLAG</code></td><td>Is an e-invoice?</td><td>int</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>IFTREFNO</code></td><td><a href="IRSFIS.html"><code>IRSFIS</code></a></td><td>matches IRSFISREFNO</td></tr>
+<tr><td><code>IFTCARKOD</code></td><td><a href="CARKART.html"><code>CARKART</code></a></td><td>matches CARKOD</td></tr>
+<tr><td><code>IFTDOVKOD</code></td><td><a href="DOVTAN.html"><code>DOVTAN</code></a></td><td>matches DOVTANKOD</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/eta.tablo.rehberi/blob/main/en/modules/04-irsaliye.md#irsfistoplam">Open on GitHub</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Collected from public sources. * means the table was seen in only one source. The descriptions start from the field names and the types are general. Not official ETA documentation. ETA is a trademark of ETA Bilgisayar.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/IRSFISTOPLAM.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>
