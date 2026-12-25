@@ -2,6 +2,11 @@
 
 [← Home](README.md) · [Türkçe](../DEGISIKLIKLER.md)
 
+## 1.2.0 (2026-12-25)
+
+- 9 new ready-made reports: cash, banks, critical stock, purchasing, dispatch notes not invoiced, salespeople, stock value; 21 in total
+- The relationship diagrams are now on the site too, with the linking field and a description of each table
+
 ## 1.1.0 (2026-12-25)
 
 - Names and topics of 21 tables added: production, payroll and others
