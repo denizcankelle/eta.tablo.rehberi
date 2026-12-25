@@ -11,7 +11,7 @@
 | [`BANKAHAR`](#bankahar) | Banka hareketleri | 52 |
 | [`BANFISTIP`](#banfistip) | Banka fiş tipi tanımları | 11 |
 | [`BANGENFISTIP`](#bangenfistip) | Banka genel fiş tipleri * | 10 |
-| [`BANKHESMIZDEGER`](#bankhesmizdeger) | Banka hesaplarının aylık borç ve alacak toplamları * | 7 |
+| [`BANKHESMIZDEGER`](#bankhesmizdeger) | Banka hesaplarının aylık borç ve alacak toplamları | 7 |
 | [`BANKHESTIP`](#bankhestip) | Banka hesap tipleri * | 3 |
 | [`BANKTAKGRUP`](#banktakgrup) | POS taksit grupları * | 6 |
 | [`BANKVALGRUP`](#bankvalgrup) | POS valör grupları * | 6 |
@@ -306,7 +306,7 @@ Banka genel fiş tipleri *
 
 ## BANKHESMIZDEGER
 
-Banka hesaplarının aylık borç ve alacak toplamları *
+Banka hesaplarının aylık borç ve alacak toplamları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 

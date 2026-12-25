@@ -2,7 +2,7 @@
 
 # ETA Tablo Rehberi
 
-ETA:SQL, V.8-SQL ve V.11 veritabanı (SQL Server) için modüllere ayrılmış Türkçe başvuru kaynağı. 119 tablo ve 2.519 alan; açıklamaları, kodları ve ilişkileriyle burada.
+ETA:SQL, V.8-SQL ve V.11 veritabanı (SQL Server) için modüllere ayrılmış Türkçe başvuru kaynağı. 119 tablo ve 2.519 alan; açıklamaları, kodları ve ilişkileriyle burada. Ayrıca üretim, bordro ve diğer konulardan 21 tablonun adı ve konusu listelenir.
 
 > **Not:** Açıklamalar yapay zekâ yardımıyla hazırlanmıştır. Bu proje resmî doküman değildir ve hata içerebilir. Alan listeleri tek bir açık kaynağa dayanır, sürümünüzde fark olabilir. Kullanmadan önce kendi veritabanınızda kontrol edin.
 
@@ -24,6 +24,9 @@ ETA:SQL, V.8-SQL ve V.11 veritabanı (SQL Server) için modüllere ayrılmış T
 | [Demirbaş](moduller/10-demirbas.md) | 7 |
 | [e-Beyanname](moduller/11-ebeyanname.md) | 6 |
 | [Ortak Tanımlar](moduller/12-ortak.md) | 20 |
+| [Üretim](moduller/13-uretim.md) | 7 |
+| [Bordro](moduller/14-bordro.md) | 10 |
+| [Diğer Tablolar](moduller/15-ek.md) | 4 |
 
 ## Diğer dosyalar
 
@@ -37,12 +40,14 @@ ETA:SQL, V.8-SQL ve V.11 veritabanı (SQL Server) için modüllere ayrılmış T
 
 Bütün programlarda birden arama ve tablo karşılıkları: [ERP Tablo Rehberi](https://denizcankelle.github.io/erp.tablo.rehberi/)
 
+Claude gibi yapay zekâ araçları tablo ve alan adlarını doğrudan bu rehberden okuyabilir: [yapay zekâ bağlantısı (MCP)](https://github.com/denizcankelle/erp.tablo.rehberi/blob/main/mcp/README.md)
+
 ## Okuma notları
 
 - **İşaretler:** tablo açıklamasının sonundaki `*`, tablonun yalnızca tek kaynakta görüldüğünü söyler. İşaretsiz tablolar üreticinin yayımladığı sorgularda veya başka bir kaynakta da geçer.
 - **Tipler** genel tiplerdir (`nvarchar`, `int`, `decimal`, `datetime`); uzunluk ve ondalık bilgisi bilinmiyor.
 - **Özel ve ek alanlar:** `EKCHAR`, `EKINT`, `EKDATE` gibi alanlar kullanıcıya bırakılmıştır, anlamları şirkete göre değişir.
-- **Alınmayanlar:** üretim, personel, işletme defteri ve ithalat tabloları; bu modüller için herkese açık kaynak bulunamadı.
+- **Alınmayanlar:** işletme defteri ve ithalat tabloları; bu modüller için herkese açık kaynak bulunamadı. Üretim ve bordro tablolarının yalnızca adları ve konuları var.
 - Örnek sorgular yalnızca okuma yapar.
 
 ## Nasıl hazırlandı?
@@ -53,6 +58,8 @@ Tablo ve alan adları herkese açık bir ETA entegrasyon projesindeki tablo sın
 
 - [ETA: Müşterilerimiz için toplu sık karşılaşılan sorular](https://cdn.eta.com.tr/pdf/eta-musterilerimiz-icin-toplu-sorular-01-07-2025.pdf): SQL örneklerindeki tablo ve alan adları
 - [ETA: Bağlantı-1 detayları](https://cdn.eta.com.tr/pdf/eta-baglanti-1-detay.pdf): sipariş, depo ve çek sorgularındaki adlar
+- [Delphisiz asla: EtaSQL tabloları](http://delphisizasla.blogspot.com/2013/01/etasqlde-bulunan-tablolarn-anlamlar.html): tablo adlarının ikinci kaynağı; üretim ve bordro tablolarının adları
+- [dCloud: ETA entegrasyonu](https://dcloudsoftware.com/tr/cozumler/eta-entegrasyon): ad kalıpları ve örnek tablolar
 
 Lisansı belirtilmemiş, herkese açık bir entegrasyon projesinden yalnızca tablo ve alan adları alındı. Belgelerden açıklama metni veya sorgu kopyalanmadı.
 

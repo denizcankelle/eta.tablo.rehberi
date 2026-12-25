@@ -2,6 +2,12 @@
 
 Sürüm numarası: ilk sayı yapı değişince, ikinci sayı içerik eklenince, üçüncü sayı küçük düzeltmelerde artar.
 
+## 1.1.0 (2026-12-25)
+
+- Üretim, bordro ve diğer konulardan 21 tablonun adı ve konusu eklendi
+- `STKFIYAT`, `STKFIYTIP` ve `BANKHESMIZDEGER` ikinci kaynakta da bulundu, `*` işareti kaldırıldı
+- Kaynaklar listesi genişletildi
+
 ## 1.0.0 (2026-12-25)
 
 - İlk sürüm: 12 modül, 119 tablo, 2.519 alan, 12 hazır rapor ve arama sayfası, Türkçe ve İngilizce

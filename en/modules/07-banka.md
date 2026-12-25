@@ -11,7 +11,7 @@
 | [`BANKAHAR`](#bankahar) | Bank movements |
 | [`BANFISTIP`](#banfistip) | Bank slip type definitions |
 | [`BANGENFISTIP`](#bangenfistip) | General bank slip types * |
-| [`BANKHESMIZDEGER`](#bankhesmizdeger) | Monthly debit and credit totals of bank accounts * |
+| [`BANKHESMIZDEGER`](#bankhesmizdeger) | Monthly debit and credit totals of bank accounts |
 | [`BANKHESTIP`](#bankhestip) | Bank account types * |
 | [`BANKTAKGRUP`](#banktakgrup) | POS instalment groups * |
 | [`BANKVALGRUP`](#bankvalgrup) | POS value date groups * |
@@ -306,7 +306,7 @@ General bank slip types *
 
 ## BANKHESMIZDEGER
 
-Monthly debit and credit totals of bank accounts *
+Monthly debit and credit totals of bank accounts
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
