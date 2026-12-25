@@ -11,8 +11,8 @@
 | [`DEPSTKKART`](#depstkkart) | Stokun depo bazındaki bilgileri ve bakiyesi | 33 |
 | [`STKMIZDEGER`](#stkmizdeger) | Stokların aylık giriş ve çıkış toplamları | 7 |
 | [`DEPO`](#depo) | Depo tanımları * | 18 |
-| [`STKFIYAT`](#stkfiyat) | Stok fiyatları * | 16 |
-| [`STKFIYTIP`](#stkfiytip) | Fiyat tipi tanımları (alış, satış) * | 15 |
+| [`STKFIYAT`](#stkfiyat) | Stok fiyatları | 16 |
+| [`STKFIYTIP`](#stkfiytip) | Fiyat tipi tanımları (alış, satış) | 15 |
 | [`STKBOYFIYAT`](#stkboyfiyat) | Boyutlu stok fiyatları * | 9 |
 | [`STKBOYUT`](#stkboyut) | Stokun boyut (renk, beden gibi) bakiyeleri * | 15 |
 | [`STKBIRIM`](#stkbirim) | Birim tanımları * | 4 |
@@ -410,7 +410,7 @@ Depo tanımları *
 
 ## STKFIYAT
 
-Stok fiyatları *
+Stok fiyatları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -445,7 +445,7 @@ Stok fiyatları *
 
 ## STKFIYTIP
 
-Fiyat tipi tanımları (alış, satış) *
+Fiyat tipi tanımları (alış, satış)
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 

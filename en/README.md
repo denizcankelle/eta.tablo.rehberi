@@ -2,7 +2,7 @@
 
 # ETA Table Guide
 
-English reference for the ETA:SQL, V.8-SQL and V.11 database (SQL Server), split into modules. 119 tables and 2,519 fields with their descriptions, codes and relations.
+English reference for the ETA:SQL, V.8-SQL and V.11 database (SQL Server), split into modules. 119 tables and 2,519 fields with their descriptions, codes and relations. The names and topics of 21 more tables (production, payroll and others) are also listed.
 
 > **Note:** The descriptions were prepared with the help of AI. This is not official documentation and may contain mistakes. The field lists rely on one public source, so your version may differ. Check against your own database before use.
 
@@ -24,6 +24,9 @@ English reference for the ETA:SQL, V.8-SQL and V.11 database (SQL Server), split
 | [Fixed Assets](modules/10-demirbas.md) | 7 |
 | [E-declarations](modules/11-ebeyanname.md) | 6 |
 | [Common Definitions](modules/12-ortak.md) | 20 |
+| [Production](modules/13-uretim.md) | 7 |
+| [Payroll](modules/14-bordro.md) | 10 |
+| [Other Tables](modules/15-ek.md) | 4 |
 
 ## Other files
 
@@ -37,12 +40,14 @@ English reference for the ETA:SQL, V.8-SQL and V.11 database (SQL Server), split
 
 Search all programs together and compare their tables: [ERP Table Guide](https://denizcankelle.github.io/erp.tablo.rehberi/en/)
 
+AI tools such as Claude can read table and field names straight from this guide: [AI connection (MCP)](https://github.com/denizcankelle/erp.tablo.rehberi/blob/main/mcp/README.md#english)
+
 ## Reading notes
 
 - **Marks:** `*` at the end of a table description means the table was seen in only one source. Unmarked tables also appear in queries published by the vendor or in another source.
 - **Types** are general (`nvarchar`, `int`, `decimal`, `datetime`); lengths and decimals are not known.
 - **Extra fields:** fields such as `EKCHAR`, `EKINT` and `EKDATE` are left to the user and mean different things in each company.
-- **Not included:** production, payroll, operating ledger and import tables; no public source was found for these modules.
+- **Not included:** operating ledger and import tables; no public source was found for these modules. For production and payroll only table names and topics are listed.
 - The sample queries only read data.
 
 ## How it was prepared
@@ -53,6 +58,8 @@ Table and field names were read from the table classes of a public ETA integrati
 
 - [ETA: frequently asked questions for customers](https://cdn.eta.com.tr/pdf/eta-musterilerimiz-icin-toplu-sorular-01-07-2025.pdf) (in Turkish): table and field names in the SQL examples
 - [ETA: Link-1 details](https://cdn.eta.com.tr/pdf/eta-baglanti-1-detay.pdf) (in Turkish): names in the order, warehouse and cheque queries
+- [Delphisiz asla: EtaSQL tables](http://delphisizasla.blogspot.com/2013/01/etasqlde-bulunan-tablolarn-anlamlar.html) (in Turkish): second source for table names; names of the production and payroll tables
+- [dCloud: ETA integration](https://dcloudsoftware.com/tr/cozumler/eta-entegrasyon) (in Turkish): naming patterns and sample tables
 
 Only table and field names were taken from a public integration project that has no licence stated. No descriptions or queries were copied from the documents.
 

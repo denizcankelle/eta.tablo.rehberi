@@ -11,8 +11,8 @@
 | [`DEPSTKKART`](#depstkkart) | Details and balance of an item by warehouse |
 | [`STKMIZDEGER`](#stkmizdeger) | Monthly in and out totals of items |
 | [`DEPO`](#depo) | Warehouses * |
-| [`STKFIYAT`](#stkfiyat) | Item prices * |
-| [`STKFIYTIP`](#stkfiytip) | Price type definitions (purchase, sales) * |
+| [`STKFIYAT`](#stkfiyat) | Item prices |
+| [`STKFIYTIP`](#stkfiytip) | Price type definitions (purchase, sales) |
 | [`STKBOYFIYAT`](#stkboyfiyat) | Prices of items with dimensions * |
 | [`STKBOYUT`](#stkboyut) | Balances of an item by dimension (colour, size and so on) * |
 | [`STKBIRIM`](#stkbirim) | Units * |
@@ -410,7 +410,7 @@ Warehouses *
 
 ## STKFIYAT
 
-Item prices *
+Item prices
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -445,7 +445,7 @@ Item prices *
 
 ## STKFIYTIP
 
-Price type definitions (purchase, sales) *
+Price type definitions (purchase, sales)
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
