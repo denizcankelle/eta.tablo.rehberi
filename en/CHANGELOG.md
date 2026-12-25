@@ -2,6 +2,11 @@
 
 [← Home](README.md) · [Türkçe](../DEGISIKLIKLER.md)
 
+## 1.2.1 (2026-12-25)
+
+- Table pages now list the ready queries and how-to questions that use the table
+- The home page links to the most used codes
+
 ## 1.2.0 (2026-12-25)
 
 - 9 new ready-made reports: cash, banks, critical stock, purchasing, dispatch notes not invoiced, salespeople, stock value; 21 in total
