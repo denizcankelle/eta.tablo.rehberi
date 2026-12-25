@@ -2,6 +2,11 @@
 
 Sürüm numarası: ilk sayı yapı değişince, ikinci sayı içerik eklenince, üçüncü sayı küçük düzeltmelerde artar.
 
+## 1.2.0 (2026-12-25)
+
+- 9 yeni hazır rapor: kasa, banka, kritik stok, satınalma, faturalanmamış irsaliye, satış elemanı, stok değeri; toplam 21
+- İlişki şemaları artık sitede de var: her bağlantının alanı ve tablonun açıklamasıyla
+
 ## 1.1.0 (2026-12-25)
 
 - Üretim, bordro ve diğer konulardan 21 tablonun adı ve konusu eklendi

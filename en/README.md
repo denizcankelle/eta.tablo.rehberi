@@ -32,8 +32,8 @@ English reference for the ETA:SQL, V.8-SQL and V.11 database (SQL Server), split
 
 - [List of all tables](https://denizcankelle.github.io/eta.tablo.rehberi/en/tablolar.html): a separate page for each table
 - [Quick start: most used tables, basic concepts and codes](guide/tables.md)
-- [Ready-made reports](reports/README.md): account ageing, balances, statement, stock, warehouses, sales, open orders, trial balance, cheques and notes, VAT
-- [Table relations](guide/relations.md)
+- [Ready-made reports](reports/README.md): account ageing, balances, statement, stock, warehouses, sales, open orders, trial balance, cheques and notes, VAT, cash, banks, critical stock, purchasing, dispatch notes not invoiced, salespeople, stock value
+- [Table relations](guide/relations.md) ([view on the site](https://denizcankelle.github.io/erp.tablo.rehberi/en/sema/eta.html))
 - [Common mistakes](guide/common-mistakes.md)
 - [Checking against your own system](../dogrulama/README.md) (in Turkish)
 - [Changelog](CHANGELOG.md)

@@ -32,8 +32,8 @@ ETA:SQL, V.8-SQL ve V.11 veritabanı (SQL Server) için modüllere ayrılmış T
 
 - [Bütün tabloların listesi](https://denizcankelle.github.io/eta.tablo.rehberi/tablolar.html): her tablo için ayrı sayfa
 - [Hızlı başlangıç: en çok kullanılan tablolar, temel kavramlar ve kodlar](eta/tablolar.md)
-- [Hazır raporlar](eta/raporlar/README.md): cari yaşlandırma, bakiye, ekstre, stok, depo, satış, açık sipariş, mizan, çek ve senet, KDV
-- [Tablo ilişki şeması](eta/iliski-semasi.md)
+- [Hazır raporlar](eta/raporlar/README.md): cari yaşlandırma, bakiye, ekstre, stok, depo, satış, açık sipariş, mizan, çek ve senet, KDV, kasa, banka, kritik stok, satınalma, faturalanmamış irsaliye, satış elemanı, stok değeri
+- [Tablo ilişki şeması](eta/iliski-semasi.md) ([sitede görün](https://denizcankelle.github.io/erp.tablo.rehberi/sema/eta.html))
 - [Sık yapılan hatalar](eta/sik-yapilan-hatalar.md)
 - [Kendi sisteminizle doğrulama](dogrulama/README.md)
 - [Sürüm ve değişiklikler](DEGISIKLIKLER.md)

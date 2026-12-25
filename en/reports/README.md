@@ -16,6 +16,15 @@
 | [Trial balance](10-mizan.sql) | Debit, credit and balance by account |
 | [Cheque and note due dates](11-cek-senet-vade.sql) | Upcoming cheques and notes with their last position |
 | [VAT summary](12-kdv-ozeti.sql) | Tax base and VAT by rate on sales invoices |
+| [Cash balances](13-kasa-bakiyeleri.sql) | Cash in, cash out and balance by cash account |
+| [Bank balances](14-banka-bakiyeleri.sql) | Money in, money out and balance by bank account |
+| [Critical stock](15-kritik-stok.sql) | Items below the critical level by warehouse |
+| [Statement with running balance](16-yuruyen-bakiyeli-ekstre.sql) | Transactions of an account with the balance on every line |
+| [Open purchase orders](17-acik-satinalma-siparisleri.sql) | Purchase order lines with a remaining quantity |
+| [Dispatch notes not invoiced](18-faturalanmamis-irsaliyeler.sql) | Sales dispatch notes not turned into an invoice |
+| [Sales by salesperson](19-satis-elemani-cirosu.sql) | Sales excluding VAT by salesperson code |
+| [Monthly purchases](20-aylik-alis.sql) | Monthly total of purchase invoices |
+| [Stock value](21-stok-degeri.sql) | Value of stock on hand at average price |
 
 ## Before you run them
 
