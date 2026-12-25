@@ -2,6 +2,11 @@
 
 Sürüm numarası: ilk sayı yapı değişince, ikinci sayı içerik eklenince, üçüncü sayı küçük düzeltmelerde artar.
 
+## 1.2.1 (2026-12-25)
+
+- Tablo sayfalarında o tabloyu kullanan hazır sorgular ve "Nasıl yapılır?" soruları listeleniyor
+- Ana sayfaya en çok kullanılan kodların bağlantısı eklendi
+
 ## 1.2.0 (2026-12-25)
 
 - 9 yeni hazır rapor: kasa, banka, kritik stok, satınalma, faturalanmamış irsaliye, satış elemanı, stok değeri; toplam 21

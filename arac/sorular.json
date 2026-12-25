@@ -1,0 +1,12 @@
+[
+["eta-aylik-satis", "ETA aylık satış SQL sorgusu", "ETA: monthly sales SQL query", ["FATFIS"]],
+["eta-cari-bakiye", "ETA cari bakiye SQL sorgusu", "ETA: account balances SQL query", ["CARKART", "CARHAR"]],
+["eta-cari-ekstre", "ETA cari ekstre SQL sorgusu", "ETA: account statement SQL query", ["CARHAR"]],
+["eta-cari-yaslandirma", "ETA cari yaşlandırma SQL sorgusu", "ETA: account ageing SQL query", ["CARHAR", "CARKART"]],
+["eta-cek-senet-vadeleri", "ETA çek ve senet vadeleri SQL sorgusu", "ETA: check and note due dates SQL query", ["CSNKART", "CSNPOZTIP"]],
+["eta-en-cok-satan-urunler", "ETA en çok satan ürünler SQL sorgusu", "ETA: best-selling items SQL query", ["FATHAR", "FATFIS"]],
+["eta-hareketsiz-stok", "ETA hareketsiz stok SQL sorgusu", "ETA: slow-moving stock SQL query", ["STKKART", "STKHAR"]],
+["eta-kdv-ozeti", "ETA KDV özeti SQL sorgusu", "ETA: VAT summary SQL query", ["FATHAR", "FATFIS"]],
+["eta-mizan", "ETA mizan SQL sorgusu", "ETA: trial balance SQL query", ["MUHHAR", "MUHHESAP"]],
+["eta-stok-miktari", "ETA stok miktarı SQL sorgusu", "ETA: stock quantity SQL query", ["STKKART", "STKHAR"]]
+]
