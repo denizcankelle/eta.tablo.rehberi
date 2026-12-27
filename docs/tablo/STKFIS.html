@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>STKFIS tablosu: Stok fişi başlıkları | ETA</title>
-<meta name="description" content="ETA STKFIS tablosu: Stok fişi başlıkları. 36 alanın Türkçe açıklaması ve tipi: STKFISTAR, STKFISREFNO, STKFISTIPI, STKFISGCFLAG, STKFISKAYONC, STKFISOZELFIS.">
+<meta name="description" content="ETA STKFIS tablosu: Stok fişi başlıkları. 45 alanın Türkçe açıklaması ve tipi: STKFISTAR, STKFISREFNO, STKFISTIPI, STKFISGCFLAG, STKFISKAYONC, STKFISOZELFIS.">
 <link rel="canonical" href="https://denizcankelle.github.io/eta.tablo.rehberi/tablo/STKFIS.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/eta.tablo.rehberi/tablo/STKFIS.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/STKFIS.html">
@@ -54,8 +54,17 @@
 <tr><td><code>STKFISDISTIP</code></td><td>Dış sistem tipi</td><td>int</td></tr>
 <tr><td><code>STKFISDISKOD</code></td><td>Dış sistemdeki kodu</td><td>nvarchar</td></tr>
 <tr><td><code>STKFISMUHREFNO</code></td><td>Muhasebe fişinin referans numarası</td><td>int</td></tr>
-<tr><td><code>STKFISTRNREFNO</code></td><td>Bağlı transfer fişinin referans numarası *</td><td>-</td></tr>
-<tr><td><code>STKFISTRNTIPI</code></td><td>Bağlı transfer fişinin tipi *</td><td>-</td></tr>
+<tr><td><code>STKFISTRNREFNO</code></td><td>Bağlı transfer fişinin referans numarası *</td><td>int</td></tr>
+<tr><td><code>STKFISTRNTIPI</code></td><td>Bağlı transfer fişinin tipi *</td><td>int</td></tr>
+<tr><td><code>STKFISDEPO</code></td><td>Depo *</td><td>int</td></tr>
+<tr><td><code>STKFISTOPBTUT</code></td><td>Toplam brüt tutar *</td><td>decimal</td></tr>
+<tr><td><code>STKFISTOPISK</code></td><td>Toplam iskonto *</td><td>decimal</td></tr>
+<tr><td><code>STKFISTOPNTUT</code></td><td>Toplam net tutar *</td><td>decimal</td></tr>
+<tr><td><code>STKFISTOPKDV</code></td><td>Toplam KDV *</td><td>decimal</td></tr>
+<tr><td><code>STKFISTOPKTUT</code></td><td>KDV dahil toplam tutar *</td><td>decimal</td></tr>
+<tr><td><code>STKFISTOPOTUT</code></td><td>ÖTV dahil toplam tutar *</td><td>decimal</td></tr>
+<tr><td><code>STKFISDOVTOP</code></td><td>Döviz toplamı *</td><td>decimal</td></tr>
+<tr><td><code>STKFISTRNTAR</code></td><td>Bağlı transfer fişinin tarihi *</td><td>datetime</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

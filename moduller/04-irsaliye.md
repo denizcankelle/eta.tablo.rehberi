@@ -4,8 +4,8 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`IRSFIS`](#irsfis) | İrsaliye başlıkları | 87 |
-| [`IRSHAR`](#irshar) | İrsaliye satırları | 89 |
+| [`IRSFIS`](#irsfis) | İrsaliye başlıkları | 98 |
+| [`IRSHAR`](#irshar) | İrsaliye satırları | 105 |
 | [`IRSFISTOPLAM`](#irsfistoplam) | İrsaliyenin KDV oranına göre toplamları * | 27 |
 | [`IRSFISTIP`](#irsfistip) | İrsaliye fiş tipi tanımları * | 16 |
 | [`IRSGENFISTIP`](#irsgenfistip) | İrsaliye genel fiş tipleri * | 7 |
@@ -107,6 +107,17 @@
 | `IRSFISEFATFLAG` | int |  | e-Fatura mı? |
 | `IRSFISDISTIP` | int |  | Dış sistem tipi |
 | `IRSFISDISKOD` | nvarchar |  | Dış sistemdeki kodu |
+| `IRSFISFATKONT` | int |  | Fatura kontrolü * |
+| `IRSFISFATURANO` | nvarchar |  | İrsaliyenin bağlandığı faturanın numarası * |
+| `IRSFISFATURATAR` | datetime |  | İrsaliyenin bağlandığı faturanın tarihi * |
+| `IRSFISTOPOTUT` | decimal |  | ÖTV dahil toplam tutar * |
+| `IRSFISOTVKDVBLOKAJ` | int |  | ÖTV ve KDV hesabı bloke mi? * |
+| `IRSFISEKVERGITOP` | decimal |  | Ek vergi toplamı * |
+| `IRSFISEKVERGIILVTOP` | decimal |  | İlave edilen ek vergi toplamı * |
+| `IRSFISEKVERGIINDTOP` | decimal |  | İndirilen ek vergi toplamı * |
+| `IRSFISTRNTIPI` | int |  | Bağlı transfer fişinin tipi * |
+| `IRSFISTRNREFNO` | int |  | Bağlı transfer fişinin referans numarası * |
+| `IRSFISTRNTAR` | datetime |  | Bağlı transfer fişinin tarihi * |
 
 **İlişkiler**
 
@@ -216,6 +227,22 @@
 | `IRSHAREFATFLAG` | int |  | e-Fatura mı? |
 | `IRSHARDISTIP` | int |  | Dış sistem tipi |
 | `IRSHARDISKOD` | nvarchar |  | Dış sistemdeki kodu |
+| `IRSHARKODTIP` | int |  | Kod tipi * |
+| `IRSHAREBTEN` | decimal |  | En ölçüsü * |
+| `IRSHAREBTBOY` | decimal |  | Boy ölçüsü * |
+| `IRSHAREBTYUK` | decimal |  | Yükseklik ölçüsü * |
+| `IRSHAREBTHCM` | decimal |  | Hacim ölçüsü * |
+| `IRSHAREBTAGR` | decimal |  | Ağırlık ölçüsü * |
+| `IRSHAROTVFIYAT` | decimal |  | ÖTV birim tutarı * |
+| `IRSHARRB1` | decimal |  | Ek sayısal alan 1 * |
+| `IRSHARRB2` | decimal |  | Ek sayısal alan 2 * |
+| `IRSHARRB3` | decimal |  | Ek sayısal alan 3 * |
+| `IRSHARRB4` | decimal |  | Ek sayısal alan 4 * |
+| `IRSHARRB5` | decimal |  | Ek sayısal alan 5 * |
+| `IRSHAROTVVERKOD` | nvarchar |  | ÖTV vergi kodu * |
+| `IRSHAREKVERGI` | nvarchar |  | Ek vergi kodu * |
+| `IRSHARMUHYANIND` | decimal |  | Muhasebeye yansıyan indirim * |
+| `IRSHARMUHYANMAS` | decimal |  | Muhasebeye yansıyan masraf * |
 
 **İlişkiler**
 

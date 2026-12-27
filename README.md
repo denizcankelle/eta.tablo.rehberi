@@ -2,7 +2,7 @@
 
 # ETA Tablo Rehberi
 
-ETA:SQL, V.8-SQL ve V.11 veritabanı (SQL Server) için modüllere ayrılmış Türkçe başvuru kaynağı. 119 tablo ve 2.521 alan; açıklamaları, kodları ve ilişkileriyle burada. Ayrıca üretim, bordro ve diğer konulardan 22 tablonun adı ve konusu listelenir.
+ETA:SQL, V.8-SQL ve V.11 veritabanı (SQL Server) için modüllere ayrılmış Türkçe başvuru kaynağı. 120 tablo ve 2.607 alan; açıklamaları, kodları ve ilişkileriyle burada. Ayrıca üretim, bordro ve diğer konulardan 22 tablonun adı ve konusu listelenir.
 
 > **Not:** Açıklamalar yapay zekâ yardımıyla hazırlanmıştır. Bu proje resmî doküman değildir ve hata içerebilir. Alan listeleri tek bir açık kaynağa dayanır, sürümünüzde fark olabilir. Kullanmadan önce kendi veritabanınızda kontrol edin.
 
@@ -23,7 +23,7 @@ ETA:SQL, V.8-SQL ve V.11 veritabanı (SQL Server) için modüllere ayrılmış T
 | [Muhasebe](moduller/09-muhasebe.md) | 10 |
 | [Demirbaş](moduller/10-demirbas.md) | 7 |
 | [e-Beyanname](moduller/11-ebeyanname.md) | 6 |
-| [Ortak Tanımlar](moduller/12-ortak.md) | 20 |
+| [Ortak Tanımlar](moduller/12-ortak.md) | 21 |
 | [Üretim](moduller/13-uretim.md) | 7 |
 | [Bordro](moduller/14-bordro.md) | 10 |
 | [Diğer Tablolar](moduller/15-ek.md) | 5 |
@@ -61,7 +61,7 @@ Tablo ve alan adları herkese açık bir ETA entegrasyon projesindeki tablo sın
 - [Delphisiz asla: EtaSQL tabloları](http://delphisizasla.blogspot.com/2013/01/etasqlde-bulunan-tablolarn-anlamlar.html): tablo adlarının ikinci kaynağı; üretim ve bordro tablolarının adları
 - [dCloud: ETA entegrasyonu](https://dcloudsoftware.com/tr/cozumler/eta-entegrasyon): ad kalıpları ve örnek tablolar
 
-Lisansı belirtilmemiş, herkese açık bir entegrasyon projesinden yalnızca tablo ve alan adları alındı. Belgelerden açıklama metni veya sorgu kopyalanmadı.
+Lisansı belirtilmemiş, herkese açık üç entegrasyon projesinden yalnızca tablo ve alan adları alındı. Belgelerden açıklama metni veya sorgu kopyalanmadı.
 
 ## Katkı
 

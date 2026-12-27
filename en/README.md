@@ -2,7 +2,7 @@
 
 # ETA Table Guide
 
-English reference for the ETA:SQL, V.8-SQL and V.11 database (SQL Server), split into modules. 119 tables and 2,521 fields with their descriptions, codes and relations. The names and topics of 22 more tables (production, payroll and others) are also listed.
+English reference for the ETA:SQL, V.8-SQL and V.11 database (SQL Server), split into modules. 120 tables and 2,607 fields with their descriptions, codes and relations. The names and topics of 22 more tables (production, payroll and others) are also listed.
 
 > **Note:** The descriptions were prepared with the help of AI. This is not official documentation and may contain mistakes. The field lists rely on one public source, so your version may differ. Check against your own database before use.
 
@@ -23,7 +23,7 @@ English reference for the ETA:SQL, V.8-SQL and V.11 database (SQL Server), split
 | [General Ledger](modules/09-muhasebe.md) | 10 |
 | [Fixed Assets](modules/10-demirbas.md) | 7 |
 | [E-declarations](modules/11-ebeyanname.md) | 6 |
-| [Common Definitions](modules/12-ortak.md) | 20 |
+| [Common Definitions](modules/12-ortak.md) | 21 |
 | [Production](modules/13-uretim.md) | 7 |
 | [Payroll](modules/14-bordro.md) | 10 |
 | [Other Tables](modules/15-ek.md) | 5 |
@@ -61,7 +61,7 @@ Table and field names were read from the table classes of a public ETA integrati
 - [Delphisiz asla: EtaSQL tables](http://delphisizasla.blogspot.com/2013/01/etasqlde-bulunan-tablolarn-anlamlar.html) (in Turkish): second source for table names; names of the production and payroll tables
 - [dCloud: ETA integration](https://dcloudsoftware.com/tr/cozumler/eta-entegrasyon) (in Turkish): naming patterns and sample tables
 
-Only table and field names were taken from a public integration project that has no licence stated. No descriptions or queries were copied from the documents.
+Only table and field names were taken from three public integration projects that have no licence stated. No descriptions or queries were copied from the documents.
 
 ## Contributing
 

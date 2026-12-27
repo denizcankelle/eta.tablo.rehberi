@@ -222,6 +222,7 @@ Order lines
 | `SIPHAREFATFLAG` | int |  | Is an e-invoice? |
 | `SIPHARDISTIP` | int |  | External system type |
 | `SIPHARDISKOD` | nvarchar |  | Code in the external system |
+| `SIPHARTESFLAG` | - |  | Has it been delivered? * |
 
 **Related tables**
 
@@ -318,3 +319,4 @@ General order types *
 | `SIPGENFTACIKLAMA` | nvarchar |  | Description |
 | `SIPGENFTKAYONC` | int |  | Record priority |
 | `SIPGENFTTIP` | int |  | Type |
+| `SIPGENFTACKAPA` | - |  | Open or closed setting * |

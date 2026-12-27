@@ -2,6 +2,11 @@
 
 [← Home](README.md) · [Türkçe](../DEGISIKLIKLER.md)
 
+## 1.4.0 (2026-12-27)
+
+- Added the `SIRKETLOG` table: who created and changed cards and slips, and when
+- 55 new fields in 10 tables, including the stock slip, stock movement and delivery note. The ones seen in a single source are marked `*`
+
 ## 1.3.0 (2026-12-27)
 
 - Table pages link to 10 new "How to" questions

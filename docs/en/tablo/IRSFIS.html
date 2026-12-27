@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>IRSFIS table: Delivery note headers | ETA</title>
-<meta name="description" content="ETA table IRSFIS: Delivery note headers. Descriptions and types of its 87 fields: IRSFISTAR, IRSFISREFNO, IRSFISTIPI, IRSFISGCFLAG, IRSFISKAYONC.">
+<meta name="description" content="ETA table IRSFIS: Delivery note headers. Descriptions and types of its 98 fields: IRSFISTAR, IRSFISREFNO, IRSFISTIPI, IRSFISGCFLAG, IRSFISKAYONC.">
 <link rel="canonical" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/IRSFIS.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/eta.tablo.rehberi/tablo/IRSFIS.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/IRSFIS.html">
@@ -108,6 +108,17 @@
 <tr><td><code>IRSFISEFATFLAG</code></td><td>Is an e-invoice?</td><td>int</td></tr>
 <tr><td><code>IRSFISDISTIP</code></td><td>External system type</td><td>int</td></tr>
 <tr><td><code>IRSFISDISKOD</code></td><td>Code in the external system</td><td>nvarchar</td></tr>
+<tr><td><code>IRSFISFATKONT</code></td><td>Invoice check *</td><td>int</td></tr>
+<tr><td><code>IRSFISFATURANO</code></td><td>Number of the invoice linked to the delivery note *</td><td>nvarchar</td></tr>
+<tr><td><code>IRSFISFATURATAR</code></td><td>Date of the invoice linked to the delivery note *</td><td>datetime</td></tr>
+<tr><td><code>IRSFISTOPOTUT</code></td><td>Total amount including special consumption tax *</td><td>decimal</td></tr>
+<tr><td><code>IRSFISOTVKDVBLOKAJ</code></td><td>Is the special consumption tax and VAT calculation blocked? *</td><td>int</td></tr>
+<tr><td><code>IRSFISEKVERGITOP</code></td><td>Total additional tax *</td><td>decimal</td></tr>
+<tr><td><code>IRSFISEKVERGIILVTOP</code></td><td>Total additional tax added *</td><td>decimal</td></tr>
+<tr><td><code>IRSFISEKVERGIINDTOP</code></td><td>Total additional tax deducted *</td><td>decimal</td></tr>
+<tr><td><code>IRSFISTRNTIPI</code></td><td>Type of the linked transfer slip *</td><td>int</td></tr>
+<tr><td><code>IRSFISTRNREFNO</code></td><td>Reference number of the linked transfer slip *</td><td>int</td></tr>
+<tr><td><code>IRSFISTRNTAR</code></td><td>Date of the linked transfer slip *</td><td>datetime</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>

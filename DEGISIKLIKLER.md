@@ -2,6 +2,11 @@
 
 Sürüm numarası: ilk sayı yapı değişince, ikinci sayı içerik eklenince, üçüncü sayı küçük düzeltmelerde artar.
 
+## 1.4.0 (2026-12-27)
+
+- `SIRKETLOG` tablosu eklendi: kart ve fişleri kimin, ne zaman açtığı ve değiştirdiği
+- Stok fişi, stok hareketi ve irsaliye dahil 10 tabloya 55 yeni alan eklendi. Tek kaynakta görülenler `*` ile işaretli
+
 ## 1.3.0 (2026-12-27)
 
 - Tablo sayfalarına 10 yeni "Nasıl yapılır?" sorusunun bağlantısı eklendi

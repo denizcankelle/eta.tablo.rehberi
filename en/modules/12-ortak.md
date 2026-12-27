@@ -1,6 +1,6 @@
 # Common Definitions
 
-[← Home](../README.md) · [Türkçe](../../moduller/12-ortak.md) · 20 tables
+[← Home](../README.md) · [Türkçe](../../moduller/12-ortak.md) · 21 tables
 
 | Table | Description |
 |---|---|
@@ -24,6 +24,7 @@
 | [`ETIKET`](#etiket) | Label printing fields * |
 | [`GENCALGUN`](#gencalgun) | Yearly holidays and working days * |
 | [`HAFTACALGUN`](#haftacalgun) | Weekly working days * |
+| [`SIRKETLOG`](#sirketlog) | Log of who created and changed cards and slips, and when * |
 
 ## DOVHAR
 
@@ -202,6 +203,7 @@ Document number counters *
 | `EVRONTAKI` | nvarchar |  | Prefix of the number |
 | `EVRNO` | int |  | Number |
 | `EVRHANEBOY` | int |  | Number of digits |
+| `EVRNOMODUL` | int |  | Module that uses the number * |
 
 ## HARREFNO
 
@@ -385,3 +387,43 @@ Weekly working days *
 | `HCGUNOZELKOD1` | nvarchar |  | Special code 1 |
 | `HCGUNOZELKOD2` | nvarchar |  | Special code 2 |
 | `HCGUNOZELKOD3` | nvarchar |  | Special code 3 |
+
+## SIRKETLOG
+
+Log of who created and changed cards and slips, and when *
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `SIRLOGMODUL` | int |  | Module of the record * |
+| `SIRLOGKONU` | int |  | Subject of the record (card, slip and so on) * |
+| `SIRLOGKYTTIPI` | int |  | Record type * |
+| `SIRLOGKYTREFNO` | int |  | Reference number of the record * |
+| `SIRLOGKYTREFNO2` | int |  | Second reference number * |
+| `SIRLOGKYTKODU` | nvarchar |  | Code of the record * |
+| `SIRLOGKYTKODU2` | nvarchar |  | Second code * |
+| `SIRLOGILKKULKOD` | nvarchar |  | User who created the record * |
+| `SIRLOGILKTAR` | datetime |  | Date the record was created * |
+| `SIRLOGSONKULKOD` | nvarchar |  | User who changed it last * |
+| `SIRLOGSONTAR` | datetime |  | Date of the last change * |
+| `SIRLOGMUHINT1` | int |  | Extra integer field 1 * |
+| `SIRLOGMUHINT2` | int |  | Extra integer field 2 * |
+| `SIRLOGMUHINT3` | int |  | Extra integer field 3 * |
+| `SIRLOGMUHINT4` | int |  | Extra integer field 4 * |
+| `SIRLOGMUHINT5` | int |  | Extra integer field 5 * |
+| `SIRLOGMUHNUM1` | decimal |  | Additional numeric field 1 * |
+| `SIRLOGMUHNUM2` | decimal |  | Additional numeric field 2 * |
+| `SIRLOGMUHNUM3` | decimal |  | Additional numeric field 3 * |
+| `SIRLOGMUHNUM4` | decimal |  | Additional numeric field 4 * |
+| `SIRLOGMUHNUM5` | decimal |  | Additional numeric field 5 * |
+| `SIRLOGMUHTAR1` | datetime |  | Extra date field 1 * |
+| `SIRLOGMUHTAR2` | datetime |  | Extra date field 2 * |
+| `SIRLOGMUHTAR3` | datetime |  | Extra date field 3 * |
+| `SIRLOGMUHTAR4` | datetime |  | Extra date field 4 * |
+| `SIRLOGMUHTAR5` | datetime |  | Extra date field 5 * |
+| `SIRLOGMUHACK1` | nvarchar |  | Additional text field 1 * |
+| `SIRLOGMUHACK2` | nvarchar |  | Additional text field 2 * |
+| `SIRLOGMUHACK3` | nvarchar |  | Additional text field 3 * |
+| `SIRLOGMUHACK4` | nvarchar |  | Additional text field 4 * |
+| `SIRLOGMUHACK5` | nvarchar |  | Additional text field 5 * |

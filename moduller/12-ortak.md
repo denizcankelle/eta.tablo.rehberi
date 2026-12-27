@@ -1,6 +1,6 @@
 # Ortak Tanımlar Modülü
 
-[← Ana sayfa](../README.md) · 20 tablo
+[← Ana sayfa](../README.md) · 21 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
@@ -14,7 +14,7 @@
 | [`GELVERTARIFE`](#gelvertarife) | Gelir vergisi dilimleri * | 8 |
 | [`ISLEMGRUP`](#islemgrup) | İşlem grupları * | 4 |
 | [`ISLBELTURU`](#islbelturu) | İşlem belge türleri * | 11 |
-| [`EVRAKNO`](#evrakno) | Evrak numara sayaçları * | 5 |
+| [`EVRAKNO`](#evrakno) | Evrak numara sayaçları * | 6 |
 | [`HARREFNO`](#harrefno) | Hareket referans numarası sayaçları * | 3 |
 | [`KULKART`](#kulkart) | Program kullanıcıları * | 18 |
 | [`KULSEVIYE`](#kulseviye) | Kullanıcı seviyeleri * | 3 |
@@ -24,6 +24,7 @@
 | [`ETIKET`](#etiket) | Etiket yazdırma alanları * | 9 |
 | [`GENCALGUN`](#gencalgun) | Yıllık tatil ve çalışma günleri * | 8 |
 | [`HAFTACALGUN`](#haftacalgun) | Haftalık çalışma günleri * | 21 |
+| [`SIRKETLOG`](#sirketlog) | Kart ve fişleri kimin, ne zaman açtığının ve değiştirdiğinin kaydı * | 31 |
 
 ## DOVHAR
 
@@ -202,6 +203,7 @@ Evrak numara sayaçları *
 | `EVRONTAKI` | nvarchar |  | Numaranın ön eki |
 | `EVRNO` | int |  | Numara |
 | `EVRHANEBOY` | int |  | Numaranın hane sayısı |
+| `EVRNOMODUL` | int |  | Numaranın kullanıldığı modül * |
 
 ## HARREFNO
 
@@ -385,3 +387,43 @@ Haftalık çalışma günleri *
 | `HCGUNOZELKOD1` | nvarchar |  | Özel kod 1 |
 | `HCGUNOZELKOD2` | nvarchar |  | Özel kod 2 |
 | `HCGUNOZELKOD3` | nvarchar |  | Özel kod 3 |
+
+## SIRKETLOG
+
+Kart ve fişleri kimin, ne zaman açtığının ve değiştirdiğinin kaydı *
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `SIRLOGMODUL` | int |  | Kaydın modülü * |
+| `SIRLOGKONU` | int |  | Kaydın konusu (kart, fiş gibi) * |
+| `SIRLOGKYTTIPI` | int |  | Kayıt tipi * |
+| `SIRLOGKYTREFNO` | int |  | Kaydın referans numarası * |
+| `SIRLOGKYTREFNO2` | int |  | İkinci referans numarası * |
+| `SIRLOGKYTKODU` | nvarchar |  | Kaydın kodu * |
+| `SIRLOGKYTKODU2` | nvarchar |  | İkinci kod * |
+| `SIRLOGILKKULKOD` | nvarchar |  | Kaydı açan kullanıcı * |
+| `SIRLOGILKTAR` | datetime |  | Kaydın açıldığı tarih * |
+| `SIRLOGSONKULKOD` | nvarchar |  | Son değiştiren kullanıcı * |
+| `SIRLOGSONTAR` | datetime |  | Son değişiklik tarihi * |
+| `SIRLOGMUHINT1` | int |  | Ek tam sayı alanı 1 * |
+| `SIRLOGMUHINT2` | int |  | Ek tam sayı alanı 2 * |
+| `SIRLOGMUHINT3` | int |  | Ek tam sayı alanı 3 * |
+| `SIRLOGMUHINT4` | int |  | Ek tam sayı alanı 4 * |
+| `SIRLOGMUHINT5` | int |  | Ek tam sayı alanı 5 * |
+| `SIRLOGMUHNUM1` | decimal |  | Ek sayısal alan 1 * |
+| `SIRLOGMUHNUM2` | decimal |  | Ek sayısal alan 2 * |
+| `SIRLOGMUHNUM3` | decimal |  | Ek sayısal alan 3 * |
+| `SIRLOGMUHNUM4` | decimal |  | Ek sayısal alan 4 * |
+| `SIRLOGMUHNUM5` | decimal |  | Ek sayısal alan 5 * |
+| `SIRLOGMUHTAR1` | datetime |  | Ek tarih alanı 1 * |
+| `SIRLOGMUHTAR2` | datetime |  | Ek tarih alanı 2 * |
+| `SIRLOGMUHTAR3` | datetime |  | Ek tarih alanı 3 * |
+| `SIRLOGMUHTAR4` | datetime |  | Ek tarih alanı 4 * |
+| `SIRLOGMUHTAR5` | datetime |  | Ek tarih alanı 5 * |
+| `SIRLOGMUHACK1` | nvarchar |  | Ek açıklama alanı 1 * |
+| `SIRLOGMUHACK2` | nvarchar |  | Ek açıklama alanı 2 * |
+| `SIRLOGMUHACK3` | nvarchar |  | Ek açıklama alanı 3 * |
+| `SIRLOGMUHACK4` | nvarchar |  | Ek açıklama alanı 4 * |
+| `SIRLOGMUHACK5` | nvarchar |  | Ek açıklama alanı 5 * |

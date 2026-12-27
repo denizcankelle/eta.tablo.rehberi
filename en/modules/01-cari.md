@@ -97,6 +97,7 @@ Customer and vendor cards
 | `CAREFATFLAG` | int |  | Is an e-invoice? |
 | `CAREFATSENARYO` | int |  | E-invoice scenario |
 | `CAREFATEMAIL` | nvarchar |  | E-invoice e-mail |
+| `CARLISFIYNO` | nvarchar |  | Code of the price list used by the account * |
 
 ## CARHAR
 
@@ -438,6 +439,8 @@ Item prices special to an account *
 | `CARFIYBITSAAT` | nvarchar |  | End time |
 | `CARFIYSAAT1` | nvarchar |  | Time 1 |
 | `CARFIYSAAT2` | nvarchar |  | Time 2 |
+| `CARFIYSTKTIP` | - |  | Type of the item selection * |
+| `CARFIYKODTIP` | - |  | Type of the price code * |
 
 **Related tables**
 
@@ -545,3 +548,4 @@ Identity details of cards *
 | `KIMACIK1` | nvarchar |  | Description 1 |
 | `KIMACIK2` | nvarchar |  | Description 2 |
 | `KIMACIK3` | nvarchar |  | Description 3 |
+| `KIMMERNISNO` | nvarchar |  | Turkish national ID number; personal data * |

@@ -4,7 +4,7 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`CARKART`](#carkart) | Cari kartlar (müşteri ve tedarikçi) | 67 |
+| [`CARKART`](#carkart) | Cari kartlar (müşteri ve tedarikçi) | 68 |
 | [`CARHAR`](#carhar) | Cari hareketler (borç ve alacak) | 59 |
 | [`CARFIS`](#carfis) | Cari fiş başlıkları | 41 |
 | [`CARMIZDEGER`](#carmizdeger) | Carilerin aylık borç ve alacak toplamları | 7 |
@@ -14,11 +14,11 @@
 | [`CARGRUP`](#cargrup) | Cari grupları * | 17 |
 | [`CARMUHGRUP`](#carmuhgrup) | Cari muhasebe grupları * | 8 |
 | [`CARBANKA`](#carbanka) | Carinin banka hesapları * | 11 |
-| [`CARFIYAT`](#carfiyat) | Cariye özel stok fiyatları * | 23 |
+| [`CARFIYAT`](#carfiyat) | Cariye özel stok fiyatları * | 25 |
 | [`CARBOYFIYAT`](#carboyfiyat) | Cariye özel boyutlu stok fiyatları * | 13 |
 | [`CARODEESLE`](#carodeesle) | Borç ve alacak eşleştirmeleri * | 9 |
 | [`CARVADEORAN`](#carvadeoran) | Vade oranı tanımları * | 4 |
-| [`KIMLIKLER`](#kimlikler) | Kartların kimlik bilgileri * | 18 |
+| [`KIMLIKLER`](#kimlikler) | Kartların kimlik bilgileri * | 19 |
 
 ## CARKART
 
@@ -97,6 +97,7 @@ Cari kartlar (müşteri ve tedarikçi)
 | `CAREFATFLAG` | int |  | e-Fatura mı? |
 | `CAREFATSENARYO` | int |  | e-Fatura senaryosu |
 | `CAREFATEMAIL` | nvarchar |  | e-Fatura e-postası |
+| `CARLISFIYNO` | nvarchar |  | Carinin kullandığı fiyat listesinin kodu * |
 
 ## CARHAR
 
@@ -438,6 +439,8 @@ Cariye özel stok fiyatları *
 | `CARFIYBITSAAT` | nvarchar |  | Bitiş saati |
 | `CARFIYSAAT1` | nvarchar |  | Saat 1 |
 | `CARFIYSAAT2` | nvarchar |  | Saat 2 |
+| `CARFIYSTKTIP` | - |  | Stok seçiminin tipi * |
+| `CARFIYKODTIP` | - |  | Fiyat kodunun tipi * |
 
 **İlişkiler**
 
@@ -545,3 +548,4 @@ Kartların kimlik bilgileri *
 | `KIMACIK1` | nvarchar |  | Açıklama 1 |
 | `KIMACIK2` | nvarchar |  | Açıklama 2 |
 | `KIMACIK3` | nvarchar |  | Açıklama 3 |
+| `KIMMERNISNO` | nvarchar |  | T.C. kimlik numarası; kişisel veridir * |

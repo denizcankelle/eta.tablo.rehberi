@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SIRKETLOG table: Log of who created and changed cards and slips, and when | ETA</title>
+<meta name="description" content="ETA table SIRKETLOG: Log of who created and changed cards and slips, and when. Descriptions and types of its 31 fields: SIRLOGMODUL, SIRLOGKONU.">
+<link rel="canonical" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/SIRKETLOG.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/eta.tablo.rehberi/tablo/SIRKETLOG.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/SIRKETLOG.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ETA Table Guide", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SIRKETLOG", "item": "https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/SIRKETLOG.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ETA Table Guide</a> / <a href="../tablolar.html#m11">Common Definitions</a></nav>
+<h1><code>SIRKETLOG</code> table</h1>
+<p>Log of who created and changed cards and slips, and when *. Part of the Common Definitions module in the ETA database.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>SIRLOGMODUL</code></td><td>Module of the record *</td><td>int</td></tr>
+<tr><td><code>SIRLOGKONU</code></td><td>Subject of the record (card, slip and so on) *</td><td>int</td></tr>
+<tr><td><code>SIRLOGKYTTIPI</code></td><td>Record type *</td><td>int</td></tr>
+<tr><td><code>SIRLOGKYTREFNO</code></td><td>Reference number of the record *</td><td>int</td></tr>
+<tr><td><code>SIRLOGKYTREFNO2</code></td><td>Second reference number *</td><td>int</td></tr>
+<tr><td><code>SIRLOGKYTKODU</code></td><td>Code of the record *</td><td>nvarchar</td></tr>
+<tr><td><code>SIRLOGKYTKODU2</code></td><td>Second code *</td><td>nvarchar</td></tr>
+<tr><td><code>SIRLOGILKKULKOD</code></td><td>User who created the record *</td><td>nvarchar</td></tr>
+<tr><td><code>SIRLOGILKTAR</code></td><td>Date the record was created *</td><td>datetime</td></tr>
+<tr><td><code>SIRLOGSONKULKOD</code></td><td>User who changed it last *</td><td>nvarchar</td></tr>
+<tr><td><code>SIRLOGSONTAR</code></td><td>Date of the last change *</td><td>datetime</td></tr>
+<tr><td><code>SIRLOGMUHINT1</code></td><td>Extra integer field 1 *</td><td>int</td></tr>
+<tr><td><code>SIRLOGMUHINT2</code></td><td>Extra integer field 2 *</td><td>int</td></tr>
+<tr><td><code>SIRLOGMUHINT3</code></td><td>Extra integer field 3 *</td><td>int</td></tr>
+<tr><td><code>SIRLOGMUHINT4</code></td><td>Extra integer field 4 *</td><td>int</td></tr>
+<tr><td><code>SIRLOGMUHINT5</code></td><td>Extra integer field 5 *</td><td>int</td></tr>
+<tr><td><code>SIRLOGMUHNUM1</code></td><td>Additional numeric field 1 *</td><td>decimal</td></tr>
+<tr><td><code>SIRLOGMUHNUM2</code></td><td>Additional numeric field 2 *</td><td>decimal</td></tr>
+<tr><td><code>SIRLOGMUHNUM3</code></td><td>Additional numeric field 3 *</td><td>decimal</td></tr>
+<tr><td><code>SIRLOGMUHNUM4</code></td><td>Additional numeric field 4 *</td><td>decimal</td></tr>
+<tr><td><code>SIRLOGMUHNUM5</code></td><td>Additional numeric field 5 *</td><td>decimal</td></tr>
+<tr><td><code>SIRLOGMUHTAR1</code></td><td>Extra date field 1 *</td><td>datetime</td></tr>
+<tr><td><code>SIRLOGMUHTAR2</code></td><td>Extra date field 2 *</td><td>datetime</td></tr>
+<tr><td><code>SIRLOGMUHTAR3</code></td><td>Extra date field 3 *</td><td>datetime</td></tr>
+<tr><td><code>SIRLOGMUHTAR4</code></td><td>Extra date field 4 *</td><td>datetime</td></tr>
+<tr><td><code>SIRLOGMUHTAR5</code></td><td>Extra date field 5 *</td><td>datetime</td></tr>
+<tr><td><code>SIRLOGMUHACK1</code></td><td>Additional text field 1 *</td><td>nvarchar</td></tr>
+<tr><td><code>SIRLOGMUHACK2</code></td><td>Additional text field 2 *</td><td>nvarchar</td></tr>
+<tr><td><code>SIRLOGMUHACK3</code></td><td>Additional text field 3 *</td><td>nvarchar</td></tr>
+<tr><td><code>SIRLOGMUHACK4</code></td><td>Additional text field 4 *</td><td>nvarchar</td></tr>
+<tr><td><code>SIRLOGMUHACK5</code></td><td>Additional text field 5 *</td><td>nvarchar</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/eta.tablo.rehberi/blob/main/en/modules/12-ortak.md#sirketlog">Open on GitHub</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Collected from public sources. * means the table was seen in only one source. The descriptions start from the field names and the types are general. Not official ETA documentation. ETA is a trademark of ETA Bilgisayar.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/eta.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/SIRKETLOG.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

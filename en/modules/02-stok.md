@@ -210,6 +210,18 @@ Stock movements (in and out)
 | `STKHARDOVKUR` | decimal |  | Exchange rate |
 | `STKHARDISTIP` | int |  | External system type |
 | `STKHARDISKOD` | nvarchar |  | Code in the external system |
+| `STKHARDEPO` | int |  | Warehouse * |
+| `STKHAREBTEN` | decimal |  | Width * |
+| `STKHAREBTBOY` | decimal |  | Length * |
+| `STKHAREBTYUK` | decimal |  | Height * |
+| `STKHAREBTHCM` | decimal |  | Volume * |
+| `STKHAREBTAGR` | decimal |  | Weight * |
+| `STKHAROTVFIYAT` | decimal |  | Special consumption tax per unit * |
+| `STKHARRB1` | decimal |  | Additional numeric field 1 * |
+| `STKHARRB2` | decimal |  | Additional numeric field 2 * |
+| `STKHARRB3` | decimal |  | Additional numeric field 3 * |
+| `STKHARRB4` | decimal |  | Additional numeric field 4 * |
+| `STKHARRB5` | decimal |  | Additional numeric field 5 * |
 
 **Related tables**
 
@@ -265,8 +277,17 @@ Stock slip headers
 | `STKFISDISTIP` | int |  | External system type |
 | `STKFISDISKOD` | nvarchar |  | Code in the external system |
 | `STKFISMUHREFNO` | int |  | Reference number of the journal entry |
-| `STKFISTRNREFNO` | - |  | Reference number of the linked transfer slip * |
-| `STKFISTRNTIPI` | - |  | Type of the linked transfer slip * |
+| `STKFISTRNREFNO` | int |  | Reference number of the linked transfer slip * |
+| `STKFISTRNTIPI` | int |  | Type of the linked transfer slip * |
+| `STKFISDEPO` | int |  | Warehouse * |
+| `STKFISTOPBTUT` | decimal |  | Total gross amount * |
+| `STKFISTOPISK` | decimal |  | Total discount * |
+| `STKFISTOPNTUT` | decimal |  | Total net amount * |
+| `STKFISTOPKDV` | decimal |  | Total VAT * |
+| `STKFISTOPKTUT` | decimal |  | Total amount including VAT * |
+| `STKFISTOPOTUT` | decimal |  | Total amount including special consumption tax * |
+| `STKFISDOVTOP` | decimal |  | Total in foreign currency * |
+| `STKFISTRNTAR` | datetime |  | Date of the linked transfer slip * |
 
 **Related tables**
 

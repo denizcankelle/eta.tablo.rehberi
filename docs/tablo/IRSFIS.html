@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>IRSFIS tablosu: İrsaliye başlıkları | ETA</title>
-<meta name="description" content="ETA IRSFIS tablosu: İrsaliye başlıkları. 87 alanın Türkçe açıklaması ve tipi: IRSFISTAR, IRSFISREFNO, IRSFISTIPI, IRSFISGCFLAG, IRSFISKAYONC, IRSFISIPTALFLAG.">
+<meta name="description" content="ETA IRSFIS tablosu: İrsaliye başlıkları. 98 alanın Türkçe açıklaması ve tipi: IRSFISTAR, IRSFISREFNO, IRSFISTIPI, IRSFISGCFLAG, IRSFISKAYONC, IRSFISIPTALFLAG.">
 <link rel="canonical" href="https://denizcankelle.github.io/eta.tablo.rehberi/tablo/IRSFIS.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/eta.tablo.rehberi/tablo/IRSFIS.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/eta.tablo.rehberi/en/tablo/IRSFIS.html">
@@ -108,6 +108,17 @@
 <tr><td><code>IRSFISEFATFLAG</code></td><td>e-Fatura mı?</td><td>int</td></tr>
 <tr><td><code>IRSFISDISTIP</code></td><td>Dış sistem tipi</td><td>int</td></tr>
 <tr><td><code>IRSFISDISKOD</code></td><td>Dış sistemdeki kodu</td><td>nvarchar</td></tr>
+<tr><td><code>IRSFISFATKONT</code></td><td>Fatura kontrolü *</td><td>int</td></tr>
+<tr><td><code>IRSFISFATURANO</code></td><td>İrsaliyenin bağlandığı faturanın numarası *</td><td>nvarchar</td></tr>
+<tr><td><code>IRSFISFATURATAR</code></td><td>İrsaliyenin bağlandığı faturanın tarihi *</td><td>datetime</td></tr>
+<tr><td><code>IRSFISTOPOTUT</code></td><td>ÖTV dahil toplam tutar *</td><td>decimal</td></tr>
+<tr><td><code>IRSFISOTVKDVBLOKAJ</code></td><td>ÖTV ve KDV hesabı bloke mi? *</td><td>int</td></tr>
+<tr><td><code>IRSFISEKVERGITOP</code></td><td>Ek vergi toplamı *</td><td>decimal</td></tr>
+<tr><td><code>IRSFISEKVERGIILVTOP</code></td><td>İlave edilen ek vergi toplamı *</td><td>decimal</td></tr>
+<tr><td><code>IRSFISEKVERGIINDTOP</code></td><td>İndirilen ek vergi toplamı *</td><td>decimal</td></tr>
+<tr><td><code>IRSFISTRNTIPI</code></td><td>Bağlı transfer fişinin tipi *</td><td>int</td></tr>
+<tr><td><code>IRSFISTRNREFNO</code></td><td>Bağlı transfer fişinin referans numarası *</td><td>int</td></tr>
+<tr><td><code>IRSFISTRNTAR</code></td><td>Bağlı transfer fişinin tarihi *</td><td>datetime</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

@@ -107,6 +107,17 @@ Delivery note headers
 | `IRSFISEFATFLAG` | int |  | Is an e-invoice? |
 | `IRSFISDISTIP` | int |  | External system type |
 | `IRSFISDISKOD` | nvarchar |  | Code in the external system |
+| `IRSFISFATKONT` | int |  | Invoice check * |
+| `IRSFISFATURANO` | nvarchar |  | Number of the invoice linked to the delivery note * |
+| `IRSFISFATURATAR` | datetime |  | Date of the invoice linked to the delivery note * |
+| `IRSFISTOPOTUT` | decimal |  | Total amount including special consumption tax * |
+| `IRSFISOTVKDVBLOKAJ` | int |  | Is the special consumption tax and VAT calculation blocked? * |
+| `IRSFISEKVERGITOP` | decimal |  | Total additional tax * |
+| `IRSFISEKVERGIILVTOP` | decimal |  | Total additional tax added * |
+| `IRSFISEKVERGIINDTOP` | decimal |  | Total additional tax deducted * |
+| `IRSFISTRNTIPI` | int |  | Type of the linked transfer slip * |
+| `IRSFISTRNREFNO` | int |  | Reference number of the linked transfer slip * |
+| `IRSFISTRNTAR` | datetime |  | Date of the linked transfer slip * |
 
 **Related tables**
 
@@ -216,6 +227,22 @@ Delivery note lines
 | `IRSHAREFATFLAG` | int |  | Is an e-invoice? |
 | `IRSHARDISTIP` | int |  | External system type |
 | `IRSHARDISKOD` | nvarchar |  | Code in the external system |
+| `IRSHARKODTIP` | int |  | Code type * |
+| `IRSHAREBTEN` | decimal |  | Width * |
+| `IRSHAREBTBOY` | decimal |  | Length * |
+| `IRSHAREBTYUK` | decimal |  | Height * |
+| `IRSHAREBTHCM` | decimal |  | Volume * |
+| `IRSHAREBTAGR` | decimal |  | Weight * |
+| `IRSHAROTVFIYAT` | decimal |  | Special consumption tax per unit * |
+| `IRSHARRB1` | decimal |  | Additional numeric field 1 * |
+| `IRSHARRB2` | decimal |  | Additional numeric field 2 * |
+| `IRSHARRB3` | decimal |  | Additional numeric field 3 * |
+| `IRSHARRB4` | decimal |  | Additional numeric field 4 * |
+| `IRSHARRB5` | decimal |  | Additional numeric field 5 * |
+| `IRSHAROTVVERKOD` | nvarchar |  | Special consumption tax code * |
+| `IRSHAREKVERGI` | nvarchar |  | Additional tax code * |
+| `IRSHARMUHYANIND` | decimal |  | Discount posted to the ledger * |
+| `IRSHARMUHYANMAS` | decimal |  | Expense posted to the ledger * |
 
 **Related tables**
 

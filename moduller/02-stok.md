@@ -5,8 +5,8 @@
 | Tablo | Açıklama | Alan |
 |---|---|---|
 | [`STKKART`](#stkkart) | Stok kartları | 79 |
-| [`STKHAR`](#stkhar) | Stok hareketleri (giriş ve çıkış) | 87 |
-| [`STKFIS`](#stkfis) | Stok fişi başlıkları | 34 |
+| [`STKHAR`](#stkhar) | Stok hareketleri (giriş ve çıkış) | 99 |
+| [`STKFIS`](#stkfis) | Stok fişi başlıkları | 43 |
 | [`STKBARKOD`](#stkbarkod) | Stok barkodları | 11 |
 | [`DEPSTKKART`](#depstkkart) | Stokun depo bazındaki bilgileri ve bakiyesi | 33 |
 | [`STKMIZDEGER`](#stkmizdeger) | Stokların aylık giriş ve çıkış toplamları | 7 |
@@ -210,6 +210,18 @@ Stok hareketleri (giriş ve çıkış)
 | `STKHARDOVKUR` | decimal |  | Döviz kuru |
 | `STKHARDISTIP` | int |  | Dış sistem tipi |
 | `STKHARDISKOD` | nvarchar |  | Dış sistemdeki kodu |
+| `STKHARDEPO` | int |  | Depo * |
+| `STKHAREBTEN` | decimal |  | En ölçüsü * |
+| `STKHAREBTBOY` | decimal |  | Boy ölçüsü * |
+| `STKHAREBTYUK` | decimal |  | Yükseklik ölçüsü * |
+| `STKHAREBTHCM` | decimal |  | Hacim ölçüsü * |
+| `STKHAREBTAGR` | decimal |  | Ağırlık ölçüsü * |
+| `STKHAROTVFIYAT` | decimal |  | ÖTV birim tutarı * |
+| `STKHARRB1` | decimal |  | Ek sayısal alan 1 * |
+| `STKHARRB2` | decimal |  | Ek sayısal alan 2 * |
+| `STKHARRB3` | decimal |  | Ek sayısal alan 3 * |
+| `STKHARRB4` | decimal |  | Ek sayısal alan 4 * |
+| `STKHARRB5` | decimal |  | Ek sayısal alan 5 * |
 
 **İlişkiler**
 
@@ -265,8 +277,17 @@ Stok fişi başlıkları
 | `STKFISDISTIP` | int |  | Dış sistem tipi |
 | `STKFISDISKOD` | nvarchar |  | Dış sistemdeki kodu |
 | `STKFISMUHREFNO` | int |  | Muhasebe fişinin referans numarası |
-| `STKFISTRNREFNO` | - |  | Bağlı transfer fişinin referans numarası * |
-| `STKFISTRNTIPI` | - |  | Bağlı transfer fişinin tipi * |
+| `STKFISTRNREFNO` | int |  | Bağlı transfer fişinin referans numarası * |
+| `STKFISTRNTIPI` | int |  | Bağlı transfer fişinin tipi * |
+| `STKFISDEPO` | int |  | Depo * |
+| `STKFISTOPBTUT` | decimal |  | Toplam brüt tutar * |
+| `STKFISTOPISK` | decimal |  | Toplam iskonto * |
+| `STKFISTOPNTUT` | decimal |  | Toplam net tutar * |
+| `STKFISTOPKDV` | decimal |  | Toplam KDV * |
+| `STKFISTOPKTUT` | decimal |  | KDV dahil toplam tutar * |
+| `STKFISTOPOTUT` | decimal |  | ÖTV dahil toplam tutar * |
+| `STKFISDOVTOP` | decimal |  | Döviz toplamı * |
+| `STKFISTRNTAR` | datetime |  | Bağlı transfer fişinin tarihi * |
 
 **İlişkiler**
 

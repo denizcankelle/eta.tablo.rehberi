@@ -5,10 +5,10 @@
 | Tablo | Açıklama | Alan |
 |---|---|---|
 | [`SIPFIS`](#sipfis) | Sipariş başlıkları | 84 |
-| [`SIPHAR`](#siphar) | Sipariş satırları | 98 |
+| [`SIPHAR`](#siphar) | Sipariş satırları | 99 |
 | [`SIPFISTOPLAM`](#sipfistoplam) | Siparişin KDV oranına göre toplamları * | 27 |
 | [`SIPFISTIP`](#sipfistip) | Sipariş fiş tipi tanımları * | 13 |
-| [`SIPGENFISTIP`](#sipgenfistip) | Sipariş genel fiş tipleri * | 5 |
+| [`SIPGENFISTIP`](#sipgenfistip) | Sipariş genel fiş tipleri * | 6 |
 
 ## SIPFIS
 
@@ -222,6 +222,7 @@ Sipariş satırları
 | `SIPHAREFATFLAG` | int |  | e-Fatura mı? |
 | `SIPHARDISTIP` | int |  | Dış sistem tipi |
 | `SIPHARDISKOD` | nvarchar |  | Dış sistemdeki kodu |
+| `SIPHARTESFLAG` | - |  | Teslim edildi mi? * |
 
 **İlişkiler**
 
@@ -318,3 +319,4 @@ Sipariş genel fiş tipleri *
 | `SIPGENFTACIKLAMA` | nvarchar |  | Açıklama |
 | `SIPGENFTKAYONC` | int |  | Kayıt önceliği |
 | `SIPGENFTTIP` | int |  | Tip |
+| `SIPGENFTACKAPA` | - |  | Açma ve kapama durumu * |
