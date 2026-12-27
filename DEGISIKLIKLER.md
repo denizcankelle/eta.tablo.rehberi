@@ -2,6 +2,11 @@
 
 Sürüm numarası: ilk sayı yapı değişince, ikinci sayı içerik eklenince, üçüncü sayı küçük düzeltmelerde artar.
 
+## 1.3.0 (2026-12-27)
+
+- Tablo sayfalarına 10 yeni "Nasıl yapılır?" sorusunun bağlantısı eklendi
+- `ISLEMTIP` tablosu ve stok fişine 2 alan eklendi
+
 ## 1.2.1 (2026-12-25)
 
 - Tablo sayfalarında o tabloyu kullanan hazır sorgular ve "Nasıl yapılır?" soruları listeleniyor

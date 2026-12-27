@@ -265,6 +265,8 @@ Stok fişi başlıkları
 | `STKFISDISTIP` | int |  | Dış sistem tipi |
 | `STKFISDISKOD` | nvarchar |  | Dış sistemdeki kodu |
 | `STKFISMUHREFNO` | int |  | Muhasebe fişinin referans numarası |
+| `STKFISTRNREFNO` | - |  | Bağlı transfer fişinin referans numarası * |
+| `STKFISTRNTIPI` | - |  | Bağlı transfer fişinin tipi * |
 
 **İlişkiler**
 

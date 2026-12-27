@@ -814,5 +814,8 @@
 "Araç kartları": "Vehicle cards",
 "Kartlara ve belgelere bağlı açıklamalar": "Notes attached to cards and documents",
 "Barkodun bölümleri ve uzunlukları": "Parts of a barcode and their lengths",
-"Modüllerin başlık tanımları": "Heading definitions of the modules"
+"Modüllerin başlık tanımları": "Heading definitions of the modules",
+"İşlem tipi kodları; ortak `ETA_MASTER` veritabanındadır": "Transaction type codes; kept in the shared `ETA_MASTER` database",
+"Bağlı transfer fişinin referans numarası": "Reference number of the linked transfer slip",
+"Bağlı transfer fişinin tipi": "Type of the linked transfer slip"
 }

@@ -2,7 +2,7 @@
 
 # ETA Tablo Rehberi
 
-ETA:SQL, V.8-SQL ve V.11 veritabanı (SQL Server) için modüllere ayrılmış Türkçe başvuru kaynağı. 119 tablo ve 2.519 alan; açıklamaları, kodları ve ilişkileriyle burada. Ayrıca üretim, bordro ve diğer konulardan 21 tablonun adı ve konusu listelenir.
+ETA:SQL, V.8-SQL ve V.11 veritabanı (SQL Server) için modüllere ayrılmış Türkçe başvuru kaynağı. 119 tablo ve 2.521 alan; açıklamaları, kodları ve ilişkileriyle burada. Ayrıca üretim, bordro ve diğer konulardan 22 tablonun adı ve konusu listelenir.
 
 > **Not:** Açıklamalar yapay zekâ yardımıyla hazırlanmıştır. Bu proje resmî doküman değildir ve hata içerebilir. Alan listeleri tek bir açık kaynağa dayanır, sürümünüzde fark olabilir. Kullanmadan önce kendi veritabanınızda kontrol edin.
 
@@ -26,7 +26,7 @@ ETA:SQL, V.8-SQL ve V.11 veritabanı (SQL Server) için modüllere ayrılmış T
 | [Ortak Tanımlar](moduller/12-ortak.md) | 20 |
 | [Üretim](moduller/13-uretim.md) | 7 |
 | [Bordro](moduller/14-bordro.md) | 10 |
-| [Diğer Tablolar](moduller/15-ek.md) | 4 |
+| [Diğer Tablolar](moduller/15-ek.md) | 5 |
 
 ## Diğer dosyalar
 

@@ -1,12 +1,22 @@
 [
+["eta-acik-satinalma-siparisleri", "ETA açık satınalma siparişleri SQL sorgusu", "ETA: open purchase orders SQL query", ["SIPHAR", "SIPFIS"]],
+["eta-acik-siparisler", "ETA açık siparişler SQL sorgusu", "ETA: open orders SQL query", ["SIPHAR", "SIPFIS"]],
+["eta-aylik-alis", "ETA aylık alış SQL sorgusu", "ETA: monthly purchases SQL query", ["FATFIS"]],
 ["eta-aylik-satis", "ETA aylık satış SQL sorgusu", "ETA: monthly sales SQL query", ["FATFIS"]],
+["eta-banka-bakiyeleri", "ETA banka bakiyeleri SQL sorgusu", "ETA: bank balances SQL query", ["BANKAHAR", "BANKHESAP"]],
 ["eta-cari-bakiye", "ETA cari bakiye SQL sorgusu", "ETA: account balances SQL query", ["CARKART", "CARHAR"]],
 ["eta-cari-ekstre", "ETA cari ekstre SQL sorgusu", "ETA: account statement SQL query", ["CARHAR"]],
 ["eta-cari-yaslandirma", "ETA cari yaşlandırma SQL sorgusu", "ETA: account ageing SQL query", ["CARHAR", "CARKART"]],
 ["eta-cek-senet-vadeleri", "ETA çek ve senet vadeleri SQL sorgusu", "ETA: check and note due dates SQL query", ["CSNKART", "CSNPOZTIP"]],
+["eta-depo-bazinda-stok", "ETA depo bazında stok SQL sorgusu", "ETA: stock by warehouse SQL query", ["DEPSTKKART", "STKKART"]],
 ["eta-en-cok-satan-urunler", "ETA en çok satan ürünler SQL sorgusu", "ETA: best-selling items SQL query", ["FATHAR", "FATFIS"]],
+["eta-faturalanmamis-irsaliyeler", "ETA faturalanmamış irsaliyeler SQL sorgusu", "ETA: delivery notes not invoiced SQL query", ["IRSFIS"]],
 ["eta-hareketsiz-stok", "ETA hareketsiz stok SQL sorgusu", "ETA: slow-moving stock SQL query", ["STKKART", "STKHAR"]],
+["eta-kasa-bakiyesi", "ETA kasa bakiyesi SQL sorgusu", "ETA: cash balance SQL query", ["KASAHAR", "KASAKART"]],
 ["eta-kdv-ozeti", "ETA KDV özeti SQL sorgusu", "ETA: VAT summary SQL query", ["FATHAR", "FATFIS"]],
+["eta-kritik-stok", "ETA kritik stok SQL sorgusu", "ETA: items below the critical level SQL query", ["DEPSTKKART", "STKKART"]],
 ["eta-mizan", "ETA mizan SQL sorgusu", "ETA: trial balance SQL query", ["MUHHAR", "MUHHESAP"]],
+["eta-satis-elemani-cirosu", "ETA satış elemanı cirosu SQL sorgusu", "ETA: sales by salesperson SQL query", ["FATFIS"]],
+["eta-stok-degeri", "ETA stok değeri SQL sorgusu", "ETA: stock value SQL query", ["STKKART"]],
 ["eta-stok-miktari", "ETA stok miktarı SQL sorgusu", "ETA: stock quantity SQL query", ["STKKART", "STKHAR"]]
 ]

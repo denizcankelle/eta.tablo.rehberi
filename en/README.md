@@ -2,7 +2,7 @@
 
 # ETA Table Guide
 
-English reference for the ETA:SQL, V.8-SQL and V.11 database (SQL Server), split into modules. 119 tables and 2,519 fields with their descriptions, codes and relations. The names and topics of 21 more tables (production, payroll and others) are also listed.
+English reference for the ETA:SQL, V.8-SQL and V.11 database (SQL Server), split into modules. 119 tables and 2,521 fields with their descriptions, codes and relations. The names and topics of 22 more tables (production, payroll and others) are also listed.
 
 > **Note:** The descriptions were prepared with the help of AI. This is not official documentation and may contain mistakes. The field lists rely on one public source, so your version may differ. Check against your own database before use.
 
@@ -26,7 +26,7 @@ English reference for the ETA:SQL, V.8-SQL and V.11 database (SQL Server), split
 | [Common Definitions](modules/12-ortak.md) | 20 |
 | [Production](modules/13-uretim.md) | 7 |
 | [Payroll](modules/14-bordro.md) | 10 |
-| [Other Tables](modules/15-ek.md) | 4 |
+| [Other Tables](modules/15-ek.md) | 5 |
 
 ## Other files
 

@@ -265,6 +265,8 @@ Stock slip headers
 | `STKFISDISTIP` | int |  | External system type |
 | `STKFISDISKOD` | nvarchar |  | Code in the external system |
 | `STKFISMUHREFNO` | int |  | Reference number of the journal entry |
+| `STKFISTRNREFNO` | - |  | Reference number of the linked transfer slip * |
+| `STKFISTRNTIPI` | - |  | Type of the linked transfer slip * |
 
 **Related tables**
 

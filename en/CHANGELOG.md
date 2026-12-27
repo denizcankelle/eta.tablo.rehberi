@@ -2,6 +2,11 @@
 
 [← Home](README.md) · [Türkçe](../DEGISIKLIKLER.md)
 
+## 1.3.0 (2026-12-27)
+
+- Table pages link to 10 new "How to" questions
+- Added the `ISLEMTIP` table and 2 fields of the stock slip
+
 ## 1.2.1 (2026-12-25)
 
 - Table pages now list the ready queries and how-to questions that use the table
